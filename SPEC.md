@@ -18,7 +18,7 @@ A restaurant kitchen, mostly on phones. Managers cost recipes, count inventory a
 - **Recipes**: search, scale and edit recipes. Shows cost, food cost % and a recommended menu price based on a target food cost.
 - **Nutrition**: nutrition and the 9 common allergens for every recipe, plus a guest allergy check for dishes on the menu.
 - **Inventory**: count by typing or by voice, and look back at past inventories.
-- **Order**: an order guide, split by supplier, with price alerts.
+- **Order guide**: every inventory item in inventory order, with a par and a blank order box. Starts blank each day. Extras can be written in. A submitted order is kept in Past orders with that day's prices. Nothing is suggested and nothing is sent to suppliers. Price changes show in a ticker.
 
 ## Rules that must not break
 

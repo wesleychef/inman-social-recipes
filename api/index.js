@@ -5,7 +5,7 @@ const { promisify } = require('util');
 const scrypt = promisify(crypto.scrypt);
 const prices = require('./_prices.js');
 
-const COLLS = ['recipes', 'products', 'order', 'settings', 'counts', 'trash', 'backups', 'backupdata'];
+const COLLS = ['recipes', 'products', 'order', 'settings', 'counts', 'trash', 'orders', 'backups', 'backupdata'];
 const DAY = 864e5, TRASH_DAYS = 90, BACKUP_DAYS = 30, SESSION_DAYS = 30;
 const ROLES = ['owner', 'manager', 'cook'];
 class Err extends Error { constructor(status, msg) { super(msg); this.status = status } }
@@ -81,7 +81,7 @@ function seenBy(role, coll, d) {
 const readable = role => role === 'cook' ? ['recipes', 'products'] : COLLS.filter(c => c !== 'backupdata');
 
 // ---- what each person may change
-async function allowed(role, op, coll, id, data, old, sql) {
+async function allowed(role, op, coll, id, data, old, sql, user) {
   if (role === 'owner') return;
   const no = m => { throw new Err(403, m || 'Your login can’t change that.') };
   if (role !== 'manager') no('Your login can look but not change anything.');
@@ -91,6 +91,12 @@ async function allowed(role, op, coll, id, data, old, sql) {
     if (old && !['open', 'canceled'].includes(old.status)) no('That inventory is closed. Only the owner can change it.');
     if (!['open', 'canceled', 'closed'].includes(data.status)) no('Only the owner can unlock an inventory.');
     return;
+  }
+  // a submitted order is a record: a manager can add one, and take back their own for ten minutes (Undo)
+  if (coll === 'orders') {
+    if (op === 'set' && !old) return;
+    if (op === 'delete' && (!old || (old.by === user && Date.now() - old.at < 6e5))) return;
+    no('Only the owner can change or delete a past order.');
   }
   if (coll === 'trash') {
     if (op !== 'delete') { if (old) no(); return }
@@ -123,7 +129,7 @@ async function apply(user, ops, quiet) {
       const [row] = await sql('select data from docs where coll=$1 and id=$2 and not deleted', [coll, id]), old = row?.data;
       if (o.op === 'update' && !old) throw new Err(404, 'That was deleted by someone else.');
       const data = o.op === 'delete' ? null : o.op === 'update' ? { ...old, ...o.data } : o.data;
-      await allowed(user.role, o.op, coll, id, data, old, sql);
+      await allowed(user.role, o.op, coll, id, data, old, sql, user.name);
       if (o.op === 'delete' && !old) continue;
       const [r] = await sql(`insert into docs values($1,$2,$3,nextval('doc_seq'),$4,now()) on conflict(coll,id) do update set data=excluded.data,seq=excluded.seq,deleted=excluded.deleted,updated=now() returning seq`, [coll, id, data && JSON.stringify(data), o.op === 'delete']);
       out.push({ c: coll, i: id, d: data, s: +r.seq });
