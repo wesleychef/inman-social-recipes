@@ -1,0 +1,6602 @@
+[
+  {
+    "food": "Beef tenderloin",
+    "keywords": [
+      "beef tenderloin",
+      "filet"
+    ],
+    "yields": [
+      {
+        "name": "Cleaned filet mignon",
+        "percent": 72,
+        "source": "cutting_example"
+      },
+      {
+        "name": "Steak, cooked",
+        "percent": 75,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Asparagus",
+    "keywords": [
+      "asparagus"
+    ],
+    "yields": [
+      {
+        "name": "Trimmed",
+        "percent": 53,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "Trimmed and cooked",
+        "percent": 50,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Avocados",
+    "keywords": [
+      "avocado"
+    ],
+    "yields": [
+      {
+        "name": "Peeled and pitted, diced or mashed",
+        "percent": 67,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "California, peeled and sliced",
+        "percent": 69,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "Florida, peeled and sliced",
+        "percent": 59,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Beet greens",
+    "keywords": [
+      "beet greens"
+    ],
+    "yields": [
+      {
+        "name": "Trimmed",
+        "percent": 48,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Bok choy",
+    "keywords": [
+      "bok choy"
+    ],
+    "yields": [
+      {
+        "name": "Trimmed",
+        "percent": 77,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Broccoli",
+    "keywords": [
+      "broccoli"
+    ],
+    "yields": [
+      {
+        "name": "Trimmed",
+        "percent": 81,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "Florets, trimmed and cooked",
+        "percent": 63,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Broccolini",
+    "keywords": [
+      "broccolini"
+    ],
+    "yields": [
+      {
+        "name": "Trimmed and cooked",
+        "percent": 88,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Brussels sprouts",
+    "keywords": [
+      "brussels sprouts"
+    ],
+    "yields": [
+      {
+        "name": "Trimmed",
+        "percent": 76,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Napa cabbage",
+    "keywords": [
+      "napa cabbage"
+    ],
+    "yields": [
+      {
+        "name": "Trimmed",
+        "percent": 93,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Green cabbage",
+    "keywords": [
+      "cabbage"
+    ],
+    "yields": [
+      {
+        "name": "Trimmed and cored",
+        "percent": 87,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Red cabbage",
+    "keywords": [
+      "red cabbage"
+    ],
+    "yields": [
+      {
+        "name": "Chopped",
+        "percent": 64,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "Shredded",
+        "percent": 83,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Carrots",
+    "keywords": [
+      "carrots"
+    ],
+    "yields": [
+      {
+        "name": "Peeled, sticks",
+        "percent": 70,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "Peeled, sliced or shredded",
+        "percent": 83,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Cauliflower",
+    "keywords": [
+      "cauliflower"
+    ],
+    "yields": [
+      {
+        "name": "Trimmed florets",
+        "percent": 62,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Celery",
+    "keywords": [
+      "celery"
+    ],
+    "yields": [
+      {
+        "name": "Trimmed",
+        "percent": 83,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Chayote",
+    "keywords": [
+      "chayote"
+    ],
+    "yields": [
+      {
+        "name": "Sliced, unpeeled",
+        "percent": 96,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Chicory",
+    "keywords": [
+      "chicory"
+    ],
+    "yields": [
+      {
+        "name": "Trimmed",
+        "percent": 89,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Cilantro",
+    "keywords": [
+      "cilantro"
+    ],
+    "yields": [
+      {
+        "name": "Trimmed and chopped",
+        "percent": 84,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Cucumbers",
+    "keywords": [
+      "cucumbers"
+    ],
+    "yields": [
+      {
+        "name": "Unpeeled, diced or sticks",
+        "percent": 98,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "Peeled, sliced or diced",
+        "percent": 84,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "Peeled, sticks",
+        "percent": 81,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Eggplant",
+    "keywords": [
+      "eggplant"
+    ],
+    "yields": [
+      {
+        "name": "Peeled, cubed",
+        "percent": 81,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Endive or escarole",
+    "keywords": [
+      "escarole",
+      "endive"
+    ],
+    "yields": [
+      {
+        "name": "Trimmed",
+        "percent": 78,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Kale",
+    "keywords": [
+      "kale"
+    ],
+    "yields": [
+      {
+        "name": "Trimmed",
+        "percent": 67,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "Pre-trimmed bunch, stemmed",
+        "percent": 73,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Kohlrabi",
+    "keywords": [
+      "kohlrabi"
+    ],
+    "yields": [
+      {
+        "name": "Trimmed and peeled",
+        "percent": 45,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "With leaves, peeled sticks",
+        "percent": 73,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "With leaves, peeled chunks",
+        "percent": 82,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Leaf lettuce",
+    "keywords": [
+      "leaf lettuce"
+    ],
+    "yields": [
+      {
+        "name": "Trimmed",
+        "percent": 66,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Romaine",
+    "keywords": [
+      "romaine"
+    ],
+    "yields": [
+      {
+        "name": "Trimmed",
+        "percent": 64,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Iceberg lettuce",
+    "keywords": [
+      "iceberg"
+    ],
+    "yields": [
+      {
+        "name": "Cored and shredded",
+        "percent": 76,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Mushrooms",
+    "keywords": [
+      "mushrooms"
+    ],
+    "yields": [
+      {
+        "name": "Whole, trimmed",
+        "percent": 98,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "Trimmed and chopped",
+        "percent": 97,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Mustard greens",
+    "keywords": [
+      "mustard greens"
+    ],
+    "yields": [
+      {
+        "name": "Trimmed",
+        "percent": 93,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Green onions",
+    "keywords": [
+      "green onion",
+      "scallion"
+    ],
+    "yields": [
+      {
+        "name": "With tops",
+        "percent": 83,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "White part only, sliced",
+        "percent": 37,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Onions",
+    "keywords": [
+      "onion"
+    ],
+    "yields": [
+      {
+        "name": "Peeled",
+        "percent": 88,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Curly parsley",
+    "keywords": [
+      "parsley"
+    ],
+    "yields": [
+      {
+        "name": "Picked",
+        "percent": 92,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Parsnips",
+    "keywords": [
+      "parsnips"
+    ],
+    "yields": [
+      {
+        "name": "Peeled",
+        "percent": 83,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Bell peppers",
+    "keywords": [
+      "bell pepper"
+    ],
+    "yields": [
+      {
+        "name": "Seeded",
+        "percent": 80,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Cherry peppers",
+    "keywords": [
+      "cherry peppers"
+    ],
+    "yields": [
+      {
+        "name": "Stemmed",
+        "percent": 95,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Mini sweet peppers",
+    "keywords": [
+      "mini sweet peppers"
+    ],
+    "yields": [
+      {
+        "name": "Seeded",
+        "percent": 85,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Anaheim chiles",
+    "keywords": [
+      "anaheim"
+    ],
+    "yields": [
+      {
+        "name": "Stemmed and seeded",
+        "percent": 80,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Jalapeños",
+    "keywords": [
+      "jalapeno"
+    ],
+    "yields": [
+      {
+        "name": "Stemmed",
+        "percent": 98,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Potatoes",
+    "keywords": [
+      "potato"
+    ],
+    "yields": [
+      {
+        "name": "Peeled",
+        "percent": 81,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Pumpkin",
+    "keywords": [
+      "pumpkin"
+    ],
+    "yields": [
+      {
+        "name": "Peeled and seeded",
+        "percent": 70,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Radishes",
+    "keywords": [
+      "radishes"
+    ],
+    "yields": [
+      {
+        "name": "Trimmed",
+        "percent": 94,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Rutabagas",
+    "keywords": [
+      "rutabagas"
+    ],
+    "yields": [
+      {
+        "name": "Peeled",
+        "percent": 85,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Spinach",
+    "keywords": [
+      "spinach"
+    ],
+    "yields": [
+      {
+        "name": "Trimmed",
+        "percent": 88,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Yellow squash",
+    "keywords": [
+      "yellow squash"
+    ],
+    "yields": [
+      {
+        "name": "Sliced",
+        "percent": 98,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Zucchini",
+    "keywords": [
+      "zucchini"
+    ],
+    "yields": [
+      {
+        "name": "Cubed or sticks",
+        "percent": 95,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "Sliced",
+        "percent": 96,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Acorn squash",
+    "keywords": [
+      "acorn squash"
+    ],
+    "yields": [
+      {
+        "name": "Seeded, skin on",
+        "percent": 87,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "Flesh, seeded",
+        "percent": 90,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Butternut squash",
+    "keywords": [
+      "butternut"
+    ],
+    "yields": [
+      {
+        "name": "Peeled",
+        "percent": 84,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Hubbard squash",
+    "keywords": [
+      "hubbard squash"
+    ],
+    "yields": [
+      {
+        "name": "Peeled",
+        "percent": 64,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Spaghetti squash",
+    "keywords": [
+      "spaghetti squash"
+    ],
+    "yields": [
+      {
+        "name": "Seeded",
+        "percent": 89,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Sweet potatoes",
+    "keywords": [
+      "sweet potato"
+    ],
+    "yields": [
+      {
+        "name": "Peeled",
+        "percent": 80,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "Baked, skin off",
+        "percent": 61,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Swiss chard",
+    "keywords": [
+      "chard"
+    ],
+    "yields": [
+      {
+        "name": "Trimmed and chopped",
+        "percent": 92,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "Pre-trimmed, chopped",
+        "percent": 96,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Tomatillos",
+    "keywords": [
+      "tomatillo"
+    ],
+    "yields": [
+      {
+        "name": "Stemmed and diced",
+        "percent": 98,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "Cooked, diced",
+        "percent": 82,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Tomatoes",
+    "keywords": [
+      "tomato"
+    ],
+    "yields": [
+      {
+        "name": "Diced",
+        "percent": 87,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "Wedges",
+        "percent": 98,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "Sliced",
+        "percent": 87,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "Large, sliced",
+        "percent": 86,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "Core and stem ends removed",
+        "percent": 91,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Cherry tomatoes",
+    "keywords": [
+      "cherry tomatoes"
+    ],
+    "yields": [
+      {
+        "name": "Halved",
+        "percent": 95,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "Whole, stemmed",
+        "percent": 99,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "Halved and cooked",
+        "percent": 94,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Grape tomatoes",
+    "keywords": [
+      "grape tomatoes"
+    ],
+    "yields": [
+      {
+        "name": "Whole or halved",
+        "percent": 100,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Turnips",
+    "keywords": [
+      "turnips"
+    ],
+    "yields": [
+      {
+        "name": "Peeled",
+        "percent": 79,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "Peeled, sticks",
+        "percent": 83,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Turnip greens",
+    "keywords": [
+      "turnip greens"
+    ],
+    "yields": [
+      {
+        "name": "Trimmed",
+        "percent": 70,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Watercress",
+    "keywords": [
+      "watercress"
+    ],
+    "yields": [
+      {
+        "name": "Trimmed",
+        "percent": 92,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Yautia",
+    "keywords": [
+      "yautia"
+    ],
+    "yields": [
+      {
+        "name": "Peeled and diced",
+        "percent": 74,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Apples",
+    "keywords": [
+      "apple"
+    ],
+    "yields": [
+      {
+        "name": "Cored, unpeeled",
+        "percent": 91,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "Cored and peeled",
+        "percent": 78,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Apricots",
+    "keywords": [
+      "apricots"
+    ],
+    "yields": [
+      {
+        "name": "Pitted",
+        "percent": 93,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Bananas",
+    "keywords": [
+      "banana"
+    ],
+    "yields": [
+      {
+        "name": "Peeled and sliced",
+        "percent": 64,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Blackberries",
+    "keywords": [
+      "blackberries"
+    ],
+    "yields": [
+      {
+        "name": "Picked over",
+        "percent": 96,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Blueberries",
+    "keywords": [
+      "blueberries"
+    ],
+    "yields": [
+      {
+        "name": "Picked over",
+        "percent": 96,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Prickly pears",
+    "keywords": [
+      "prickly pears"
+    ],
+    "yields": [
+      {
+        "name": "Peeled and diced",
+        "percent": 53,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Cantaloupe",
+    "keywords": [
+      "cantaloupe"
+    ],
+    "yields": [
+      {
+        "name": "Peeled and diced, 15 count",
+        "percent": 56,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "Peeled and diced, 18 count",
+        "percent": 47,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Tart cherries",
+    "keywords": [
+      "tart cherries"
+    ],
+    "yields": [
+      {
+        "name": "Pitted",
+        "percent": 87,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Sweet cherries",
+    "keywords": [
+      "cherries"
+    ],
+    "yields": [
+      {
+        "name": "Pitted",
+        "percent": 84,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "Stemmed, pits in",
+        "percent": 98,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Clementines",
+    "keywords": [
+      "clementines"
+    ],
+    "yields": [
+      {
+        "name": "Peeled, sectioned",
+        "percent": 86,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Cranberries",
+    "keywords": [
+      "cranberries"
+    ],
+    "yields": [
+      {
+        "name": "Picked over",
+        "percent": 95,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Dragon fruit",
+    "keywords": [
+      "dragon fruit"
+    ],
+    "yields": [
+      {
+        "name": "Peeled and diced",
+        "percent": 71,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Grapefruit",
+    "keywords": [
+      "grapefruit"
+    ],
+    "yields": [
+      {
+        "name": "Peeled, sectioned",
+        "percent": 74,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "Supremes, membrane off",
+        "percent": 58,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "Juice",
+        "percent": 48,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Grapes",
+    "keywords": [
+      "grape"
+    ],
+    "yields": [
+      {
+        "name": "Stemmed",
+        "percent": 97,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "Seeded grapes, stemmed and seeded",
+        "percent": 89,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Honeydew",
+    "keywords": [
+      "honeydew"
+    ],
+    "yields": [
+      {
+        "name": "Peeled and cubed",
+        "percent": 46,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Kiwi",
+    "keywords": [
+      "kiwi"
+    ],
+    "yields": [
+      {
+        "name": "Peeled, chunks",
+        "percent": 87,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "Peeled, sliced",
+        "percent": 85,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "Unpeeled",
+        "percent": 99,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Lemons",
+    "keywords": [
+      "lemon"
+    ],
+    "yields": [
+      {
+        "name": "Juice",
+        "percent": 43,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "Peel, seeds removed",
+        "percent": 53,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Limes",
+    "keywords": [
+      "lime"
+    ],
+    "yields": [
+      {
+        "name": "Juice",
+        "percent": 47,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "Peel and seeds removed",
+        "percent": 84,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Lychee",
+    "keywords": [
+      "lychee"
+    ],
+    "yields": [
+      {
+        "name": "Peeled and pitted",
+        "percent": 69,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Mangoes",
+    "keywords": [
+      "mango"
+    ],
+    "yields": [
+      {
+        "name": "Peeled and pitted",
+        "percent": 69,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Nectarines",
+    "keywords": [
+      "nectarines"
+    ],
+    "yields": [
+      {
+        "name": "Pitted and sliced, unpeeled",
+        "percent": 88,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Oranges",
+    "keywords": [
+      "orange"
+    ],
+    "yields": [
+      {
+        "name": "Peeled",
+        "percent": 76,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "Supremes, membrane off",
+        "percent": 40,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "Juice",
+        "percent": 48,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Mandarin oranges",
+    "keywords": [
+      "mandarin oranges"
+    ],
+    "yields": [
+      {
+        "name": "Peeled, sectioned",
+        "percent": 73,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Papaya",
+    "keywords": [
+      "papaya"
+    ],
+    "yields": [
+      {
+        "name": "Peeled and seeded",
+        "percent": 67,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Passion fruit",
+    "keywords": [
+      "passion fruit"
+    ],
+    "yields": [
+      {
+        "name": "Juice and pulp, no seeds",
+        "percent": 45,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Peaches",
+    "keywords": [
+      "peaches"
+    ],
+    "yields": [
+      {
+        "name": "Pitted and sliced, unpeeled, size 80",
+        "percent": 93,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "Pitted, unpeeled, size 60 to 64",
+        "percent": 76,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "Pitted and diced, unpeeled, size 56",
+        "percent": 96,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Pears",
+    "keywords": [
+      "pears"
+    ],
+    "yields": [
+      {
+        "name": "Cored, unpeeled",
+        "percent": 92,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "Peeled and cubed",
+        "percent": 78,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "Cored, wedges",
+        "percent": 94,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Pineapple",
+    "keywords": [
+      "pineapple"
+    ],
+    "yields": [
+      {
+        "name": "Peeled and cored, cubed",
+        "percent": 54,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "Peeled and cored, sticks",
+        "percent": 57,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Plums",
+    "keywords": [
+      "plums"
+    ],
+    "yields": [
+      {
+        "name": "Pitted, unpeeled",
+        "percent": 97,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "Italian plums, pitted",
+        "percent": 93,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Pomegranate",
+    "keywords": [
+      "pomegranate"
+    ],
+    "yields": [
+      {
+        "name": "Juice and pulp",
+        "percent": 35,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Rambutan",
+    "keywords": [
+      "rambutan"
+    ],
+    "yields": [
+      {
+        "name": "Peeled and pitted",
+        "percent": 49,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Raspberries",
+    "keywords": [
+      "raspberries"
+    ],
+    "yields": [
+      {
+        "name": "Picked over",
+        "percent": 96,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Starfruit",
+    "keywords": [
+      "starfruit"
+    ],
+    "yields": [
+      {
+        "name": "Sliced",
+        "percent": 97,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Strawberries",
+    "keywords": [
+      "strawberries"
+    ],
+    "yields": [
+      {
+        "name": "Hulled",
+        "percent": 88,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Tangelos",
+    "keywords": [
+      "tangelos"
+    ],
+    "yields": [
+      {
+        "name": "Peeled, sectioned",
+        "percent": 74,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Tangerines",
+    "keywords": [
+      "tangerines"
+    ],
+    "yields": [
+      {
+        "name": "Peeled, sectioned",
+        "percent": 80,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Ugli fruit",
+    "keywords": [
+      "ugli fruit"
+    ],
+    "yields": [
+      {
+        "name": "Peeled and chopped",
+        "percent": 67,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Watermelon",
+    "keywords": [
+      "watermelon"
+    ],
+    "yields": [
+      {
+        "name": "Rind off, diced",
+        "percent": 61,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Beef brisket",
+    "keywords": [
+      "beef brisket"
+    ],
+    "yields": [
+      {
+        "name": "Cooked, 1/4 inch trim, lean",
+        "percent": 46,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "Cooked and sliced, fat trimmed off",
+        "percent": 69,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "Corned, cooked and sliced",
+        "percent": 70,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Beef cheeks",
+    "keywords": [
+      "beef cheeks"
+    ],
+    "yields": [
+      {
+        "name": "Cooked",
+        "percent": 77,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Beef chuck",
+    "keywords": [
+      "beef chuck"
+    ],
+    "yields": [
+      {
+        "name": "Bone-in roast, cooked, boned lean",
+        "percent": 54,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "Boneless roast, cooked",
+        "percent": 63,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "Chuck roll, cooked and sliced",
+        "percent": 41,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "Eye roll roast, cooked and sliced",
+        "percent": 45,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "Eye roll steak, cooked",
+        "percent": 74,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "Shoulder clod, cooked and sliced",
+        "percent": 61,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "Clod arm, cooked and sliced",
+        "percent": 57,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "Square cut blade, cooked and sliced",
+        "percent": 53,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "Under blade, cooked and sliced",
+        "percent": 65,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "Pectoral, cooked",
+        "percent": 49,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Flank steak",
+    "keywords": [
+      "flank steak"
+    ],
+    "yields": [
+      {
+        "name": "Cooked and sliced, fat trimmed off",
+        "percent": 73,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "Cooked, 1/4 inch trim",
+        "percent": 67,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Ground beef",
+    "keywords": [
+      "ground beef"
+    ],
+    "yields": [
+      {
+        "name": "70/30, cooked and drained",
+        "percent": 70,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "74/26, cooked and drained",
+        "percent": 72,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "76/24, cooked and drained",
+        "percent": 73,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "80/20, cooked and drained",
+        "percent": 74,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "85/15, cooked and drained",
+        "percent": 75,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "90/10, cooked and drained",
+        "percent": 76,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Beef heart",
+    "keywords": [
+      "beef heart"
+    ],
+    "yields": [
+      {
+        "name": "Trimmed, cooked",
+        "percent": 56,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Beef liver",
+    "keywords": [
+      "beef liver"
+    ],
+    "yields": [
+      {
+        "name": "Cooked",
+        "percent": 70,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Tri tip",
+    "keywords": [
+      "tri tip"
+    ],
+    "yields": [
+      {
+        "name": "Cooked and sliced",
+        "percent": 68,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Oxtail",
+    "keywords": [
+      "oxtail"
+    ],
+    "yields": [
+      {
+        "name": "Cooked, picked lean",
+        "percent": 31,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Skirt steak",
+    "keywords": [
+      "skirt"
+    ],
+    "yields": [
+      {
+        "name": "Inside skirt, cooked and sliced",
+        "percent": 64,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "Outside skirt, cooked and sliced",
+        "percent": 71,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Ribeye",
+    "keywords": [
+      "ribeye"
+    ],
+    "yields": [
+      {
+        "name": "Roast, cooked and sliced",
+        "percent": 63,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "Blade meat roast, cooked and sliced",
+        "percent": 56,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Beef round",
+    "keywords": [
+      "beef round"
+    ],
+    "yields": [
+      {
+        "name": "Boneless roast, cooked",
+        "percent": 61,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "Bottom gooseneck roast, cooked and sliced",
+        "percent": 58,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "Knuckle roast, cooked and sliced",
+        "percent": 60,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "Outside round, cooked and sliced",
+        "percent": 63,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "Top inside round, cooked and sliced",
+        "percent": 63,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "Top round, cap off, cooked and sliced",
+        "percent": 67,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "Top round steak, cooked and sliced",
+        "percent": 70,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "Bottom round steak, cooked",
+        "percent": 69,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "Knuckle steak, cooked",
+        "percent": 65,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Eye of round",
+    "keywords": [
+      "eye of round"
+    ],
+    "yields": [
+      {
+        "name": "Roast, cooked and sliced",
+        "percent": 59,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Rump roast",
+    "keywords": [
+      "rump roast"
+    ],
+    "yields": [
+      {
+        "name": "Bone-in, cooked",
+        "percent": 62,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "Boneless, cooked",
+        "percent": 68,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Beef stew meat",
+    "keywords": [
+      "beef stew meat"
+    ],
+    "yields": [
+      {
+        "name": "Cooked",
+        "percent": 61,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Beef tongue",
+    "keywords": [
+      "beef tongue"
+    ],
+    "yields": [
+      {
+        "name": "Cooked",
+        "percent": 58,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Tripe",
+    "keywords": [
+      "tripe"
+    ],
+    "yields": [
+      {
+        "name": "Cooked",
+        "percent": 77,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Ground pork",
+    "keywords": [
+      "ground pork"
+    ],
+    "yields": [
+      {
+        "name": "70/30, cooked and drained",
+        "percent": 70,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "80/20, cooked and drained",
+        "percent": 74,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "90/10, cooked and drained",
+        "percent": 76,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Fresh ham",
+    "keywords": [
+      "ham"
+    ],
+    "yields": [
+      {
+        "name": "Bone-in, cooked, boned and sliced",
+        "percent": 45,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "Outside roast, cooked and sliced",
+        "percent": 58,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "Inside roast, cooked and sliced",
+        "percent": 54,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "Tip, cooked",
+        "percent": 62,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "Fully cooked ham, heated",
+        "percent": 90,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "Fully cooked ham, water added, heated",
+        "percent": 82,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Pork chops",
+    "keywords": [
+      "pork chop"
+    ],
+    "yields": [
+      {
+        "name": "Bone-in, cooked lean",
+        "percent": 45,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "Boneless, cooked and sliced",
+        "percent": 59,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "Boneless, fat trimmed off, cooked",
+        "percent": 70,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "Bone-in end chops, cooked lean",
+        "percent": 41,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "Boneless end chops, cooked",
+        "percent": 67,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Pork loin",
+    "keywords": [
+      "pork loin"
+    ],
+    "yields": [
+      {
+        "name": "Bone-in roast, cooked, boned and sliced",
+        "percent": 48,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "Boneless roast, cooked and sliced",
+        "percent": 58,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "Boneless, fat trimmed off, cooked and sliced",
+        "percent": 64,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "Center cut bone-in, cooked, boned and sliced",
+        "percent": 51,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "Center cut boneless, cooked and sliced",
+        "percent": 62,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Italian sausage",
+    "keywords": [
+      "italian sausage"
+    ],
+    "yields": [
+      {
+        "name": "Cooked and drained",
+        "percent": 62,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Sausage, bulk, link or patty",
+    "keywords": [
+      "breakfast sausage"
+    ],
+    "yields": [
+      {
+        "name": "Cooked",
+        "percent": 47,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Pork butt",
+    "keywords": [
+      "pork butt",
+      "boston butt",
+      "pork shoulder"
+    ],
+    "yields": [
+      {
+        "name": "Bone-in, cooked, boned and sliced",
+        "percent": 52,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "Boneless, cooked",
+        "percent": 60,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Pork picnic",
+    "keywords": [
+      "pork picnic"
+    ],
+    "yields": [
+      {
+        "name": "Bone-in, cooked, boned and sliced",
+        "percent": 43,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "Boneless, cooked and sliced",
+        "percent": 57,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "Cushion, cooked and sliced",
+        "percent": 65,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Pork sirloin",
+    "keywords": [
+      "pork sirloin"
+    ],
+    "yields": [
+      {
+        "name": "Boneless roast, cooked and sliced",
+        "percent": 62,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Spareribs",
+    "keywords": [
+      "sparerib"
+    ],
+    "yields": [
+      {
+        "name": "Cooked, picked lean",
+        "percent": 39,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Pork stew meat",
+    "keywords": [
+      "pork stew meat"
+    ],
+    "yields": [
+      {
+        "name": "Cooked",
+        "percent": 58,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Canadian bacon",
+    "keywords": [
+      "canadian bacon"
+    ],
+    "yields": [
+      {
+        "name": "Cooked",
+        "percent": 69,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Pork liver",
+    "keywords": [
+      "pork liver"
+    ],
+    "yields": [
+      {
+        "name": "Cooked and sliced",
+        "percent": 78,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Lamb leg",
+    "keywords": [
+      "lamb leg"
+    ],
+    "yields": [
+      {
+        "name": "Boneless roast, cooked",
+        "percent": 61,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Lamb shoulder",
+    "keywords": [
+      "lamb shoulder"
+    ],
+    "yields": [
+      {
+        "name": "Boneless roast, cooked",
+        "percent": 54,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "Bone-in chops, cooked lean",
+        "percent": 46,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "Bone removed",
+        "percent": 79,
+        "source": "usda_food_database"
+      },
+      {
+        "name": "Lean only, bone, fat removed",
+        "percent": 61,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Ground lamb",
+    "keywords": [
+      "ground lamb"
+    ],
+    "yields": [
+      {
+        "name": "Cooked and drained",
+        "percent": 64,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Lamb stew meat",
+    "keywords": [
+      "lamb stew meat"
+    ],
+    "yields": [
+      {
+        "name": "Cooked",
+        "percent": 65,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Chicken tenders",
+    "keywords": [
+      "chicken tender",
+      "chicken tenderloin"
+    ],
+    "yields": [
+      {
+        "name": "Cooked",
+        "percent": 73,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Chicken thigh",
+    "keywords": [
+      "chicken thigh"
+    ],
+    "yields": [
+      {
+        "name": "Boneless skinless, trimmed and cooked",
+        "percent": 63,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "Bone-in, cooked, pulled with skin",
+        "percent": 52,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "Bone-in, cooked, pulled no skin",
+        "percent": 43,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "Lean only, skin and fat removed",
+        "percent": 75,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Chicken breast",
+    "keywords": [
+      "chicken breast"
+    ],
+    "yields": [
+      {
+        "name": "Boneless with skin, cooked",
+        "percent": 70,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "Bone-in split, cooked, pulled with skin",
+        "percent": 66,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "Bone-in split, cooked, pulled no skin",
+        "percent": 56,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "With back, cooked, pulled with skin",
+        "percent": 55,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "With back, cooked, pulled no skin",
+        "percent": 47,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "Bone removed",
+        "percent": 80,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Chicken drumsticks",
+    "keywords": [
+      "chicken drumstick"
+    ],
+    "yields": [
+      {
+        "name": "Cooked, pulled with skin",
+        "percent": 49,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "Cooked, pulled no skin",
+        "percent": 41,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Chicken leg quarters",
+    "keywords": [
+      "leg quarter"
+    ],
+    "yields": [
+      {
+        "name": "Cooked, pulled with skin",
+        "percent": 42,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "Skinless, cooked and pulled",
+        "percent": 45,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Chicken wings",
+    "keywords": [
+      "chicken wing"
+    ],
+    "yields": [
+      {
+        "name": "Cooked, pulled with skin",
+        "percent": 34,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "Cooked, pulled no skin",
+        "percent": 26,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "Drumettes, cooked, pulled with skin",
+        "percent": 36,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Whole chicken",
+    "keywords": [
+      "whole chicken"
+    ],
+    "yields": [
+      {
+        "name": "No giblets, cooked, pulled with skin",
+        "percent": 44,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "No giblets, cooked, pulled no skin",
+        "percent": 36,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "With giblets, cooked, pulled with neck meat",
+        "percent": 41,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "Bone removed",
+        "percent": 68,
+        "source": "usda_food_database"
+      },
+      {
+        "name": "Lean only, bone, skin and fat removed",
+        "percent": 48,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Chicken livers",
+    "keywords": [
+      "chicken liver"
+    ],
+    "yields": [
+      {
+        "name": "Cooked",
+        "percent": 62,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Chicken gizzards and hearts",
+    "keywords": [
+      "gizzard"
+    ],
+    "yields": [
+      {
+        "name": "Cooked",
+        "percent": 58,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Ground chicken",
+    "keywords": [
+      "ground chicken"
+    ],
+    "yields": [
+      {
+        "name": "Cooked",
+        "percent": 70,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Whole turkey",
+    "keywords": [
+      "turkey"
+    ],
+    "yields": [
+      {
+        "name": "No giblets, cooked, pulled with skin",
+        "percent": 53,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "No giblets, cooked, pulled no skin",
+        "percent": 47,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "With giblets, cooked, pulled with skin",
+        "percent": 48,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "With giblets, cooked, pulled no skin",
+        "percent": 42,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "Bone and connective tissue removed",
+        "percent": 71,
+        "source": "usda_food_database"
+      },
+      {
+        "name": "Lean only, bone, skin and fat removed",
+        "percent": 59,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Turkey breast",
+    "keywords": [
+      "turkey breast"
+    ],
+    "yields": [
+      {
+        "name": "Bone-in, cooked, pulled with skin",
+        "percent": 64,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "Bone-in, cooked, pulled no skin",
+        "percent": 57,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "Bone removed",
+        "percent": 90,
+        "source": "usda_food_database"
+      },
+      {
+        "name": "Lean only, bone, skin and fat removed",
+        "percent": 78,
+        "source": "usda_food_database"
+      },
+      {
+        "name": "Bone and connective tissue removed",
+        "percent": 86,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Turkey drumsticks",
+    "keywords": [
+      "turkey drumsticks"
+    ],
+    "yields": [
+      {
+        "name": "Cooked, pulled with skin",
+        "percent": 48,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "Cooked, pulled no skin",
+        "percent": 44,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Turkey leg quarters",
+    "keywords": [
+      "turkey leg quarters"
+    ],
+    "yields": [
+      {
+        "name": "Cooked, pulled with skin",
+        "percent": 53,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "Cooked, pulled no skin",
+        "percent": 48,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Turkey thighs",
+    "keywords": [
+      "turkey thighs"
+    ],
+    "yields": [
+      {
+        "name": "Bone-in, cooked, pulled with skin",
+        "percent": 54,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "Bone-in, cooked, pulled no skin",
+        "percent": 50,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Turkey wings",
+    "keywords": [
+      "turkey wings"
+    ],
+    "yields": [
+      {
+        "name": "Cooked, pulled no skin",
+        "percent": 33,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Ground turkey",
+    "keywords": [
+      "ground turkey"
+    ],
+    "yields": [
+      {
+        "name": "Cooked and drained",
+        "percent": 70,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Veal cutlets",
+    "keywords": [
+      "veal cutlets"
+    ],
+    "yields": [
+      {
+        "name": "Boneless, cooked",
+        "percent": 54,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Ground veal",
+    "keywords": [
+      "ground veal"
+    ],
+    "yields": [
+      {
+        "name": "Cooked",
+        "percent": 79,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Veal chuck roast",
+    "keywords": [
+      "veal chuck roast"
+    ],
+    "yields": [
+      {
+        "name": "Boneless, cooked",
+        "percent": 59,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Veal leg roast",
+    "keywords": [
+      "veal leg roast"
+    ],
+    "yields": [
+      {
+        "name": "Boneless, cooked",
+        "percent": 61,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Veal liver",
+    "keywords": [
+      "veal liver"
+    ],
+    "yields": [
+      {
+        "name": "Cooked",
+        "percent": 68,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Veal stew meat",
+    "keywords": [
+      "veal stew meat"
+    ],
+    "yields": [
+      {
+        "name": "Cooked",
+        "percent": 65,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Crab meat",
+    "keywords": [
+      "crab meat"
+    ],
+    "yields": [
+      {
+        "name": "Cooked meat, heated",
+        "percent": 97,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Crawfish",
+    "keywords": [
+      "crawfish"
+    ],
+    "yields": [
+      {
+        "name": "Live, cooked, picked tail meat",
+        "percent": 8,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "Peeled tail meat, heated",
+        "percent": 90,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Fish fillets",
+    "keywords": [
+      "salmon",
+      "swordfish",
+      "tuna",
+      "trout",
+      "catfish",
+      "hamachi",
+      "snapper",
+      "grouper",
+      "cod",
+      "flounder"
+    ],
+    "yields": [
+      {
+        "name": "Cooked",
+        "percent": 70,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Fish steaks",
+    "keywords": [
+      "fish steaks"
+    ],
+    "yields": [
+      {
+        "name": "Bone-in, cooked",
+        "percent": 66,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Halibut",
+    "keywords": [
+      "halibut"
+    ],
+    "yields": [
+      {
+        "name": "Skin-on fillet, baked, skin off",
+        "percent": 80,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "Skin-on fillet, steamed, skin off",
+        "percent": 77,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "Whole to dressed, head off",
+        "percent": 72,
+        "source": "alaska_sea_grant"
+      },
+      {
+        "name": "Whole to steaks",
+        "percent": 62,
+        "source": "alaska_sea_grant"
+      },
+      {
+        "name": "Whole to skin-on fillet",
+        "percent": 49,
+        "source": "alaska_sea_grant"
+      },
+      {
+        "name": "Whole to skinless fillet",
+        "percent": 41,
+        "source": "alaska_sea_grant"
+      }
+    ]
+  },
+  {
+    "food": "Walleye",
+    "keywords": [
+      "walleye"
+    ],
+    "yields": [
+      {
+        "name": "Skin-on fillet, baked, skin off",
+        "percent": 72,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Whitefish",
+    "keywords": [
+      "whitefish"
+    ],
+    "yields": [
+      {
+        "name": "Skin-on fillet, baked, skin off",
+        "percent": 78,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Clams",
+    "keywords": [
+      "clam"
+    ],
+    "yields": [
+      {
+        "name": "Shucked, cooked",
+        "percent": 50,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "Minced, cooked",
+        "percent": 66,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Oysters",
+    "keywords": [
+      "oyster"
+    ],
+    "yields": [
+      {
+        "name": "Shucked, cooked",
+        "percent": 50,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Mussels",
+    "keywords": [
+      "mussel"
+    ],
+    "yields": [
+      {
+        "name": "In shell, cooked and picked",
+        "percent": 29,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Smoked salmon",
+    "keywords": [
+      "smoked salmon"
+    ],
+    "yields": [
+      {
+        "name": "Skin off",
+        "percent": 71,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Scallops",
+    "keywords": [
+      "scallop"
+    ],
+    "yields": [
+      {
+        "name": "Cooked",
+        "percent": 53,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Shrimp",
+    "keywords": [
+      "shrimp"
+    ],
+    "yields": [
+      {
+        "name": "Shell on, headless, peeled and cooked",
+        "percent": 54,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "Peeled and deveined, cooked",
+        "percent": 62,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "Peeled, undeveined, cooked",
+        "percent": 72,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "Cooked frozen, thawed",
+        "percent": 83,
+        "source": "usda_food_buying_guide"
+      },
+      {
+        "name": "Tail and shell removed, raw",
+        "percent": 87,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Squid",
+    "keywords": [
+      "squid",
+      "calamari"
+    ],
+    "yields": [
+      {
+        "name": "Rings, cooked",
+        "percent": 67,
+        "source": "usda_food_buying_guide"
+      }
+    ]
+  },
+  {
+    "food": "Rockfish",
+    "keywords": [
+      "rockfish"
+    ],
+    "yields": [
+      {
+        "name": "Whole to dressed, head off",
+        "percent": 57,
+        "source": "alaska_sea_grant"
+      },
+      {
+        "name": "Whole to skin-on fillet",
+        "percent": 32,
+        "source": "alaska_sea_grant"
+      },
+      {
+        "name": "Whole to skinless fillet",
+        "percent": 27,
+        "source": "alaska_sea_grant"
+      }
+    ]
+  },
+  {
+    "food": "Sole",
+    "keywords": [
+      "sole"
+    ],
+    "yields": [
+      {
+        "name": "Whole to skinless fillet",
+        "percent": 28,
+        "source": "alaska_sea_grant"
+      },
+      {
+        "name": "Whole to dressed, head off",
+        "percent": 67,
+        "source": "alaska_sea_grant"
+      }
+    ]
+  },
+  {
+    "food": "Whole salmon",
+    "keywords": [
+      "whole salmon"
+    ],
+    "yields": [
+      {
+        "name": "Whole to dressed, head off",
+        "percent": 74,
+        "source": "alaska_sea_grant"
+      },
+      {
+        "name": "Head-on, gutted, to skin-on fillet",
+        "percent": 70,
+        "source": "fish_yield_chart"
+      }
+    ]
+  },
+  {
+    "food": "Whole snapper",
+    "keywords": [
+      "whole snapper"
+    ],
+    "yields": [
+      {
+        "name": "Head-on, gutted, to skin-on fillet",
+        "percent": 43.5,
+        "source": "fish_yield_chart"
+      }
+    ]
+  },
+  {
+    "food": "Whole grouper",
+    "keywords": [
+      "whole grouper"
+    ],
+    "yields": [
+      {
+        "name": "Head-on, gutted, to skinless fillet",
+        "percent": 42.5,
+        "source": "fish_yield_chart"
+      }
+    ]
+  },
+  {
+    "food": "Whole flounder",
+    "keywords": [
+      "whole flounder"
+    ],
+    "yields": [
+      {
+        "name": "To skinless fillet",
+        "percent": 35,
+        "source": "fish_yield_chart"
+      }
+    ]
+  },
+  {
+    "food": "Swordfish, bullet",
+    "keywords": [
+      "swordfish, bullet"
+    ],
+    "yields": [
+      {
+        "name": "To center cut loins",
+        "percent": 67.5,
+        "source": "fish_yield_chart"
+      }
+    ]
+  },
+  {
+    "food": "Tuna, bullet",
+    "keywords": [
+      "tuna, bullet"
+    ],
+    "yields": [
+      {
+        "name": "To untrimmed loins",
+        "percent": 62.5,
+        "source": "fish_yield_chart"
+      }
+    ]
+  },
+  {
+    "food": "Whole trout",
+    "keywords": [
+      "whole trout"
+    ],
+    "yields": [
+      {
+        "name": "To skin-on fillet",
+        "percent": 57.5,
+        "source": "fish_yield_chart"
+      }
+    ]
+  },
+  {
+    "food": "Whole mahi mahi",
+    "keywords": [
+      "whole mahi mahi"
+    ],
+    "yields": [
+      {
+        "name": "Headed and gutted, to skin-on fillet",
+        "percent": 52.5,
+        "source": "fish_yield_chart"
+      }
+    ]
+  },
+  {
+    "food": "Eggs",
+    "keywords": [
+      "egg"
+    ],
+    "yields": [
+      {
+        "name": "Shell removed",
+        "percent": 88,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Duck eggs",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Shell removed",
+        "percent": 88,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Goose eggs",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Shell removed",
+        "percent": 87,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Quail eggs",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Shell removed",
+        "percent": 92,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Egg, turkey, whole",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Shell removed",
+        "percent": 88,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Basil",
+    "keywords": [
+      "basil"
+    ],
+    "yields": [
+      {
+        "name": "Tough stems, flower heads and trimmings removed",
+        "percent": 64,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Dill weed",
+    "keywords": [
+      "dill"
+    ],
+    "yields": [
+      {
+        "name": "Tough stems and trimmings removed",
+        "percent": 59,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Thyme",
+    "keywords": [
+      "thyme"
+    ],
+    "yields": [
+      {
+        "name": "Stems removed",
+        "percent": 68,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Rosemary",
+    "keywords": [
+      "rosemary"
+    ],
+    "yields": [
+      {
+        "name": "Stems removed",
+        "percent": 65,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Mint",
+    "keywords": [
+      "mint"
+    ],
+    "yields": [
+      {
+        "name": "Stems removed",
+        "percent": 61,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Spearmint",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Stems removed",
+        "percent": 41,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Acerola",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Seed, stem end removed",
+        "percent": 80,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Breadfruit",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Core, skin removed",
+        "percent": 78,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Carissa",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Seeds, skin removed",
+        "percent": 86,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Cherimoya",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Seeds, skin and core removed",
+        "percent": 69,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Crabapples",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Core and stems removed",
+        "percent": 92,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Black currants",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Stems removed",
+        "percent": 98,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Red currants",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Stems removed",
+        "percent": 98,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Custard apple",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Seeds and skin removed",
+        "percent": 58,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Figs",
+    "keywords": [
+      "figs"
+    ],
+    "yields": [
+      {
+        "name": "Stems removed",
+        "percent": 99,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Ground cherries",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Husks removed",
+        "percent": 94,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Guavas, common",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Skin removed",
+        "percent": 78,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Guavas, strawberry",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Seeds, stem, and blossom end removed",
+        "percent": 85,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Jackfruit",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Seeds and skin removed",
+        "percent": 28,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Java-plum",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Seed removed",
+        "percent": 81,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Jujube",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Seeds removed",
+        "percent": 93,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Kumquats",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Seeds removed",
+        "percent": 93,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Longans",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Shell and seeds removed",
+        "percent": 53,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Loquats",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Seeds and skin removed",
+        "percent": 65,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Mammy-apple",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Seeds and skin removed",
+        "percent": 60,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Casaba melon",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Cavity contents, rind removed",
+        "percent": 60,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Persimmons, Fuyu or Hachiya",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Calyx, skin removed",
+        "percent": 84,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Persimmons, native",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Calyx, seeds removed",
+        "percent": 82,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Pitanga",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Seed, stem, and blossom end removed",
+        "percent": 88,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Plantains",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Skin and stems removed",
+        "percent": 65,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Pomelo",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Seeds, skin, and membrane removed",
+        "percent": 56,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Quinces",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Core, seeds, and parings removed",
+        "percent": 61,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Rhubarb",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Ends, leaves removed",
+        "percent": 75,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Roselle",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Seed pods and stem removed",
+        "percent": 61,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Rose-apples",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Caps and pits removed",
+        "percent": 67,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Sapodilla",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Seeds and skin removed",
+        "percent": 80,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Sapote, mamey",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Seeds and skin removed",
+        "percent": 69,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Soursop",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Seeds and skin removed",
+        "percent": 67,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Sugar-apples",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Seeds and skin removed",
+        "percent": 55,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Tamarinds",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Pods and seeds removed",
+        "percent": 34,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Feijoa",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Skin removed",
+        "percent": 57,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Asian pears",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Core and stem removed",
+        "percent": 91,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Dates, medjool",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Pits removed",
+        "percent": 92,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Kiwano",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Rind removed",
+        "percent": 64,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Amaranth leaves",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Tough stems removed",
+        "percent": 94,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Arrowhead root",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Skin and sprout removed",
+        "percent": 75,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Artichokes",
+    "keywords": [
+      "artichoke"
+    ],
+    "yields": [
+      {
+        "name": "Stem and inedible parts of bracts and flowers removed",
+        "percent": 40,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Bitter melon",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Tough stems and leaves removed",
+        "percent": 83,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Bamboo shoots",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Sheath removed",
+        "percent": 29,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Lima beans, in pod",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Pods and imperfect beans removed",
+        "percent": 44,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Green beans",
+    "keywords": [
+      "green bean"
+    ],
+    "yields": [
+      {
+        "name": "Ends, strings, trimmings removed",
+        "percent": 88,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Beets",
+    "keywords": [
+      "beets"
+    ],
+    "yields": [
+      {
+        "name": "Parings and part tops removed",
+        "percent": 67,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Broad beans",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Ends removed",
+        "percent": 97,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Burdock root",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Skin, root and tips removed",
+        "percent": 75,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Butterbur",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Leaves, stem ends, peels removed",
+        "percent": 88,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Savoy cabbage",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Outer leaves and core removed",
+        "percent": 80,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Cardoon",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Tough stems and leaves removed",
+        "percent": 49,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Yuca",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Skin removed",
+        "percent": 84,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Celery root",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Parings removed",
+        "percent": 86,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Celtuce",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Tough leaves and stems removed",
+        "percent": 75,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Belgian endive",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Root base and core removed",
+        "percent": 89,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Chicory roots",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Peels and tops removed",
+        "percent": 82,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Chrysanthemum, garland",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Stem ends removed",
+        "percent": 96,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Collard greens",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Stems removed",
+        "percent": 57,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Corn on the cob",
+    "keywords": [
+      "corn"
+    ],
+    "yields": [
+      {
+        "name": "Husk, silk, trimmings, cob removed",
+        "percent": 36,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Black-eyed peas, in pod",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Pods removed",
+        "percent": 51,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Cowpeas, young pods with seeds",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Ends and strings removed",
+        "percent": 91,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Long beans",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Ends removed",
+        "percent": 95,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Garden cress",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Stems, crowns and spoiled leaves removed",
+        "percent": 71,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Garlic",
+    "keywords": [
+      "garlic"
+    ],
+    "yields": [
+      {
+        "name": "Knob and skin removed",
+        "percent": 87,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Ginger",
+    "keywords": [
+      "ginger"
+    ],
+    "yields": [
+      {
+        "name": "Scrapings removed",
+        "percent": 93,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Gourd, white-flowered",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Ends, skin, and seeds removed",
+        "percent": 70,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Gourd, dishcloth",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Ribs, skin, stem and blossom end removed",
+        "percent": 73,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Drumstick leaves",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Stems removed",
+        "percent": 62,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Hyacinth-beans, immature seeds",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Ends and strings removed",
+        "percent": 93,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Sunchokes",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Parings removed",
+        "percent": 69,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Jute, potherb",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Tough leaves and stems removed",
+        "percent": 62,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Leeks",
+    "keywords": [
+      "leek"
+    ],
+    "yields": [
+      {
+        "name": "Tops, root end and skin removed",
+        "percent": 44,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Bibb or Boston lettuce",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Outer leaves and core removed",
+        "percent": 74,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Lotus root",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Skins and ends of lobes removed",
+        "percent": 79,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Red leaf lettuce",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Core and damaged outer leaves removed",
+        "percent": 80,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Mountain yam, hawaii",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Ends and skin removed",
+        "percent": 83,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Portobello mushrooms",
+    "keywords": [
+      "portobello"
+    ],
+    "yields": [
+      {
+        "name": "Trimmings removed",
+        "percent": 97,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Cremini mushrooms",
+    "keywords": [
+      "cremini",
+      "crimini"
+    ],
+    "yields": [
+      {
+        "name": "Trimmings removed",
+        "percent": 97,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Mustard spinach",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Trimmings removed",
+        "percent": 93,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "New Zealand spinach",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Large stems and roots removed",
+        "percent": 72,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Okra",
+    "keywords": [
+      "okra"
+    ],
+    "yields": [
+      {
+        "name": "Crown and tips removed",
+        "percent": 86,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Sweet onions",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Stem, root, and two outermost layers removed",
+        "percent": 84,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Snow or snap peas",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Ends and strings removed",
+        "percent": 94,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "English peas, in pod",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Pods and inedible peas removed",
+        "percent": 38,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Pigeonpeas, immature seeds",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Pods removed",
+        "percent": 48,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Pumpkin flowers",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Pistil and calyx removed",
+        "percent": 35,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Pumpkin leaves",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Stem and tough leaves removed",
+        "percent": 41,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Purslane",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Tough stems and leaves removed",
+        "percent": 76,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Daikon",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Tops and parings removed",
+        "percent": 79,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Salsify",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Scrapings and rootlets removed",
+        "percent": 87,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Sesbania flower",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Stems, pistil and calyx removed",
+        "percent": 85,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Edamame, in pod",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Pods removed",
+        "percent": 53,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Pattypan squash",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Stem ends removed",
+        "percent": 98,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Swamp cabbage",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Tough stems removed",
+        "percent": 77,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Sweet potato leaves",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Tough stems and bruised leaves removed",
+        "percent": 94,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Taro",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Ends and skin removed",
+        "percent": 86,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Taro leaves",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Stem, midrib and tough leaves removed",
+        "percent": 60,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Taro shoots",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Ends removed",
+        "percent": 88,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Green tomatoes",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Core and stem ends removed",
+        "percent": 91,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Water chestnuts",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Skin removed",
+        "percent": 77,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Waxgourd",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Stem, center and skin removed",
+        "percent": 71,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Winged beans, immature seeds",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Ends removed",
+        "percent": 98,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Yam",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Skin removed",
+        "percent": 86,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Jicama",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Ends and skin removed",
+        "percent": 92,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Borage",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Tough leaves and stems removed",
+        "percent": 80,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Dock",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Stalks removed",
+        "percent": 70,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Drumstick pods",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Hard outer covering and fibers removed",
+        "percent": 52,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Scotch kale",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Stems, tough part of midribs removed",
+        "percent": 61,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Green hot chiles",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Stem ends, seeds and core removed",
+        "percent": 73,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Shallots",
+    "keywords": [
+      "shallot"
+    ],
+    "yields": [
+      {
+        "name": "Skins removed",
+        "percent": 88,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Arrowroot",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Peel removed",
+        "percent": 85,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Wax beans",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Ends, strings, trimmings removed",
+        "percent": 88,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Red hot chiles",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Stem ends, seeds and core removed",
+        "percent": 73,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "White corn on the cob",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Husk, silk, trimmings, cob removed",
+        "percent": 36,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Enoki mushrooms",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Stems and trimmings removed",
+        "percent": 84,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Radicchio",
+    "keywords": [
+      "radicchio"
+    ],
+    "yields": [
+      {
+        "name": "Core and leaf ends removed",
+        "percent": 91,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Baby zucchini",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Ends removed",
+        "percent": 87,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Fennel",
+    "keywords": [
+      "fennel"
+    ],
+    "yields": [
+      {
+        "name": "Stalk, leaves and core removed",
+        "percent": 72,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Arugula",
+    "keywords": [
+      "arugula"
+    ],
+    "yields": [
+      {
+        "name": "Roots, stems and yellowed leaves removed",
+        "percent": 60,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Nopales",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Spines and dark spots removed",
+        "percent": 96,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Green cauliflower",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Leaf stalks, core and trimmings removed",
+        "percent": 61,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Lemongrass",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Tough stem removed",
+        "percent": 65,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Fava beans, tender pods",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Ends removed",
+        "percent": 97,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Grape leaves",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Tough stems removed",
+        "percent": 95,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Banana peppers",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Stem ends, seeds and core removed",
+        "percent": 82,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Serranos",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Stems removed",
+        "percent": 97,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Hungarian peppers",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Stems removed",
+        "percent": 88,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Fireweed, leaves",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Stems and flowers removed",
+        "percent": 35,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Oyster mushrooms",
+    "keywords": [
+      "oyster mushroom"
+    ],
+    "yields": [
+      {
+        "name": "Stems removed",
+        "percent": 89,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Wasabi, root",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Peel removed",
+        "percent": 77,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Breadfruit seeds",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Shells removed",
+        "percent": 68,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Pumpkin and squash seed kernels",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Hulls removed",
+        "percent": 74,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Safflower seed kernels",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Hulls removed",
+        "percent": 51,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Sunflower seed kernels",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Hulls removed",
+        "percent": 54,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Acorns",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Shells removed",
+        "percent": 62,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Almonds",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Shells removed",
+        "percent": 40,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Beechnuts",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Shells removed",
+        "percent": 61,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Brazilnuts",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Shells removed",
+        "percent": 51,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Butternuts",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Shells removed",
+        "percent": 27,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Chestnuts, chinese",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Shells removed",
+        "percent": 84,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Chestnuts, european",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Shells removed",
+        "percent": 74,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Coconut",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Shells (brown), skin, water removed",
+        "percent": 52,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Hazelnuts",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Shells removed",
+        "percent": 41,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Ginkgo nuts",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Shells removed",
+        "percent": 76,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Hickorynuts",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Shells removed",
+        "percent": 32,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Macadamia nuts",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Shells removed",
+        "percent": 31,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Pecans",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Shells removed",
+        "percent": 53,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Pilinuts",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Shells removed",
+        "percent": 19,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Pine nuts",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Shells removed",
+        "percent": 77,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Pine nuts, pinyon",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Shells removed",
+        "percent": 57,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Pistachio nuts",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Shells removed",
+        "percent": 53,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Black walnuts",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Shells removed",
+        "percent": 24,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Walnuts",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Shells removed",
+        "percent": 45,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Watermelon seed kernels",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Hard seed coat removed",
+        "percent": 37,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Chestnuts, japanese",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Shells removed",
+        "percent": 66,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Lotus seeds",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Shells removed",
+        "percent": 53,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Chicken back",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Bone removed",
+        "percent": 56,
+        "source": "usda_food_database"
+      },
+      {
+        "name": "Lean only, bone, skin and fat removed",
+        "percent": 29,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Chicken drumstick",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Lean only, bone, skin and fat removed",
+        "percent": 58,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Chicken leg",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Bone removed",
+        "percent": 73,
+        "source": "usda_food_database"
+      },
+      {
+        "name": "Lean only, bone, skin and fat removed",
+        "percent": 57,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Chicken neck",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Bone removed",
+        "percent": 64,
+        "source": "usda_food_database"
+      },
+      {
+        "name": "Lean only, bone, skin and fat removed",
+        "percent": 25,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Chicken wing",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Bone and connective tissue removed",
+        "percent": 62,
+        "source": "usda_food_database"
+      },
+      {
+        "name": "Lean only, bone, skin and fat removed",
+        "percent": 32,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Capon",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Bone removed",
+        "percent": 72,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Duck",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Bone removed",
+        "percent": 72,
+        "source": "usda_food_database"
+      },
+      {
+        "name": "Lean only, bone, skin and fat removed",
+        "percent": 34,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Wild duck",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Bone, handling loss removed",
+        "percent": 60,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Wild duck, breast",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Lean only, bone, skin and fat removed",
+        "percent": 54,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Goose",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Bone removed",
+        "percent": 81,
+        "source": "usda_food_database"
+      },
+      {
+        "name": "Lean only, bone, skin and fat removed",
+        "percent": 47,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Guinea hen",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Bone removed",
+        "percent": 83,
+        "source": "usda_food_database"
+      },
+      {
+        "name": "Lean only, bone, skin and fat removed",
+        "percent": 64,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Pheasant",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Bone removed",
+        "percent": 86,
+        "source": "usda_food_database"
+      },
+      {
+        "name": "Lean only, bone, skin and fat removed",
+        "percent": 76,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Quail",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Bone removed",
+        "percent": 90,
+        "source": "usda_food_database"
+      },
+      {
+        "name": "Lean only, bone, skin and fat removed",
+        "percent": 76,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Squab (pigeon)",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Bone removed",
+        "percent": 77,
+        "source": "usda_food_database"
+      },
+      {
+        "name": "Lean only, bone, skin and fat removed",
+        "percent": 65,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Turkey leg",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Bone removed",
+        "percent": 83,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Turkey wing",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Bone removed",
+        "percent": 67,
+        "source": "usda_food_database"
+      },
+      {
+        "name": "Lean only, bone, skin and fat removed",
+        "percent": 40,
+        "source": "usda_food_database"
+      },
+      {
+        "name": "Bone and connective tissue removed",
+        "percent": 62,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Turkey back",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Lean only, bone, skin and fat removed",
+        "percent": 38,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Cornish game hens",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Bone removed",
+        "percent": 61,
+        "source": "usda_food_database"
+      },
+      {
+        "name": "Lean only, bone, skin and fat removed",
+        "percent": 43,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Turkey drumstick",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Lean only, bone, skin and fat removed",
+        "percent": 61,
+        "source": "usda_food_database"
+      },
+      {
+        "name": "Bone and connective tissue removed",
+        "percent": 67,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Turkey thigh",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Lean only, bone, skin and fat removed",
+        "percent": 68,
+        "source": "usda_food_database"
+      },
+      {
+        "name": "Bone and connective tissue removed",
+        "percent": 81,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Pork belly",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Skin removed",
+        "percent": 93,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Fresh ham, whole",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Bone and skin removed",
+        "percent": 83,
+        "source": "usda_food_database"
+      },
+      {
+        "name": "Lean only, bone, skin and fat removed",
+        "percent": 65,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Fresh ham, rump half",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Connective tissue, bone, skin removed",
+        "percent": 83,
+        "source": "usda_food_database"
+      },
+      {
+        "name": "Lean only, bone, fat removed",
+        "percent": 75,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Fresh ham, shank half",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Connective tissue, bone, skin removed",
+        "percent": 72,
+        "source": "usda_food_database"
+      },
+      {
+        "name": "Lean only, bone, fat removed",
+        "percent": 68,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Pork loin, whole",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Bone removed",
+        "percent": 78,
+        "source": "usda_food_database"
+      },
+      {
+        "name": "Lean only, bone, fat removed",
+        "percent": 70,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Pork loin, blade, bone-in",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Bone, connective tissue removed",
+        "percent": 74,
+        "source": "usda_food_database"
+      },
+      {
+        "name": "Lean only, bone, fat removed",
+        "percent": 64,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Pork loin, center loin (chops), bone-in",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Bone, connective tissue removed",
+        "percent": 75,
+        "source": "usda_food_database"
+      },
+      {
+        "name": "Lean only, bone, fat removed",
+        "percent": 69,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Pork loin, center rib, bone-in",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Bone, connective tissue removed",
+        "percent": 66,
+        "source": "usda_food_database"
+      },
+      {
+        "name": "Lean only, bone, fat removed",
+        "percent": 60,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Pork loin, sirloin, bone-in",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Bone, connective tissue removed",
+        "percent": 73,
+        "source": "usda_food_database"
+      },
+      {
+        "name": "Lean only, bone, fat removed",
+        "percent": 67,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Pork loin, tenderloin",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Lean only, bone, fat removed",
+        "percent": 95,
+        "source": "usda_food_database"
+      },
+      {
+        "name": "Connective tissue removed",
+        "percent": 95,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Pork loin, top loin (chops), boneless",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Connective tissue removed",
+        "percent": 88,
+        "source": "usda_food_database"
+      },
+      {
+        "name": "Lean only, fat removed",
+        "percent": 83,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Pork shoulder, whole",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Bone and skin removed",
+        "percent": 75,
+        "source": "usda_food_database"
+      },
+      {
+        "name": "Lean only, bone, skin and fat removed",
+        "percent": 61,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Pork shoulder, arm picnic",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Bone, connective tissue removed",
+        "percent": 78,
+        "source": "usda_food_database"
+      },
+      {
+        "name": "Lean only, bone, fat removed",
+        "percent": 68,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Pork shoulder, (Boston butt), blade (steaks)",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Bone, connective tissue removed",
+        "percent": 76,
+        "source": "usda_food_database"
+      },
+      {
+        "name": "Lean only, bone, fat removed",
+        "percent": 68,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Pork spareribs",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Bone removed",
+        "percent": 70,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Pork loin, center loin (chops), boneless",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Lean only, fat removed",
+        "percent": 84,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Pork cured, ham, center slice, country-style",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Lean only, bone, skin and fat removed",
+        "percent": 85,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Pork backribs",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Bone, connective tissue removed",
+        "percent": 63,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Pork loin, center rib, boneless",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Connective tissue removed",
+        "percent": 89,
+        "source": "usda_food_database"
+      },
+      {
+        "name": "Lean only, fat removed",
+        "percent": 78,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Pork loin, country-style ribs",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Bone, connective tissue removed",
+        "percent": 65,
+        "source": "usda_food_database"
+      },
+      {
+        "name": "Lean only, bone, fat removed",
+        "percent": 59,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Pork loin, sirloin, boneless",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Connective tissue removed",
+        "percent": 94,
+        "source": "usda_food_database"
+      },
+      {
+        "name": "Lean only, fat removed",
+        "percent": 93,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Pork loin, top loin (roasts), boneless",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Connective tissue removed",
+        "percent": 84,
+        "source": "usda_food_database"
+      },
+      {
+        "name": "Lean only, fat removed",
+        "percent": 84,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Pork loin backribs, bone-in",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Lean only, bone, fat removed",
+        "percent": 50,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Pork loin, blade, boneless",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Lean only, fat removed",
+        "percent": 87,
+        "source": "usda_food_database"
+      },
+      {
+        "name": "Connective tissue removed",
+        "percent": 93,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Beef brisket, whole",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Lean only, fat removed",
+        "percent": 70,
+        "source": "usda_food_database"
+      },
+      {
+        "name": "Connective tissue removed",
+        "percent": 99,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Beef flank, steak",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Lean only, bone, fat removed",
+        "percent": 96,
+        "source": "usda_food_database"
+      },
+      {
+        "name": "Lean only, fat removed",
+        "percent": 97,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Beef rib, eye, small end (ribs 10-12)",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Connective tissue removed",
+        "percent": 96,
+        "source": "usda_food_database"
+      },
+      {
+        "name": "Lean only, fat removed",
+        "percent": 75,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Beef rib, shortribs",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Bone removed",
+        "percent": 73,
+        "source": "usda_food_database"
+      },
+      {
+        "name": "Lean only, bone, fat removed",
+        "percent": 41,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Beef shank crosscuts",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Lean only, bone, fat removed",
+        "percent": 60,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Beef short loin, porterhouse steak",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Lean only, bone, fat removed",
+        "percent": 65,
+        "source": "usda_food_database"
+      },
+      {
+        "name": "Bone and connective tissue removed",
+        "percent": 77,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Beef short loin, t-bone steak, bone-in",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Lean only, bone, fat removed",
+        "percent": 61,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Beef chuck, under blade pot roast or steak, boneless",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Lean only, fat removed",
+        "percent": 81,
+        "source": "usda_food_database"
+      },
+      {
+        "name": "Connective tissue removed",
+        "percent": 94,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Beef chuck, under blade center steak, boneless, Denver Cut",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Lean only, fat removed",
+        "percent": 95,
+        "source": "usda_food_database"
+      },
+      {
+        "name": "Connective tissue removed",
+        "percent": 98,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Beef round, tip round roast",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Bone and connective tissue removed",
+        "percent": 96,
+        "source": "usda_food_database"
+      },
+      {
+        "name": "Lean only, bone, fat removed",
+        "percent": 92,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Beef shoulder top blade steak, boneless",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Lean only, fat removed",
+        "percent": 84,
+        "source": "usda_food_database"
+      },
+      {
+        "name": "Connective tissue removed",
+        "percent": 85,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Beef brisket, flat half, boneless",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Lean only, fat removed",
+        "percent": 90,
+        "source": "usda_food_database"
+      },
+      {
+        "name": "Connective tissue removed",
+        "percent": 99,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Beef shoulder pot roast or steak, boneless",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Lean only, fat removed",
+        "percent": 93,
+        "source": "usda_food_database"
+      },
+      {
+        "name": "Connective tissue removed",
+        "percent": 94,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Beef brisket, flat half",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Bone and connective tissue removed",
+        "percent": 99,
+        "source": "usda_food_database"
+      },
+      {
+        "name": "Lean only, bone, fat removed",
+        "percent": 72,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Beef brisket, point half",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Connective tissue removed",
+        "percent": 99,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Beef chuck, arm pot roast",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Bone and connective tissue removed",
+        "percent": 79,
+        "source": "usda_food_database"
+      },
+      {
+        "name": "Lean only, bone, fat removed",
+        "percent": 63,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Beef chuck, blade roast",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Bone removed",
+        "percent": 81,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Beef rib, whole (ribs 6-12)",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Bone removed",
+        "percent": 84,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Beef rib, large end (ribs 6-9)",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Bone removed",
+        "percent": 84,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Beef rib, small end (ribs 10-12)",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Bone and connective tissue removed",
+        "percent": 95,
+        "source": "usda_food_database"
+      },
+      {
+        "name": "Lean only, bone, fat removed",
+        "percent": 75,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Beef round, full cut",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Bone removed",
+        "percent": 94,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Beef round, bottom round, steak",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Bone and connective tissue removed",
+        "percent": 98,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Beef round, eye of round roast",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Bone and connective tissue removed",
+        "percent": 97,
+        "source": "usda_food_database"
+      },
+      {
+        "name": "Lean only, bone, fat removed",
+        "percent": 90,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Beef round, tip round",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Connective tissue removed",
+        "percent": 96,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Beef short loin, t-bone steak",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Bone and connective tissue removed",
+        "percent": 75,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Beef short loin, top loin steak",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Bone and connective tissue removed",
+        "percent": 90,
+        "source": "usda_food_database"
+      },
+      {
+        "name": "Lean only, bone, fat removed",
+        "percent": 76,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Beef loin, top loin",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Bone and connective tissue removed",
+        "percent": 90,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Beef tenderloin, steak",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Bone and connective tissue removed",
+        "percent": 98,
+        "source": "usda_food_database"
+      },
+      {
+        "name": "Lean only, bone, fat removed",
+        "percent": 80,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Beef top sirloin steak",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Bone and connective tissue removed",
+        "percent": 97,
+        "source": "usda_food_database"
+      },
+      {
+        "name": "Lean only, bone, fat removed",
+        "percent": 84,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Beef bottom sirloin, tri-tip roast",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Bone and connective tissue removed",
+        "percent": 99,
+        "source": "usda_food_database"
+      },
+      {
+        "name": "Lean only, bone, fat removed",
+        "percent": 94,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Lamb foreshank",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Bone removed",
+        "percent": 48,
+        "source": "usda_food_database"
+      },
+      {
+        "name": "Lean only, bone, fat removed",
+        "percent": 41,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Lamb leg, whole (shank and sirloin)",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Bone removed",
+        "percent": 79,
+        "source": "usda_food_database"
+      },
+      {
+        "name": "Lean only, bone, fat removed",
+        "percent": 64,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Lamb leg, shank half",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Bone removed",
+        "percent": 80,
+        "source": "usda_food_database"
+      },
+      {
+        "name": "Lean only, bone, fat removed",
+        "percent": 69,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Lamb leg, sirloin half",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Bone removed",
+        "percent": 77,
+        "source": "usda_food_database"
+      },
+      {
+        "name": "Lean only, bone, fat removed",
+        "percent": 57,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Lamb loin",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Bone removed",
+        "percent": 79,
+        "source": "usda_food_database"
+      },
+      {
+        "name": "Lean only, bone, fat removed",
+        "percent": 54,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Lamb rib",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Bone removed",
+        "percent": 73,
+        "source": "usda_food_database"
+      },
+      {
+        "name": "Lean only, bone, fat removed",
+        "percent": 43,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Lamb shoulder, arm",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Bone removed",
+        "percent": 83,
+        "source": "usda_food_database"
+      },
+      {
+        "name": "Lean only, bone, fat removed",
+        "percent": 63,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Lamb shoulder, blade",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Bone removed",
+        "percent": 76,
+        "source": "usda_food_database"
+      },
+      {
+        "name": "Lean only, bone, fat removed",
+        "percent": 60,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Veal leg (top round)",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Lean only, fat removed",
+        "percent": 98,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Veal loin",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Bone and connective tissue removed",
+        "percent": 71,
+        "source": "usda_food_database"
+      },
+      {
+        "name": "Lean only, bone, fat removed",
+        "percent": 60,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Veal rib",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Bone removed",
+        "percent": 65,
+        "source": "usda_food_database"
+      },
+      {
+        "name": "Lean only, bone, fat removed",
+        "percent": 60,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Veal shoulder",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Bone removed",
+        "percent": 72,
+        "source": "usda_food_database"
+      },
+      {
+        "name": "Lean only, bone, fat removed",
+        "percent": 69,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Veal shoulder, arm",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Bone removed",
+        "percent": 79,
+        "source": "usda_food_database"
+      },
+      {
+        "name": "Lean only, bone, fat removed",
+        "percent": 75,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Veal shoulder, blade chop",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Bone and connective tissue removed",
+        "percent": 78,
+        "source": "usda_food_database"
+      },
+      {
+        "name": "Lean only, bone, fat removed",
+        "percent": 70,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Veal sirloin",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Bone removed",
+        "percent": 75,
+        "source": "usda_food_database"
+      },
+      {
+        "name": "Lean only, bone, fat removed",
+        "percent": 69,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Veal shank (fore and hind)",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Bone removed",
+        "percent": 71,
+        "source": "usda_food_database"
+      },
+      {
+        "name": "Lean only, bone, fat removed",
+        "percent": 70,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Veal shank",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Lean only, bone, fat removed",
+        "percent": 49,
+        "source": "usda_food_database"
+      },
+      {
+        "name": "Bone and connective tissue removed",
+        "percent": 51,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Beef chuck, short ribs, boneless",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Lean only, fat removed",
+        "percent": 74,
+        "source": "usda_food_database"
+      },
+      {
+        "name": "Connective tissue removed",
+        "percent": 93,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Beef chuck eye Country-Style ribs, boneless",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Lean only, fat removed",
+        "percent": 78,
+        "source": "usda_food_database"
+      },
+      {
+        "name": "Connective tissue removed",
+        "percent": 91,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Beef chuck eye steak, boneless",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Lean only, fat removed",
+        "percent": 73,
+        "source": "usda_food_database"
+      },
+      {
+        "name": "Connective tissue removed",
+        "percent": 90,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Beef chuck, mock tender steak, boneless",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Lean only, fat removed",
+        "percent": 94,
+        "source": "usda_food_database"
+      },
+      {
+        "name": "Connective tissue removed",
+        "percent": 96,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Beef rib eye steak/roast, bone-in, lip-on",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Lean only, bone, fat removed",
+        "percent": 65,
+        "source": "usda_food_database"
+      },
+      {
+        "name": "Bone and connective tissue removed",
+        "percent": 86,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Beef rib eye steak/roast, boneless, lip-on",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Lean only, fat removed",
+        "percent": 76,
+        "source": "usda_food_database"
+      },
+      {
+        "name": "Connective tissue removed",
+        "percent": 96,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Beef plate steak, boneless, inside skirt",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Lean only, fat removed",
+        "percent": 93,
+        "source": "usda_food_database"
+      },
+      {
+        "name": "Connective tissue removed",
+        "percent": 99,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Beef plate steak, boneless, outside skirt",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Lean only, fat removed",
+        "percent": 92,
+        "source": "usda_food_database"
+      },
+      {
+        "name": "Connective tissue removed",
+        "percent": 99,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Beef rib eye steak, boneless, lip off",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Lean only, fat removed",
+        "percent": 76,
+        "source": "usda_food_database"
+      },
+      {
+        "name": "Connective tissue removed",
+        "percent": 96,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Beef rib, back ribs, bone-in",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Lean only, bone, fat removed",
+        "percent": 36,
+        "source": "usda_food_database"
+      },
+      {
+        "name": "Bone and connective tissue removed",
+        "percent": 48,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Beef loin, top sirloin petite roast/filet, boneless",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Lean only, fat removed",
+        "percent": 89,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Beef loin, top sirloin cap steak, boneless",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Lean only, fat removed",
+        "percent": 80,
+        "source": "usda_food_database"
+      },
+      {
+        "name": "Connective tissue removed",
+        "percent": 93,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Beef top loin petite roast/filet, boneless",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Lean only, fat removed",
+        "percent": 80,
+        "source": "usda_food_database"
+      },
+      {
+        "name": "Connective tissue removed",
+        "percent": 89,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Beef ribeye petite roast/filet, boneless",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Lean only, fat removed",
+        "percent": 94,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Beef ribeye cap steak, boneless",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Lean only, fat removed",
+        "percent": 88,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Beef round, top round steak, boneless",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Connective tissue removed",
+        "percent": 99,
+        "source": "usda_food_database"
+      },
+      {
+        "name": "Lean only, fat removed",
+        "percent": 99,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Beef round, top round roast, boneless",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Connective tissue removed",
+        "percent": 99,
+        "source": "usda_food_database"
+      },
+      {
+        "name": "Lean only, fat removed",
+        "percent": 98,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Beef round, eye of round roast, boneless",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Connective tissue removed",
+        "percent": 99,
+        "source": "usda_food_database"
+      },
+      {
+        "name": "Lean only, fat removed",
+        "percent": 98,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Beef round, eye of round steak, boneless",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Connective tissue removed",
+        "percent": 99,
+        "source": "usda_food_database"
+      },
+      {
+        "name": "Lean only, fat removed",
+        "percent": 98,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Beef loin, tenderloin roast, boneless",
+    "keywords": [
+      "beef tenderloin"
+    ],
+    "yields": [
+      {
+        "name": "Connective tissue removed",
+        "percent": 99,
+        "source": "usda_food_database"
+      },
+      {
+        "name": "Lean only, fat removed",
+        "percent": 96,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Beef loin, top loin steak, boneless, lip off",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Connective tissue removed",
+        "percent": 91,
+        "source": "usda_food_database"
+      },
+      {
+        "name": "Lean only, fat removed",
+        "percent": 87,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Beef loin, tenderloin steak, boneless",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Connective tissue removed",
+        "percent": 99,
+        "source": "usda_food_database"
+      },
+      {
+        "name": "Lean only, fat removed",
+        "percent": 98,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Beef loin, top loin steak, boneless, lip-on",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Lean only, fat removed",
+        "percent": 78,
+        "source": "usda_food_database"
+      },
+      {
+        "name": "Connective tissue removed",
+        "percent": 93,
+        "source": "usda_food_database"
+      },
+      {
+        "name": "Connective tissue, fat removed",
+        "percent": 79,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Beef chuck, clod roast",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Lean only, bone, fat removed",
+        "percent": 91,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Beef round, bottom round, roast",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Lean only, bone, fat removed",
+        "percent": 87,
+        "source": "usda_food_database"
+      }
+    ]
+  },
+  {
+    "food": "Beef round, top round, steak",
+    "keywords": [],
+    "yields": [
+      {
+        "name": "Lean only, fat removed",
+        "percent": 94,
+        "source": "usda_food_database"
+      }
+    ]
+  }
+]

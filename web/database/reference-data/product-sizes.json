@@ -1,0 +1,1619 @@
+[
+  {
+    "productId": "u4310110",
+    "gramsPerEach": 14.2,
+    "gramsPerMl": 0.4776,
+    "eachWeightSource": "estimate",
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "n502919",
+    "gramsPerEach": null,
+    "gramsPerMl": 0.5706,
+    "eachWeightSource": null,
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "u4963898",
+    "gramsPerEach": null,
+    "gramsPerMl": 0.5706,
+    "eachWeightSource": null,
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "u8002010",
+    "gramsPerEach": 113.4,
+    "gramsPerMl": null,
+    "eachWeightSource": "estimate",
+    "cupWeightSource": null
+  },
+  {
+    "productId": "usf-butter",
+    "gramsPerEach": 453.6,
+    "gramsPerMl": null,
+    "eachWeightSource": "pack_size",
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "u6078737",
+    "gramsPerEach": 18.0,
+    "gramsPerMl": 1.0271,
+    "eachWeightSource": "standard",
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "u827428",
+    "gramsPerEach": 44.0,
+    "gramsPerMl": null,
+    "eachWeightSource": "standard",
+    "cupWeightSource": null
+  },
+  {
+    "productId": "u4788147",
+    "gramsPerEach": null,
+    "gramsPerMl": 0.4776,
+    "eachWeightSource": null,
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "u2293124",
+    "gramsPerEach": 113.4,
+    "gramsPerMl": null,
+    "eachWeightSource": "pack_size",
+    "cupWeightSource": null
+  },
+  {
+    "productId": "u8985137",
+    "gramsPerEach": null,
+    "gramsPerMl": 0.5706,
+    "eachWeightSource": null,
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "n502932",
+    "gramsPerEach": null,
+    "gramsPerMl": 0.4776,
+    "eachWeightSource": null,
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "u1293125",
+    "gramsPerEach": 9.36,
+    "gramsPerMl": 0.7185,
+    "eachWeightSource": "pack_size",
+    "cupWeightSource": "estimate"
+  },
+  {
+    "productId": "u7332372",
+    "gramsPerEach": null,
+    "gramsPerMl": 0.4776,
+    "eachWeightSource": null,
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "u4295465",
+    "gramsPerEach": null,
+    "gramsPerMl": 0.4776,
+    "eachWeightSource": null,
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "u6330504",
+    "gramsPerEach": null,
+    "gramsPerMl": 0.4227,
+    "eachWeightSource": null,
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "u2580348",
+    "gramsPerEach": null,
+    "gramsPerMl": 0.4227,
+    "eachWeightSource": null,
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "u1023221",
+    "gramsPerEach": null,
+    "gramsPerMl": 0.4776,
+    "eachWeightSource": null,
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "u2362416",
+    "gramsPerEach": 21.3,
+    "gramsPerMl": 0.4776,
+    "eachWeightSource": "estimate",
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "u998294",
+    "gramsPerEach": null,
+    "gramsPerMl": 0.9595,
+    "eachWeightSource": null,
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "u7635261",
+    "gramsPerEach": null,
+    "gramsPerMl": 0.9595,
+    "eachWeightSource": null,
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "u1119091",
+    "gramsPerEach": null,
+    "gramsPerMl": 1.0144,
+    "eachWeightSource": null,
+    "cupWeightSource": "estimate"
+  },
+  {
+    "productId": "n502931",
+    "gramsPerEach": null,
+    "gramsPerMl": 0.4776,
+    "eachWeightSource": null,
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "n502913",
+    "gramsPerEach": 1030.0,
+    "gramsPerMl": 1.0313,
+    "eachWeightSource": "estimate",
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "u7537835",
+    "gramsPerEach": 221.0,
+    "gramsPerMl": null,
+    "eachWeightSource": "pack_size",
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "u4624225",
+    "gramsPerEach": 221.0,
+    "gramsPerMl": null,
+    "eachWeightSource": "pack_size",
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "u8814619",
+    "gramsPerEach": 221.0,
+    "gramsPerMl": null,
+    "eachWeightSource": "pack_size",
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "u184937",
+    "gramsPerEach": 28.35,
+    "gramsPerMl": null,
+    "eachWeightSource": "estimate",
+    "cupWeightSource": null
+  },
+  {
+    "productId": "u2003986",
+    "gramsPerEach": null,
+    "gramsPerMl": 1.1201,
+    "eachWeightSource": null,
+    "cupWeightSource": "estimate"
+  },
+  {
+    "productId": "u1333780",
+    "gramsPerEach": 4.0,
+    "gramsPerMl": null,
+    "eachWeightSource": "standard",
+    "cupWeightSource": null
+  },
+  {
+    "productId": "u5331483",
+    "gramsPerEach": null,
+    "gramsPerMl": 0.8454,
+    "eachWeightSource": null,
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "u5822637",
+    "gramsPerEach": null,
+    "gramsPerMl": 1.0736,
+    "eachWeightSource": null,
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "u1971605",
+    "gramsPerEach": null,
+    "gramsPerMl": 1.3526,
+    "eachWeightSource": null,
+    "cupWeightSource": "estimate"
+  },
+  {
+    "productId": "n502845",
+    "gramsPerEach": null,
+    "gramsPerMl": 0.0507,
+    "eachWeightSource": null,
+    "cupWeightSource": "estimate"
+  },
+  {
+    "productId": "u9132382",
+    "gramsPerEach": null,
+    "gramsPerMl": 0.9003,
+    "eachWeightSource": null,
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "u5175377",
+    "gramsPerEach": null,
+    "gramsPerMl": 1.0144,
+    "eachWeightSource": null,
+    "cupWeightSource": "estimate"
+  },
+  {
+    "productId": "n502871",
+    "gramsPerEach": null,
+    "gramsPerMl": 0.951,
+    "eachWeightSource": null,
+    "cupWeightSource": "estimate"
+  },
+  {
+    "productId": "u4333597",
+    "gramsPerEach": null,
+    "gramsPerMl": 0.5748,
+    "eachWeightSource": null,
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "n502885",
+    "gramsPerEach": 5.0,
+    "gramsPerMl": 0.5706,
+    "eachWeightSource": "estimate",
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "u3673308",
+    "gramsPerEach": null,
+    "gramsPerMl": 1.2173,
+    "eachWeightSource": null,
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "u7863301",
+    "gramsPerEach": null,
+    "gramsPerMl": 1.268,
+    "eachWeightSource": null,
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "wcw-cinnamon",
+    "gramsPerEach": 2.8,
+    "gramsPerMl": null,
+    "eachWeightSource": "standard",
+    "cupWeightSource": null
+  },
+  {
+    "productId": "u5981055",
+    "gramsPerEach": null,
+    "gramsPerMl": 0.355,
+    "eachWeightSource": null,
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "u4678266",
+    "gramsPerEach": null,
+    "gramsPerMl": 0.4734,
+    "eachWeightSource": null,
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "u2402909",
+    "gramsPerEach": 2892.0,
+    "gramsPerMl": 1.0398,
+    "eachWeightSource": "pack_size",
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "u1053769",
+    "gramsPerEach": 7.0,
+    "gramsPerMl": 0.6551,
+    "eachWeightSource": "estimate",
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "n502865",
+    "gramsPerEach": null,
+    "gramsPerMl": 1.2173,
+    "eachWeightSource": null,
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "u2228849",
+    "gramsPerEach": null,
+    "gramsPerMl": 0.5706,
+    "eachWeightSource": null,
+    "cupWeightSource": "estimate"
+  },
+  {
+    "productId": "u8172793",
+    "gramsPerEach": 3118.0,
+    "gramsPerMl": 1.082,
+    "eachWeightSource": "pack_size",
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "u5333711",
+    "gramsPerEach": 4.5,
+    "gramsPerMl": 0.5706,
+    "eachWeightSource": "estimate",
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "u9328972",
+    "gramsPerEach": null,
+    "gramsPerMl": 1.0144,
+    "eachWeightSource": null,
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "u2554244",
+    "gramsPerEach": null,
+    "gramsPerMl": 1.0398,
+    "eachWeightSource": null,
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "u4175479",
+    "gramsPerEach": null,
+    "gramsPerMl": 0.782,
+    "eachWeightSource": null,
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "u7463482",
+    "gramsPerEach": 5.0,
+    "gramsPerMl": 0.5706,
+    "eachWeightSource": "estimate",
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "u190025",
+    "gramsPerEach": null,
+    "gramsPerMl": 1.1497,
+    "eachWeightSource": null,
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "u3293289",
+    "gramsPerEach": null,
+    "gramsPerMl": null,
+    "eachWeightSource": null,
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "usf-marinara",
+    "gramsPerEach": 2950.0,
+    "gramsPerMl": 1.0651,
+    "eachWeightSource": "pack_size",
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "usf-mayo",
+    "gramsPerEach": null,
+    "gramsPerMl": 0.9299,
+    "eachWeightSource": null,
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "wcw-chocolate",
+    "gramsPerEach": null,
+    "gramsPerMl": 0.7185,
+    "eachWeightSource": null,
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "u1147777",
+    "gramsPerEach": null,
+    "gramsPerMl": 0.7185,
+    "eachWeightSource": null,
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "u4101324",
+    "gramsPerEach": null,
+    "gramsPerMl": 0.951,
+    "eachWeightSource": null,
+    "cupWeightSource": "estimate"
+  },
+  {
+    "productId": "u4364063",
+    "gramsPerEach": null,
+    "gramsPerMl": 1.0525,
+    "eachWeightSource": null,
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "usf-panko",
+    "gramsPerEach": null,
+    "gramsPerMl": 0.2113,
+    "eachWeightSource": null,
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "wcw-pecans",
+    "gramsPerEach": null,
+    "gramsPerMl": 0.4776,
+    "eachWeightSource": null,
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "u9336033",
+    "gramsPerEach": 8.0,
+    "gramsPerMl": 0.5495,
+    "eachWeightSource": "estimate",
+    "cupWeightSource": "estimate"
+  },
+  {
+    "productId": "u8884553",
+    "gramsPerEach": null,
+    "gramsPerMl": 0.5706,
+    "eachWeightSource": null,
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "u3594975",
+    "gramsPerEach": null,
+    "gramsPerMl": 0.5199,
+    "eachWeightSource": null,
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "u9220906",
+    "gramsPerEach": null,
+    "gramsPerMl": 0.6594,
+    "eachWeightSource": null,
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "u1627215",
+    "gramsPerEach": null,
+    "gramsPerMl": 0.4776,
+    "eachWeightSource": null,
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "u5629720",
+    "gramsPerEach": null,
+    "gramsPerMl": 0.5453,
+    "eachWeightSource": null,
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "u5635602",
+    "gramsPerEach": null,
+    "gramsPerMl": 0.541,
+    "eachWeightSource": null,
+    "cupWeightSource": "estimate"
+  },
+  {
+    "productId": "u7373905",
+    "gramsPerEach": null,
+    "gramsPerMl": 1.2258,
+    "eachWeightSource": null,
+    "cupWeightSource": "estimate"
+  },
+  {
+    "productId": "u7945967",
+    "gramsPerEach": 6.0,
+    "gramsPerMl": null,
+    "eachWeightSource": "standard",
+    "cupWeightSource": null
+  },
+  {
+    "productId": "u3051265",
+    "gramsPerEach": null,
+    "gramsPerMl": 0.689,
+    "eachWeightSource": null,
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "u8002164",
+    "gramsPerEach": null,
+    "gramsPerMl": 1.1497,
+    "eachWeightSource": null,
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "u5446984",
+    "gramsPerEach": 4.5,
+    "gramsPerMl": null,
+    "eachWeightSource": "standard",
+    "cupWeightSource": null
+  },
+  {
+    "productId": "u9123951",
+    "gramsPerEach": null,
+    "gramsPerMl": 0.7608,
+    "eachWeightSource": null,
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "n515527",
+    "gramsPerEach": null,
+    "gramsPerMl": 1.1412,
+    "eachWeightSource": null,
+    "cupWeightSource": "estimate"
+  },
+  {
+    "productId": "u4082368",
+    "gramsPerEach": 2892.0,
+    "gramsPerMl": 1.0398,
+    "eachWeightSource": "pack_size",
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "usf-paste",
+    "gramsPerEach": 3147.0,
+    "gramsPerMl": 1.1074,
+    "eachWeightSource": "pack_size",
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "u3637113",
+    "gramsPerEach": null,
+    "gramsPerMl": 1.1497,
+    "eachWeightSource": null,
+    "cupWeightSource": "estimate"
+  },
+  {
+    "productId": "u1050667",
+    "gramsPerEach": null,
+    "gramsPerMl": 1.1074,
+    "eachWeightSource": null,
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "u7330202",
+    "gramsPerEach": null,
+    "gramsPerMl": 1.0525,
+    "eachWeightSource": null,
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "u7058803",
+    "gramsPerEach": 2892.0,
+    "gramsPerMl": 1.0144,
+    "eachWeightSource": "pack_size",
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "u5638051",
+    "gramsPerEach": null,
+    "gramsPerMl": 0.7185,
+    "eachWeightSource": null,
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "u7143795",
+    "gramsPerEach": null,
+    "gramsPerMl": 1.1497,
+    "eachWeightSource": null,
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "u8009656",
+    "gramsPerEach": null,
+    "gramsPerMl": 0.6298,
+    "eachWeightSource": null,
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "n502881",
+    "gramsPerEach": null,
+    "gramsPerMl": 1.099,
+    "eachWeightSource": null,
+    "cupWeightSource": "estimate"
+  },
+  {
+    "productId": "u4503294",
+    "gramsPerEach": null,
+    "gramsPerMl": 1.0567,
+    "eachWeightSource": null,
+    "cupWeightSource": "estimate"
+  },
+  {
+    "productId": "u8784985",
+    "gramsPerEach": 99.0,
+    "gramsPerMl": null,
+    "eachWeightSource": "estimate",
+    "cupWeightSource": null
+  },
+  {
+    "productId": "n502884",
+    "gramsPerEach": null,
+    "gramsPerMl": 0.4184,
+    "eachWeightSource": null,
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "u175879",
+    "gramsPerEach": 14.0,
+    "gramsPerMl": 0.7185,
+    "eachWeightSource": "estimate",
+    "cupWeightSource": "estimate"
+  },
+  {
+    "productId": "u2972438",
+    "gramsPerEach": 28.35,
+    "gramsPerMl": null,
+    "eachWeightSource": "estimate",
+    "cupWeightSource": null
+  },
+  {
+    "productId": "u3043635",
+    "gramsPerEach": 73.0,
+    "gramsPerMl": null,
+    "eachWeightSource": "estimate",
+    "cupWeightSource": null
+  },
+  {
+    "productId": "n505239",
+    "gramsPerEach": 0.6,
+    "gramsPerMl": null,
+    "eachWeightSource": "estimate",
+    "cupWeightSource": null
+  },
+  {
+    "productId": "n502870",
+    "gramsPerEach": null,
+    "gramsPerMl": 1.0482,
+    "eachWeightSource": null,
+    "cupWeightSource": "estimate"
+  },
+  {
+    "productId": "u4917282",
+    "gramsPerEach": 22.7,
+    "gramsPerMl": null,
+    "eachWeightSource": "pack_size",
+    "cupWeightSource": null
+  },
+  {
+    "productId": "u6917314",
+    "gramsPerEach": 141.7,
+    "gramsPerMl": null,
+    "eachWeightSource": "pack_size",
+    "cupWeightSource": null
+  },
+  {
+    "productId": "u8167692",
+    "gramsPerEach": 170.1,
+    "gramsPerMl": null,
+    "eachWeightSource": "pack_size",
+    "cupWeightSource": null
+  },
+  {
+    "productId": "u2725661",
+    "gramsPerEach": 170.1,
+    "gramsPerMl": null,
+    "eachWeightSource": "pack_size",
+    "cupWeightSource": null
+  },
+  {
+    "productId": "u1142175",
+    "gramsPerEach": 170.1,
+    "gramsPerMl": null,
+    "eachWeightSource": "pack_size",
+    "cupWeightSource": null
+  },
+  {
+    "productId": "u2723237",
+    "gramsPerEach": 92.1,
+    "gramsPerMl": null,
+    "eachWeightSource": "supplier_chart",
+    "cupWeightSource": null
+  },
+  {
+    "productId": "u1462630",
+    "gramsPerEach": 70.9,
+    "gramsPerMl": null,
+    "eachWeightSource": "estimate",
+    "cupWeightSource": null
+  },
+  {
+    "productId": "u2087421",
+    "gramsPerEach": 69.0,
+    "gramsPerMl": null,
+    "eachWeightSource": "supplier_chart",
+    "cupWeightSource": null
+  },
+  {
+    "productId": "u1687795",
+    "gramsPerEach": 142.0,
+    "gramsPerMl": null,
+    "eachWeightSource": "estimate",
+    "cupWeightSource": null
+  },
+  {
+    "productId": "u5736602",
+    "gramsPerEach": null,
+    "gramsPerMl": 0.951,
+    "eachWeightSource": null,
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "u5996541",
+    "gramsPerEach": null,
+    "gramsPerMl": 0.951,
+    "eachWeightSource": null,
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "u9335787",
+    "gramsPerEach": null,
+    "gramsPerMl": 0.951,
+    "eachWeightSource": null,
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "u7328099",
+    "gramsPerEach": null,
+    "gramsPerMl": 0.951,
+    "eachWeightSource": null,
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "n502925",
+    "gramsPerEach": 28.35,
+    "gramsPerMl": null,
+    "eachWeightSource": "estimate",
+    "cupWeightSource": null
+  },
+  {
+    "productId": "n502929",
+    "gramsPerEach": 14.2,
+    "gramsPerMl": null,
+    "eachWeightSource": "estimate",
+    "cupWeightSource": null
+  },
+  {
+    "productId": "n502918",
+    "gramsPerEach": 14.2,
+    "gramsPerMl": null,
+    "eachWeightSource": "estimate",
+    "cupWeightSource": null
+  },
+  {
+    "productId": "n502920",
+    "gramsPerEach": 9.5,
+    "gramsPerMl": null,
+    "eachWeightSource": "estimate",
+    "cupWeightSource": null
+  },
+  {
+    "productId": "n502930",
+    "gramsPerEach": 14.2,
+    "gramsPerMl": null,
+    "eachWeightSource": "estimate",
+    "cupWeightSource": null
+  },
+  {
+    "productId": "u1155906",
+    "gramsPerEach": 1.49,
+    "gramsPerMl": null,
+    "eachWeightSource": "pack_size",
+    "cupWeightSource": null
+  },
+  {
+    "productId": "u9303322",
+    "gramsPerEach": 1.9,
+    "gramsPerMl": null,
+    "eachWeightSource": "estimate",
+    "cupWeightSource": null
+  },
+  {
+    "productId": "u9305583",
+    "gramsPerEach": 1134.0,
+    "gramsPerMl": null,
+    "eachWeightSource": "estimate",
+    "cupWeightSource": null
+  },
+  {
+    "productId": "u2728319",
+    "gramsPerEach": 1701.0,
+    "gramsPerMl": null,
+    "eachWeightSource": "pack_size",
+    "cupWeightSource": null
+  },
+  {
+    "productId": "u3305117",
+    "gramsPerEach": 50.0,
+    "gramsPerMl": null,
+    "eachWeightSource": "estimate",
+    "cupWeightSource": null
+  },
+  {
+    "productId": "wcw-arugula",
+    "gramsPerEach": null,
+    "gramsPerMl": 0.0845,
+    "eachWeightSource": null,
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "wcw-basil",
+    "gramsPerEach": 0.5,
+    "gramsPerMl": 0.0888,
+    "eachWeightSource": "standard",
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "n502856",
+    "gramsPerEach": 227.0,
+    "gramsPerMl": null,
+    "eachWeightSource": "estimate",
+    "cupWeightSource": null
+  },
+  {
+    "productId": "wcw-sprouts",
+    "gramsPerEach": 9.0,
+    "gramsPerMl": 0.372,
+    "eachWeightSource": "estimate",
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "n502850",
+    "gramsPerEach": 900.0,
+    "gramsPerMl": 0.4269,
+    "eachWeightSource": "estimate",
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "wcw-chives",
+    "gramsPerEach": null,
+    "gramsPerMl": 0.2029,
+    "eachWeightSource": null,
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "wcw-cucumber",
+    "gramsPerEach": 300.0,
+    "gramsPerMl": 0.503,
+    "eachWeightSource": "standard",
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "u7326358",
+    "gramsPerEach": null,
+    "gramsPerMl": 0.038,
+    "eachWeightSource": null,
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "n502854",
+    "gramsPerEach": 300.0,
+    "gramsPerMl": 0.3677,
+    "eachWeightSource": "estimate",
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "u3618741",
+    "gramsPerEach": 5.0,
+    "gramsPerMl": 0.5748,
+    "eachWeightSource": "standard",
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "u2376259",
+    "gramsPerEach": 8.0,
+    "gramsPerMl": 0.6298,
+    "eachWeightSource": "standard",
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "u3040128",
+    "gramsPerEach": 504.0,
+    "gramsPerMl": null,
+    "eachWeightSource": "pack_size",
+    "cupWeightSource": null
+  },
+  {
+    "productId": "wcw-scallion",
+    "gramsPerEach": 15.0,
+    "gramsPerMl": 0.4227,
+    "eachWeightSource": "standard",
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "u1332113",
+    "gramsPerEach": null,
+    "gramsPerMl": 0.2536,
+    "eachWeightSource": null,
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "wcw-parsley",
+    "gramsPerEach": 71.0,
+    "gramsPerMl": 0.2536,
+    "eachWeightSource": "estimate",
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "u9929174",
+    "gramsPerEach": 25.0,
+    "gramsPerMl": 0.3804,
+    "eachWeightSource": "estimate",
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "u3987682",
+    "gramsPerEach": null,
+    "gramsPerMl": 0.1268,
+    "eachWeightSource": null,
+    "cupWeightSource": "estimate"
+  },
+  {
+    "productId": "n502853",
+    "gramsPerEach": 200.0,
+    "gramsPerMl": 0.3762,
+    "eachWeightSource": "estimate",
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "u278277",
+    "gramsPerEach": 90.0,
+    "gramsPerMl": null,
+    "eachWeightSource": "pack_size",
+    "cupWeightSource": null
+  },
+  {
+    "productId": "u4667424",
+    "gramsPerEach": 90.0,
+    "gramsPerMl": null,
+    "eachWeightSource": "pack_size",
+    "cupWeightSource": null
+  },
+  {
+    "productId": "u3332194",
+    "gramsPerEach": null,
+    "gramsPerMl": 0.1057,
+    "eachWeightSource": null,
+    "cupWeightSource": "estimate"
+  },
+  {
+    "productId": "u7863427",
+    "gramsPerEach": 227.0,
+    "gramsPerMl": null,
+    "eachWeightSource": "estimate",
+    "cupWeightSource": null
+  },
+  {
+    "productId": "u3332103",
+    "gramsPerEach": null,
+    "gramsPerMl": 0.1902,
+    "eachWeightSource": null,
+    "cupWeightSource": "estimate"
+  },
+  {
+    "productId": "n514966",
+    "gramsPerEach": 71.0,
+    "gramsPerMl": 0.2536,
+    "eachWeightSource": "estimate",
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "u4284530",
+    "gramsPerEach": 180.0,
+    "gramsPerMl": 0.6298,
+    "eachWeightSource": "estimate",
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "u9082843",
+    "gramsPerEach": 5.0,
+    "gramsPerMl": 0.6382,
+    "eachWeightSource": "standard",
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "u4326690",
+    "gramsPerEach": 225.0,
+    "gramsPerMl": 0.6763,
+    "eachWeightSource": "estimate",
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "wcw-radish",
+    "gramsPerEach": 12.0,
+    "gramsPerMl": 0.4903,
+    "eachWeightSource": "estimate",
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "u2332245",
+    "gramsPerEach": 200.0,
+    "gramsPerMl": 0.1987,
+    "eachWeightSource": "estimate",
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "u9326331",
+    "gramsPerEach": 2.0,
+    "gramsPerMl": 0.1183,
+    "eachWeightSource": "estimate",
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "u9326695",
+    "gramsPerEach": 226.8,
+    "gramsPerMl": 0.634,
+    "eachWeightSource": "pack_size",
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "u8326704",
+    "gramsPerEach": 252.0,
+    "gramsPerMl": 0.634,
+    "eachWeightSource": "pack_size",
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "u5034236",
+    "gramsPerEach": 28.0,
+    "gramsPerMl": 0.6763,
+    "eachWeightSource": "estimate",
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "u1205582",
+    "gramsPerEach": 18.0,
+    "gramsPerMl": 0.6087,
+    "eachWeightSource": "estimate",
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "n502872",
+    "gramsPerEach": 34.0,
+    "gramsPerMl": 0.5579,
+    "eachWeightSource": "standard",
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "u8326696",
+    "gramsPerEach": 285.0,
+    "gramsPerMl": 0.6763,
+    "eachWeightSource": "estimate",
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "u6494736",
+    "gramsPerEach": 170.0,
+    "gramsPerMl": 0.634,
+    "eachWeightSource": "estimate",
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "n502880",
+    "gramsPerEach": 100.0,
+    "gramsPerMl": null,
+    "eachWeightSource": "estimate",
+    "cupWeightSource": null
+  },
+  {
+    "productId": "u2333375",
+    "gramsPerEach": 113.4,
+    "gramsPerMl": null,
+    "eachWeightSource": "pack_size",
+    "cupWeightSource": null
+  },
+  {
+    "productId": "inl-mussels",
+    "gramsPerEach": 20.6,
+    "gramsPerMl": null,
+    "eachWeightSource": "estimate",
+    "cupWeightSource": null
+  },
+  {
+    "productId": "inl-octopus",
+    "gramsPerEach": 3175.0,
+    "gramsPerMl": null,
+    "eachWeightSource": "pack_size",
+    "cupWeightSource": null
+  },
+  {
+    "productId": "u6485451",
+    "gramsPerEach": 227.0,
+    "gramsPerMl": null,
+    "eachWeightSource": "estimate",
+    "cupWeightSource": null
+  },
+  {
+    "productId": "u6060865",
+    "gramsPerEach": 25.2,
+    "gramsPerMl": null,
+    "eachWeightSource": "pack_size",
+    "cupWeightSource": null
+  },
+  {
+    "productId": "u4661918",
+    "gramsPerEach": 25.2,
+    "gramsPerMl": null,
+    "eachWeightSource": "pack_size",
+    "cupWeightSource": null
+  },
+  {
+    "productId": "u6723209",
+    "gramsPerEach": 16.2,
+    "gramsPerMl": null,
+    "eachWeightSource": "pack_size",
+    "cupWeightSource": null
+  },
+  {
+    "productId": "n502843",
+    "gramsPerEach": 28.35,
+    "gramsPerMl": null,
+    "eachWeightSource": "estimate",
+    "cupWeightSource": null
+  },
+  {
+    "productId": "u3003563",
+    "gramsPerEach": null,
+    "gramsPerMl": 0.8454,
+    "eachWeightSource": null,
+    "cupWeightSource": "estimate"
+  },
+  {
+    "productId": "n502917",
+    "gramsPerEach": null,
+    "gramsPerMl": 0.4649,
+    "eachWeightSource": null,
+    "cupWeightSource": "estimate"
+  },
+  {
+    "productId": "u760793",
+    "gramsPerEach": 0.2,
+    "gramsPerMl": null,
+    "eachWeightSource": "standard",
+    "cupWeightSource": null
+  },
+  {
+    "productId": "u760785",
+    "gramsPerEach": null,
+    "gramsPerMl": 0.4649,
+    "eachWeightSource": null,
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "u5431498",
+    "gramsPerEach": null,
+    "gramsPerMl": 0.5875,
+    "eachWeightSource": null,
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "u4905045",
+    "gramsPerEach": null,
+    "gramsPerMl": 0.5875,
+    "eachWeightSource": null,
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "u6494421",
+    "gramsPerEach": null,
+    "gramsPerMl": 0.6087,
+    "eachWeightSource": null,
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "u3360997",
+    "gramsPerEach": null,
+    "gramsPerMl": 0.5495,
+    "eachWeightSource": null,
+    "cupWeightSource": "estimate"
+  },
+  {
+    "productId": "u9217614",
+    "gramsPerEach": 0.14,
+    "gramsPerMl": null,
+    "eachWeightSource": "estimate",
+    "cupWeightSource": null
+  },
+  {
+    "productId": "u761106",
+    "gramsPerEach": null,
+    "gramsPerMl": 0.3635,
+    "eachWeightSource": null,
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "u6353429",
+    "gramsPerEach": null,
+    "gramsPerMl": 0.9722,
+    "eachWeightSource": null,
+    "cupWeightSource": "estimate"
+  },
+  {
+    "productId": "u760819",
+    "gramsPerEach": null,
+    "gramsPerMl": 0.5495,
+    "eachWeightSource": null,
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "u5353115",
+    "gramsPerEach": null,
+    "gramsPerMl": 0.5283,
+    "eachWeightSource": null,
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "n505253",
+    "gramsPerEach": null,
+    "gramsPerMl": 0.9722,
+    "eachWeightSource": null,
+    "cupWeightSource": "estimate"
+  },
+  {
+    "productId": "u1707837",
+    "gramsPerEach": null,
+    "gramsPerMl": 0.4269,
+    "eachWeightSource": null,
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "u760181",
+    "gramsPerEach": null,
+    "gramsPerMl": 0.3635,
+    "eachWeightSource": null,
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "n505247",
+    "gramsPerEach": null,
+    "gramsPerMl": 0.6087,
+    "eachWeightSource": null,
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "u760629",
+    "gramsPerEach": null,
+    "gramsPerMl": 0.4269,
+    "eachWeightSource": null,
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "n505248",
+    "gramsPerEach": null,
+    "gramsPerMl": 1.2173,
+    "eachWeightSource": null,
+    "cupWeightSource": "estimate"
+  },
+  {
+    "productId": "n502879",
+    "gramsPerEach": null,
+    "gramsPerMl": 0.6087,
+    "eachWeightSource": null,
+    "cupWeightSource": "estimate"
+  },
+  {
+    "productId": "u6657078",
+    "gramsPerEach": null,
+    "gramsPerMl": 0.6087,
+    "eachWeightSource": null,
+    "cupWeightSource": "estimate"
+  },
+  {
+    "productId": "u760884",
+    "gramsPerEach": null,
+    "gramsPerMl": 0.6298,
+    "eachWeightSource": null,
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "u760991",
+    "gramsPerEach": null,
+    "gramsPerMl": 0.2029,
+    "eachWeightSource": null,
+    "cupWeightSource": "estimate"
+  },
+  {
+    "productId": "n505238",
+    "gramsPerEach": null,
+    "gramsPerMl": 0.3381,
+    "eachWeightSource": null,
+    "cupWeightSource": "estimate"
+  },
+  {
+    "productId": "u2138944",
+    "gramsPerEach": null,
+    "gramsPerMl": 0.3381,
+    "eachWeightSource": null,
+    "cupWeightSource": "estimate"
+  },
+  {
+    "productId": "u424722",
+    "gramsPerEach": null,
+    "gramsPerMl": 0.5706,
+    "eachWeightSource": null,
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "u33858",
+    "gramsPerEach": null,
+    "gramsPerMl": 0.9722,
+    "eachWeightSource": null,
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "u1544220",
+    "gramsPerEach": null,
+    "gramsPerMl": 0.4058,
+    "eachWeightSource": null,
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "u760348",
+    "gramsPerEach": null,
+    "gramsPerMl": 0.4058,
+    "eachWeightSource": null,
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "u760355",
+    "gramsPerEach": null,
+    "gramsPerMl": 0.448,
+    "eachWeightSource": null,
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "u7552532",
+    "gramsPerEach": null,
+    "gramsPerMl": 0.4861,
+    "eachWeightSource": null,
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "u760645",
+    "gramsPerEach": null,
+    "gramsPerMl": 0.4058,
+    "eachWeightSource": null,
+    "cupWeightSource": "estimate"
+  },
+  {
+    "productId": "u760488",
+    "gramsPerEach": null,
+    "gramsPerMl": 0.5664,
+    "eachWeightSource": null,
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "u761072",
+    "gramsPerEach": null,
+    "gramsPerMl": 0.3635,
+    "eachWeightSource": null,
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "u995381",
+    "gramsPerEach": null,
+    "gramsPerMl": 0.4649,
+    "eachWeightSource": null,
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "n505236",
+    "gramsPerEach": 1.3,
+    "gramsPerMl": null,
+    "eachWeightSource": "estimate",
+    "cupWeightSource": null
+  },
+  {
+    "productId": "u3329885",
+    "gramsPerEach": null,
+    "gramsPerMl": 1.2173,
+    "eachWeightSource": null,
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "u6322224",
+    "gramsPerEach": null,
+    "gramsPerMl": 0.5072,
+    "eachWeightSource": null,
+    "cupWeightSource": "estimate"
+  },
+  {
+    "productId": "u761379",
+    "gramsPerEach": null,
+    "gramsPerMl": 0.8792,
+    "eachWeightSource": null,
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "u6353403",
+    "gramsPerEach": null,
+    "gramsPerMl": 0.4861,
+    "eachWeightSource": null,
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "n503519",
+    "gramsPerEach": 5.0,
+    "gramsPerMl": null,
+    "eachWeightSource": "standard",
+    "cupWeightSource": null
+  },
+  {
+    "productId": "inl-roe",
+    "gramsPerEach": null,
+    "gramsPerMl": null,
+    "eachWeightSource": "standard",
+    "cupWeightSource": null
+  },
+  {
+    "productId": "u1328335",
+    "gramsPerEach": null,
+    "gramsPerMl": null,
+    "eachWeightSource": null,
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "u1333970",
+    "gramsPerEach": null,
+    "gramsPerMl": null,
+    "eachWeightSource": null,
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "u1544642",
+    "gramsPerEach": null,
+    "gramsPerMl": null,
+    "eachWeightSource": null,
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "u1560879",
+    "gramsPerEach": null,
+    "gramsPerMl": null,
+    "eachWeightSource": null,
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "u1578467",
+    "gramsPerEach": null,
+    "gramsPerMl": null,
+    "eachWeightSource": null,
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "u159228",
+    "gramsPerEach": null,
+    "gramsPerMl": null,
+    "eachWeightSource": null,
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "u1692498",
+    "gramsPerEach": null,
+    "gramsPerMl": null,
+    "eachWeightSource": null,
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "u294827",
+    "gramsPerEach": null,
+    "gramsPerMl": null,
+    "eachWeightSource": null,
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "u3737327",
+    "gramsPerEach": null,
+    "gramsPerMl": null,
+    "eachWeightSource": null,
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "u3899309",
+    "gramsPerEach": null,
+    "gramsPerMl": null,
+    "eachWeightSource": null,
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "u4293288",
+    "gramsPerEach": null,
+    "gramsPerMl": null,
+    "eachWeightSource": null,
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "u4341632",
+    "gramsPerEach": null,
+    "gramsPerMl": null,
+    "eachWeightSource": null,
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "u5054819",
+    "gramsPerEach": null,
+    "gramsPerMl": null,
+    "eachWeightSource": null,
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "u5353909",
+    "gramsPerEach": null,
+    "gramsPerMl": null,
+    "eachWeightSource": null,
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "u5484332",
+    "gramsPerEach": null,
+    "gramsPerMl": null,
+    "eachWeightSource": null,
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "u823005",
+    "gramsPerEach": null,
+    "gramsPerMl": null,
+    "eachWeightSource": "standard",
+    "cupWeightSource": null
+  },
+  {
+    "productId": "u823013",
+    "gramsPerEach": null,
+    "gramsPerMl": null,
+    "eachWeightSource": "standard",
+    "cupWeightSource": null
+  },
+  {
+    "productId": "u8328965",
+    "gramsPerEach": null,
+    "gramsPerMl": null,
+    "eachWeightSource": null,
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "u8334021",
+    "gramsPerEach": null,
+    "gramsPerMl": null,
+    "eachWeightSource": null,
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "u8340978",
+    "gramsPerEach": null,
+    "gramsPerMl": null,
+    "eachWeightSource": null,
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "u8350258",
+    "gramsPerEach": null,
+    "gramsPerMl": null,
+    "eachWeightSource": null,
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "u8383283",
+    "gramsPerEach": null,
+    "gramsPerMl": null,
+    "eachWeightSource": null,
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "u8537664",
+    "gramsPerEach": null,
+    "gramsPerMl": null,
+    "eachWeightSource": null,
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "u9328337",
+    "gramsPerEach": null,
+    "gramsPerMl": null,
+    "eachWeightSource": null,
+    "cupWeightSource": "standard"
+  },
+  {
+    "productId": "usf-oil",
+    "gramsPerEach": null,
+    "gramsPerMl": null,
+    "eachWeightSource": null,
+    "cupWeightSource": "standard"
+  }
+]

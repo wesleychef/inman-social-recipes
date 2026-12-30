@@ -1,0 +1,5497 @@
+[
+  {
+    "productId": "u4310110",
+    "productName": "American cheese, sharp, sliced",
+    "contains": [
+      "milk"
+    ],
+    "checkLabelFor": [
+      "soy"
+    ],
+    "isBlend": false,
+    "labelReview": "allergens",
+    "source": "USDA 01042: Cheese, pasteurized process, American, fortified with vitamin D",
+    "isCloseMatch": true,
+    "per100Grams": {
+      "calories": 366,
+      "protein": 18.13,
+      "fat": 30.71,
+      "saturatedFat": 18.057,
+      "carbs": 4.78,
+      "sugar": 2.26,
+      "fiber": 0,
+      "sodium": 1671
+    }
+  },
+  {
+    "productId": "n502919",
+    "productName": "Blue Cheese",
+    "contains": [
+      "milk"
+    ],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 01004: Cheese, blue",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 353,
+      "protein": 21.4,
+      "fat": 28.74,
+      "saturatedFat": 18.669,
+      "carbs": 2.34,
+      "sugar": 0.5,
+      "fiber": 0,
+      "sodium": 1146
+    }
+  },
+  {
+    "productId": "u4963898",
+    "productName": "Blue cheese wheel, buttermilk",
+    "contains": [
+      "milk"
+    ],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 01004: Cheese, blue",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 353,
+      "protein": 21.4,
+      "fat": 28.74,
+      "saturatedFat": 18.669,
+      "carbs": 2.34,
+      "sugar": 0.5,
+      "fiber": 0,
+      "sodium": 1146
+    }
+  },
+  {
+    "productId": "u8002010",
+    "productName": "Burrata",
+    "contains": [
+      "milk"
+    ],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 01026: Cheese, mozzarella, whole milk",
+    "isCloseMatch": true,
+    "per100Grams": {
+      "calories": 300,
+      "protein": 22.17,
+      "fat": 22.35,
+      "saturatedFat": 13.152,
+      "carbs": 2.19,
+      "sugar": 1.03,
+      "fiber": 0,
+      "sodium": 627
+    }
+  },
+  {
+    "productId": "usf-butter",
+    "productName": "Butter, unsalted AA, Glenview Farms",
+    "contains": [
+      "milk"
+    ],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 01145: Butter, without salt",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 717,
+      "protein": 0.85,
+      "fat": 81.11,
+      "saturatedFat": 50.489,
+      "carbs": 0.06,
+      "sugar": 0.06,
+      "fiber": 0,
+      "sodium": 11
+    }
+  },
+  {
+    "productId": "u5353909",
+    "productName": "Buttermilk",
+    "contains": [
+      "milk"
+    ],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 01088: Milk, buttermilk, fluid, cultured, lowfat",
+    "isCloseMatch": true,
+    "per100Grams": {
+      "calories": 40,
+      "protein": 3.31,
+      "fat": 0.88,
+      "saturatedFat": 0.548,
+      "carbs": 4.79,
+      "sugar": 4.79,
+      "fiber": 0,
+      "sodium": 190
+    }
+  },
+  {
+    "productId": "u6078737",
+    "productName": "Egg yolks, liquid",
+    "contains": [
+      "eggs"
+    ],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 01125: Egg, yolk, raw, fresh",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 322,
+      "protein": 15.86,
+      "fat": 26.54,
+      "saturatedFat": 9.551,
+      "carbs": 3.59,
+      "sugar": 0.56,
+      "fiber": 0,
+      "sodium": 48
+    }
+  },
+  {
+    "productId": "u823005",
+    "productName": "Eggs, extra large",
+    "contains": [
+      "eggs"
+    ],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 01123: Egg, whole, raw, fresh",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 143,
+      "protein": 12.56,
+      "fat": 9.51,
+      "saturatedFat": 3.126,
+      "carbs": 0.72,
+      "sugar": 0.37,
+      "fiber": 0,
+      "sodium": 142
+    }
+  },
+  {
+    "productId": "u827428",
+    "productName": "Eggs, hard cooked, peeled",
+    "contains": [
+      "eggs"
+    ],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 01129: Egg, whole, cooked, hard-boiled",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 155,
+      "protein": 12.58,
+      "fat": 10.61,
+      "saturatedFat": 3.267,
+      "carbs": 1.12,
+      "sugar": 1.12,
+      "fiber": 0,
+      "sodium": 124
+    }
+  },
+  {
+    "productId": "u823013",
+    "productName": "Eggs, large",
+    "contains": [
+      "eggs"
+    ],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 01123: Egg, whole, raw, fresh",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 143,
+      "protein": 12.56,
+      "fat": 9.51,
+      "saturatedFat": 3.126,
+      "carbs": 0.72,
+      "sugar": 0.37,
+      "fiber": 0,
+      "sodium": 142
+    }
+  },
+  {
+    "productId": "u4788147",
+    "productName": "Fontina, shredded",
+    "contains": [
+      "milk"
+    ],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 01020: Cheese, fontina",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 389,
+      "protein": 25.6,
+      "fat": 31.14,
+      "saturatedFat": 19.196,
+      "carbs": 1.55,
+      "sugar": 1.55,
+      "fiber": 0,
+      "sodium": 800
+    }
+  },
+  {
+    "productId": "u2293124",
+    "productName": "Fresh mozzarella, 4 oz ovoline",
+    "contains": [
+      "milk"
+    ],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 01026: Cheese, mozzarella, whole milk",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 300,
+      "protein": 22.17,
+      "fat": 22.35,
+      "saturatedFat": 13.152,
+      "carbs": 2.19,
+      "sugar": 1.03,
+      "fiber": 0,
+      "sodium": 627
+    }
+  },
+  {
+    "productId": "u8985137",
+    "productName": "Goat cheese crumbles",
+    "contains": [
+      "milk"
+    ],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 01159: Cheese, goat, soft type",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 264,
+      "protein": 18.52,
+      "fat": 21.08,
+      "saturatedFat": 14.575,
+      "carbs": 0,
+      "sugar": 0,
+      "fiber": 0,
+      "sodium": 459
+    }
+  },
+  {
+    "productId": "u8340978",
+    "productName": "Heavy cream, 40%",
+    "contains": [
+      "milk"
+    ],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 01053: Cream, fluid, heavy whipping",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 340,
+      "protein": 2.84,
+      "fat": 36.08,
+      "saturatedFat": 23.032,
+      "carbs": 2.74,
+      "sugar": 2.92,
+      "fiber": 0,
+      "sodium": 27
+    }
+  },
+  {
+    "productId": "n502932",
+    "productName": "Manchego",
+    "contains": [
+      "milk"
+    ],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 01009: Cheese, cheddar",
+    "isCloseMatch": true,
+    "per100Grams": {
+      "calories": 404,
+      "protein": 22.87,
+      "fat": 33.31,
+      "saturatedFat": 18.867,
+      "carbs": 3.09,
+      "sugar": 0.48,
+      "fiber": 0,
+      "sodium": 653
+    }
+  },
+  {
+    "productId": "u8350258",
+    "productName": "Milk, whole",
+    "contains": [
+      "milk"
+    ],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 01077: Milk, whole, 3.25% milkfat, with added vitamin D",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 61,
+      "protein": 3.15,
+      "fat": 3.25,
+      "saturatedFat": 1.865,
+      "carbs": 4.8,
+      "sugar": 5.05,
+      "fiber": 0,
+      "sodium": 43
+    }
+  },
+  {
+    "productId": "u1293125",
+    "productName": "Mozzarella pearls, .33 oz",
+    "contains": [
+      "milk"
+    ],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 01026: Cheese, mozzarella, whole milk",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 300,
+      "protein": 22.17,
+      "fat": 22.35,
+      "saturatedFat": 13.152,
+      "carbs": 2.19,
+      "sugar": 1.03,
+      "fiber": 0,
+      "sodium": 627
+    }
+  },
+  {
+    "productId": "u7332372",
+    "productName": "Mozzarella, part skim, feather shred",
+    "contains": [
+      "milk"
+    ],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 01028: Cheese, mozzarella, part skim milk",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 254,
+      "protein": 24.26,
+      "fat": 15.92,
+      "saturatedFat": 10.114,
+      "carbs": 2.77,
+      "sugar": 1.13,
+      "fiber": 0,
+      "sodium": 619
+    }
+  },
+  {
+    "productId": "u4295465",
+    "productName": "Mozzarella, whole milk, shredded",
+    "contains": [
+      "milk"
+    ],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 01026: Cheese, mozzarella, whole milk",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 300,
+      "protein": 22.17,
+      "fat": 22.35,
+      "saturatedFat": 13.152,
+      "carbs": 2.19,
+      "sugar": 1.03,
+      "fiber": 0,
+      "sodium": 627
+    }
+  },
+  {
+    "productId": "u6330504",
+    "productName": "Parmesan, quarter wheel",
+    "contains": [
+      "milk"
+    ],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 01033: Cheese, parmesan, hard",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 392,
+      "protein": 35.75,
+      "fat": 25.83,
+      "saturatedFat": 16.41,
+      "carbs": 3.22,
+      "sugar": 0.8,
+      "fiber": 0,
+      "sodium": 1376
+    }
+  },
+  {
+    "productId": "u2580348",
+    "productName": "Pecorino Romano, grated",
+    "contains": [
+      "milk"
+    ],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 01038: Cheese, romano",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 387,
+      "protein": 31.8,
+      "fat": 26.94,
+      "saturatedFat": 17.115,
+      "carbs": 3.63,
+      "sugar": 0.73,
+      "fiber": 0,
+      "sodium": 1433
+    }
+  },
+  {
+    "productId": "u1023221",
+    "productName": "Provolone, shredded",
+    "contains": [
+      "milk"
+    ],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 01035: Cheese, provolone",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 351,
+      "protein": 25.58,
+      "fat": 26.62,
+      "saturatedFat": 17.078,
+      "carbs": 2.14,
+      "sugar": 0.56,
+      "fiber": 0,
+      "sodium": 876
+    }
+  },
+  {
+    "productId": "u2362416",
+    "productName": "Provolone, whole",
+    "contains": [
+      "milk"
+    ],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 01035: Cheese, provolone",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 351,
+      "protein": 25.58,
+      "fat": 26.62,
+      "saturatedFat": 17.078,
+      "carbs": 2.14,
+      "sugar": 0.56,
+      "fiber": 0,
+      "sodium": 876
+    }
+  },
+  {
+    "productId": "u998294",
+    "productName": "Ricotta impastata",
+    "contains": [
+      "milk"
+    ],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 01036: Cheese, ricotta, whole milk",
+    "isCloseMatch": true,
+    "per100Grams": {
+      "calories": 174,
+      "protein": 11.26,
+      "fat": 12.98,
+      "saturatedFat": 8.295,
+      "carbs": 3.04,
+      "sugar": 0.27,
+      "fiber": 0,
+      "sodium": 84
+    }
+  },
+  {
+    "productId": "u7635261",
+    "productName": "Sour cream, cultured",
+    "contains": [
+      "milk"
+    ],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 01056: Cream, sour, cultured",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 198,
+      "protein": 2.44,
+      "fat": 19.35,
+      "saturatedFat": 10.14,
+      "carbs": 4.63,
+      "sugar": 3.41,
+      "fiber": 0,
+      "sodium": 31
+    }
+  },
+  {
+    "productId": "u1119091",
+    "productName": "Stracciatella",
+    "contains": [
+      "milk"
+    ],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "allergens",
+    "source": null,
+    "isCloseMatch": false,
+    "per100Grams": null
+  },
+  {
+    "productId": "n502931",
+    "productName": "Wisconsin cheddar",
+    "contains": [
+      "milk"
+    ],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 01009: Cheese, cheddar",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 404,
+      "protein": 22.87,
+      "fat": 33.31,
+      "saturatedFat": 18.867,
+      "carbs": 3.09,
+      "sugar": 0.48,
+      "fiber": 0,
+      "sodium": 653
+    }
+  },
+  {
+    "productId": "n502913",
+    "productName": "Bloody Mary mix",
+    "contains": [],
+    "checkLabelFor": [
+      "fish",
+      "soy",
+      "wheat"
+    ],
+    "isBlend": true,
+    "labelReview": "allergens",
+    "source": null,
+    "isCloseMatch": false,
+    "per100Grams": null
+  },
+  {
+    "productId": "u382804",
+    "productName": "Coke Zero syrup",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "ingredients",
+    "source": null,
+    "isCloseMatch": false,
+    "per100Grams": null
+  },
+  {
+    "productId": "u9004367",
+    "productName": "Coke syrup",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "ingredients",
+    "source": null,
+    "isCloseMatch": false,
+    "per100Grams": null
+  },
+  {
+    "productId": "u7537835",
+    "productName": "Cranberry juice, cans",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "ingredients",
+    "source": "USDA 14242: Cranberry juice cocktail, bottled",
+    "isCloseMatch": true,
+    "per100Grams": {
+      "calories": 54,
+      "protein": 0,
+      "fat": 0.1,
+      "saturatedFat": 0.009,
+      "carbs": 13.52,
+      "sugar": 11.87,
+      "fiber": 0,
+      "sodium": 2
+    }
+  },
+  {
+    "productId": "u5004361",
+    "productName": "Diet Coke syrup",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "ingredients",
+    "source": null,
+    "isCloseMatch": false,
+    "per100Grams": null
+  },
+  {
+    "productId": "u2009249",
+    "productName": "Dr Pepper syrup",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "ingredients",
+    "source": null,
+    "isCloseMatch": false,
+    "per100Grams": null
+  },
+  {
+    "productId": "u184937",
+    "productName": "Iced tea bags, orange pekoe",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": null,
+    "isCloseMatch": false,
+    "per100Grams": null
+  },
+  {
+    "productId": "u4240453",
+    "productName": "Minute Maid lemonade syrup",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "ingredients",
+    "source": null,
+    "isCloseMatch": false,
+    "per100Grams": null
+  },
+  {
+    "productId": "u4624225",
+    "productName": "Orange juice, cans",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 09207: Orange juice, canned, unsweetened",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 47,
+      "protein": 0.68,
+      "fat": 0.15,
+      "saturatedFat": 0.018,
+      "carbs": 11.01,
+      "sugar": 8.76,
+      "fiber": 0.3,
+      "sodium": 4
+    }
+  },
+  {
+    "productId": "u8814619",
+    "productName": "Pineapple juice, cans",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 09273: Pineapple juice, canned or bottled, unsweetened, without added ascorbic acid",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 53,
+      "protein": 0.36,
+      "fat": 0.12,
+      "saturatedFat": 0.008,
+      "carbs": 12.87,
+      "sugar": 9.98,
+      "fiber": 0.2,
+      "sodium": 2
+    }
+  },
+  {
+    "productId": "u4195814",
+    "productName": "Powerade Mountain Blast syrup",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "ingredients",
+    "source": null,
+    "isCloseMatch": false,
+    "per100Grams": null
+  },
+  {
+    "productId": "n505249",
+    "productName": "Red wine, Peter Vella",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": null,
+    "isCloseMatch": false,
+    "per100Grams": null
+  },
+  {
+    "productId": "u4004362",
+    "productName": "Sprite syrup",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "ingredients",
+    "source": null,
+    "isCloseMatch": false,
+    "per100Grams": null
+  },
+  {
+    "productId": "u2003986",
+    "productName": "A-1 steak sauce",
+    "contains": [],
+    "checkLabelFor": [
+      "fish",
+      "soy",
+      "wheat"
+    ],
+    "isBlend": true,
+    "labelReview": "allergens",
+    "source": "USDA 27048: Sauce, steak, tomato based",
+    "isCloseMatch": true,
+    "per100Grams": {
+      "calories": 95,
+      "protein": 1.25,
+      "fat": 0.23,
+      "saturatedFat": 0,
+      "carbs": 22.04,
+      "sugar": 9.82,
+      "fiber": 1.5,
+      "sodium": 1647
+    }
+  },
+  {
+    "productId": "u1333780",
+    "productName": "Anchovies in olive oil",
+    "contains": [
+      "fish"
+    ],
+    "checkLabelFor": [
+      "soy"
+    ],
+    "isBlend": false,
+    "labelReview": "allergens",
+    "source": "USDA 15002: Fish, anchovy, european, canned in oil, drained solids",
+    "isCloseMatch": true,
+    "per100Grams": {
+      "calories": 210,
+      "protein": 28.89,
+      "fat": 9.71,
+      "saturatedFat": 2.203,
+      "carbs": 0,
+      "sugar": 0,
+      "fiber": 0,
+      "sodium": 3668
+    }
+  },
+  {
+    "productId": "u5331483",
+    "productName": "Arborio rice",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 20452: Rice, white, short-grain, raw, unenriched",
+    "isCloseMatch": true,
+    "per100Grams": {
+      "calories": 358,
+      "protein": 6.5,
+      "fat": 0.52,
+      "saturatedFat": 0.14,
+      "carbs": 79.15,
+      "sugar": 0,
+      "fiber": 0,
+      "sodium": 1
+    }
+  },
+  {
+    "productId": "u5822637",
+    "productName": "Baked beans",
+    "contains": [],
+    "checkLabelFor": [
+      "soy",
+      "wheat"
+    ],
+    "isBlend": true,
+    "labelReview": "allergens",
+    "source": "USDA 16006: Beans, baked, canned, plain or vegetarian",
+    "isCloseMatch": true,
+    "per100Grams": {
+      "calories": 94,
+      "protein": 4.75,
+      "fat": 0.37,
+      "saturatedFat": 0.071,
+      "carbs": 21.14,
+      "sugar": 7.96,
+      "fiber": 4.1,
+      "sodium": 343
+    }
+  },
+  {
+    "productId": "u1971605",
+    "productName": "Balsamic glaze",
+    "contains": [],
+    "checkLabelFor": [
+      "wheat"
+    ],
+    "isBlend": true,
+    "labelReview": "allergens",
+    "source": "USDA 02069: Vinegar, balsamic",
+    "isCloseMatch": true,
+    "per100Grams": {
+      "calories": 88,
+      "protein": 0.49,
+      "fat": 0,
+      "saturatedFat": 0,
+      "carbs": 17.03,
+      "sugar": 14.95,
+      "fiber": 0,
+      "sodium": 23
+    }
+  },
+  {
+    "productId": "n502845",
+    "productName": "Bonito flakes",
+    "contains": [
+      "fish"
+    ],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": null,
+    "isCloseMatch": false,
+    "per100Grams": null
+  },
+  {
+    "productId": "u9132382",
+    "productName": "Brown sugar, dark",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 19334: Sugars, brown",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 380,
+      "protein": 0.12,
+      "fat": 0,
+      "saturatedFat": 0,
+      "carbs": 98.09,
+      "sugar": 97.02,
+      "fiber": 0,
+      "sodium": 28
+    }
+  },
+  {
+    "productId": "u5175377",
+    "productName": "Buffalo sauce, Frank's",
+    "contains": [],
+    "checkLabelFor": [
+      "milk",
+      "soy"
+    ],
+    "isBlend": false,
+    "labelReview": "allergens",
+    "source": "USDA 06168: Sauce, ready-to-serve, pepper or hot",
+    "isCloseMatch": true,
+    "per100Grams": {
+      "calories": 11,
+      "protein": 0.51,
+      "fat": 0.37,
+      "saturatedFat": 0.052,
+      "carbs": 1.75,
+      "sugar": 1.26,
+      "fiber": 0.3,
+      "sodium": 2643
+    }
+  },
+  {
+    "productId": "n502871",
+    "productName": "Calabrian chiles",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": true,
+    "labelReview": "allergens",
+    "source": null,
+    "isCloseMatch": false,
+    "per100Grams": null
+  },
+  {
+    "productId": "u4333597",
+    "productName": "Capers, nonpareil",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 02054: Capers, canned",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 23,
+      "protein": 2.36,
+      "fat": 0.86,
+      "saturatedFat": 0.233,
+      "carbs": 4.89,
+      "sugar": 0.41,
+      "fiber": 3.2,
+      "sodium": 2348
+    }
+  },
+  {
+    "productId": "n502885",
+    "productName": "Castelvetrano olives",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "ingredients",
+    "source": "USDA 09195: Olives, pickled, canned or bottled, green",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 145,
+      "protein": 1.03,
+      "fat": 15.32,
+      "saturatedFat": 2.029,
+      "carbs": 3.84,
+      "sugar": 0.54,
+      "fiber": 3.3,
+      "sodium": 1556
+    }
+  },
+  {
+    "productId": "u3673308",
+    "productName": "Chicken base",
+    "contains": [],
+    "checkLabelFor": [
+      "milk",
+      "soy",
+      "wheat"
+    ],
+    "isBlend": true,
+    "labelReview": "allergens",
+    "source": "USDA 06080: Soup, chicken broth or bouillon, dry",
+    "isCloseMatch": true,
+    "per100Grams": {
+      "calories": 267,
+      "protein": 16.66,
+      "fat": 13.88,
+      "saturatedFat": 3.43,
+      "carbs": 18.01,
+      "sugar": 17.36,
+      "fiber": 0,
+      "sodium": 23875
+    }
+  },
+  {
+    "productId": "u7863301",
+    "productName": "Chocolate hazelnut spread",
+    "contains": [
+      "tree_nuts"
+    ],
+    "checkLabelFor": [
+      "milk",
+      "soy"
+    ],
+    "isBlend": false,
+    "labelReview": "allergens",
+    "source": "USDA 19125: Chocolate-flavored hazelnut spread",
+    "isCloseMatch": true,
+    "per100Grams": {
+      "calories": 541,
+      "protein": 5.41,
+      "fat": 29.73,
+      "saturatedFat": 10.8,
+      "carbs": 62.16,
+      "sugar": 54.05,
+      "fiber": 5.4,
+      "sodium": 41
+    }
+  },
+  {
+    "productId": "wcw-cinnamon",
+    "productName": "Cinnamon sticks, 2.75 inch",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 02010: Spices, cinnamon, ground",
+    "isCloseMatch": true,
+    "per100Grams": {
+      "calories": 247,
+      "protein": 3.99,
+      "fat": 1.24,
+      "saturatedFat": 0.345,
+      "carbs": 80.59,
+      "sugar": 2.17,
+      "fiber": 53.1,
+      "sodium": 10
+    }
+  },
+  {
+    "productId": "u5981055",
+    "productName": "Cocoa powder",
+    "contains": [],
+    "checkLabelFor": [
+      "milk"
+    ],
+    "isBlend": false,
+    "labelReview": "allergens",
+    "source": "USDA 19165: Cocoa, dry powder, unsweetened",
+    "isCloseMatch": true,
+    "per100Grams": {
+      "calories": 228,
+      "protein": 19.6,
+      "fat": 13.7,
+      "saturatedFat": 8.07,
+      "carbs": 57.9,
+      "sugar": 1.75,
+      "fiber": 37,
+      "sodium": 21
+    }
+  },
+  {
+    "productId": "u4678266",
+    "productName": "Cornstarch",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 20027: Cornstarch",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 381,
+      "protein": 0.26,
+      "fat": 0.05,
+      "saturatedFat": 0.009,
+      "carbs": 91.27,
+      "sugar": 0,
+      "fiber": 0.9,
+      "sodium": 9
+    }
+  },
+  {
+    "productId": "u2004000",
+    "productName": "Crackers, assorted",
+    "contains": [
+      "wheat"
+    ],
+    "checkLabelFor": [
+      "milk",
+      "soy",
+      "eggs",
+      "sesame"
+    ],
+    "isBlend": false,
+    "labelReview": "allergens",
+    "source": "USDA 18228: Crackers, saltines (includes oyster, soda, soup)",
+    "isCloseMatch": true,
+    "per100Grams": {
+      "calories": 418,
+      "protein": 9.46,
+      "fat": 8.64,
+      "saturatedFat": 1.653,
+      "carbs": 74.05,
+      "sugar": 1.29,
+      "fiber": 2.8,
+      "sodium": 941
+    }
+  },
+  {
+    "productId": "u2402909",
+    "productName": "Crushed tomatoes, organic, #10 can",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "ingredients",
+    "source": "USDA 11693: Tomatoes, crushed, canned",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 32,
+      "protein": 1.64,
+      "fat": 0.28,
+      "saturatedFat": 0.04,
+      "carbs": 7.29,
+      "sugar": 4.4,
+      "fiber": 1.9,
+      "sodium": 186
+    }
+  },
+  {
+    "productId": "u1053769",
+    "productName": "Dill pickle chips",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "ingredients",
+    "source": "USDA 11937: Pickles, cucumber, dill or kosher dill",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 12,
+      "protein": 0.5,
+      "fat": 0.3,
+      "saturatedFat": 0.079,
+      "carbs": 2.41,
+      "sugar": 1.07,
+      "fiber": 1,
+      "sodium": 809
+    }
+  },
+  {
+    "productId": "n502865",
+    "productName": "Fish Sauce",
+    "contains": [
+      "fish"
+    ],
+    "checkLabelFor": [
+      "wheat"
+    ],
+    "isBlend": false,
+    "labelReview": "allergens",
+    "source": "USDA 06179: Sauce, fish, ready-to-serve",
+    "isCloseMatch": true,
+    "per100Grams": {
+      "calories": 35,
+      "protein": 5.06,
+      "fat": 0.01,
+      "saturatedFat": 0.003,
+      "carbs": 3.64,
+      "sugar": 3.64,
+      "fiber": 0,
+      "sodium": 7851
+    }
+  },
+  {
+    "productId": "u2228849",
+    "productName": "Fish fry breader",
+    "contains": [],
+    "checkLabelFor": [
+      "wheat",
+      "milk",
+      "eggs",
+      "soy"
+    ],
+    "isBlend": true,
+    "labelReview": "allergens",
+    "source": null,
+    "isCloseMatch": false,
+    "per100Grams": null
+  },
+  {
+    "productId": "u5054819",
+    "productName": "Flour, 00 bread, Primordine",
+    "contains": [
+      "wheat"
+    ],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 20083: Wheat flour, white, bread, enriched",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 361,
+      "protein": 11.98,
+      "fat": 1.66,
+      "saturatedFat": 0.244,
+      "carbs": 72.53,
+      "sugar": 0.31,
+      "fiber": 2.4,
+      "sodium": 2
+    }
+  },
+  {
+    "productId": "u5484332",
+    "productName": "Flour, 00 pizza",
+    "contains": [
+      "wheat"
+    ],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 20083: Wheat flour, white, bread, enriched",
+    "isCloseMatch": true,
+    "per100Grams": {
+      "calories": 361,
+      "protein": 11.98,
+      "fat": 1.66,
+      "saturatedFat": 0.244,
+      "carbs": 72.53,
+      "sugar": 0.31,
+      "fiber": 2.4,
+      "sodium": 2
+    }
+  },
+  {
+    "productId": "u159228",
+    "productName": "Flour, all purpose, Sir Galahad",
+    "contains": [
+      "wheat"
+    ],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 20581: Wheat flour, white, all-purpose, enriched, unbleached",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 364,
+      "protein": 10.33,
+      "fat": 0.98,
+      "saturatedFat": 0.155,
+      "carbs": 76.31,
+      "sugar": 0.27,
+      "fiber": 2.7,
+      "sodium": 2
+    }
+  },
+  {
+    "productId": "u4341632",
+    "productName": "Flour, all purpose, bleached",
+    "contains": [
+      "wheat"
+    ],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 20081: Wheat flour, white, all-purpose, enriched, bleached",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 364,
+      "protein": 10.33,
+      "fat": 0.98,
+      "saturatedFat": 0.155,
+      "carbs": 76.31,
+      "sugar": 0.27,
+      "fiber": 2.7,
+      "sodium": 2
+    }
+  },
+  {
+    "productId": "u8172793",
+    "productName": "Great Northern beans, #10 can",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "ingredients",
+    "source": "USDA 16026: Beans, great northern, mature seeds, canned",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 114,
+      "protein": 7.37,
+      "fat": 0.39,
+      "saturatedFat": 0.12,
+      "carbs": 21.02,
+      "sugar": 1.41,
+      "fiber": 4.9,
+      "sodium": 370
+    }
+  },
+  {
+    "productId": "u5333711",
+    "productName": "Green olives, stuffed",
+    "contains": [],
+    "checkLabelFor": [
+      "milk",
+      "fish",
+      "tree_nuts"
+    ],
+    "isBlend": false,
+    "labelReview": "allergens",
+    "source": "USDA 09195: Olives, pickled, canned or bottled, green",
+    "isCloseMatch": true,
+    "per100Grams": {
+      "calories": 145,
+      "protein": 1.03,
+      "fat": 15.32,
+      "saturatedFat": 2.029,
+      "carbs": 3.84,
+      "sugar": 0.54,
+      "fiber": 3.3,
+      "sodium": 1556
+    }
+  },
+  {
+    "productId": "u3737327",
+    "productName": "Honey",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 19296: Honey",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 304,
+      "protein": 0.3,
+      "fat": 0,
+      "saturatedFat": 0,
+      "carbs": 82.4,
+      "sugar": 82.12,
+      "fiber": 0.2,
+      "sodium": 4
+    }
+  },
+  {
+    "productId": "u9328972",
+    "productName": "Horseradish, prepared",
+    "contains": [],
+    "checkLabelFor": [
+      "eggs",
+      "milk",
+      "soy"
+    ],
+    "isBlend": false,
+    "labelReview": "allergens",
+    "source": "USDA 02055: Horseradish, prepared",
+    "isCloseMatch": true,
+    "per100Grams": {
+      "calories": 48,
+      "protein": 1.18,
+      "fat": 0.69,
+      "saturatedFat": 0.09,
+      "carbs": 11.29,
+      "sugar": 7.99,
+      "fiber": 3.3,
+      "sodium": 420
+    }
+  },
+  {
+    "productId": "u1692498",
+    "productName": "Hot honey",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "allergens",
+    "source": "USDA 19296: Honey",
+    "isCloseMatch": true,
+    "per100Grams": {
+      "calories": 304,
+      "protein": 0.3,
+      "fat": 0,
+      "saturatedFat": 0,
+      "carbs": 82.4,
+      "sugar": 82.12,
+      "fiber": 0.2,
+      "sodium": 4
+    }
+  },
+  {
+    "productId": "u2554244",
+    "productName": "Hummus",
+    "contains": [
+      "sesame"
+    ],
+    "checkLabelFor": [
+      "soy"
+    ],
+    "isBlend": false,
+    "labelReview": "allergens",
+    "source": "USDA 16158: Hummus, commercial",
+    "isCloseMatch": true,
+    "per100Grams": {
+      "calories": 166,
+      "protein": 7.9,
+      "fat": 9.6,
+      "saturatedFat": 1.437,
+      "carbs": 14.29,
+      "sugar": 0,
+      "fiber": 6,
+      "sodium": 379
+    }
+  },
+  {
+    "productId": "n505240",
+    "productName": "Ice cream stabilizer",
+    "contains": [],
+    "checkLabelFor": [
+      "milk"
+    ],
+    "isBlend": true,
+    "labelReview": "allergens",
+    "source": null,
+    "isCloseMatch": false,
+    "per100Grams": null
+  },
+  {
+    "productId": "u4175479",
+    "productName": "Jasmine rice",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 20044: Rice, white, long-grain, regular, raw, enriched",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 365,
+      "protein": 7.13,
+      "fat": 0.66,
+      "saturatedFat": 0.18,
+      "carbs": 79.95,
+      "sugar": 0.12,
+      "fiber": 1.3,
+      "sodium": 5
+    }
+  },
+  {
+    "productId": "u7463482",
+    "productName": "Kalamata olives, pitted",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "ingredients",
+    "source": "USDA 09193: Olives, ripe, canned (small-extra large)",
+    "isCloseMatch": true,
+    "per100Grams": {
+      "calories": 115,
+      "protein": 0.84,
+      "fat": 10.68,
+      "saturatedFat": 1.415,
+      "carbs": 6.26,
+      "sugar": 0,
+      "fiber": 3.2,
+      "sodium": 735
+    }
+  },
+  {
+    "productId": "u190025",
+    "productName": "Ketchup",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "allergens",
+    "source": "USDA 11935: Catsup",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 101,
+      "protein": 1.04,
+      "fat": 0.1,
+      "saturatedFat": 0.014,
+      "carbs": 27.4,
+      "sugar": 21.27,
+      "fiber": 0.3,
+      "sodium": 907
+    }
+  },
+  {
+    "productId": "n502844",
+    "productName": "Kombu",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": null,
+    "isCloseMatch": false,
+    "per100Grams": null
+  },
+  {
+    "productId": "u3293289",
+    "productName": "Lemon juice",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 09153: Lemon juice from concentrate, canned or bottled",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 17,
+      "protein": 0.45,
+      "fat": 0.07,
+      "saturatedFat": 0.027,
+      "carbs": 5.62,
+      "sugar": 1.53,
+      "fiber": 0.7,
+      "sodium": 24
+    }
+  },
+  {
+    "productId": "u4293288",
+    "productName": "Lime juice",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 09161: Lime juice, canned or bottled, unsweetened",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 21,
+      "protein": 0.25,
+      "fat": 0.23,
+      "saturatedFat": 0.026,
+      "carbs": 6.69,
+      "sugar": 1.37,
+      "fiber": 0.4,
+      "sodium": 16
+    }
+  },
+  {
+    "productId": "usf-marinara",
+    "productName": "Marinara sauce, #10 can",
+    "contains": [],
+    "checkLabelFor": [
+      "milk",
+      "soy"
+    ],
+    "isBlend": false,
+    "labelReview": "allergens",
+    "source": "USDA 06931: Sauce, pasta, spaghetti/marinara, ready-to-serve",
+    "isCloseMatch": true,
+    "per100Grams": {
+      "calories": 50,
+      "protein": 1.39,
+      "fat": 1.61,
+      "saturatedFat": 0.218,
+      "carbs": 7.43,
+      "sugar": 4.91,
+      "fiber": 1.8,
+      "sodium": 437
+    }
+  },
+  {
+    "productId": "usf-mayo",
+    "productName": "Mayonnaise, extra heavy",
+    "contains": [
+      "eggs"
+    ],
+    "checkLabelFor": [
+      "soy"
+    ],
+    "isBlend": false,
+    "labelReview": "allergens",
+    "source": "USDA 04025: Salad dressing, mayonnaise, regular",
+    "isCloseMatch": true,
+    "per100Grams": {
+      "calories": 680,
+      "protein": 0.96,
+      "fat": 74.85,
+      "saturatedFat": 11.703,
+      "carbs": 0.57,
+      "sugar": 0.57,
+      "fiber": 0,
+      "sodium": 635
+    }
+  },
+  {
+    "productId": "wcw-chocolate",
+    "productName": "Milk chocolate callets, Callebaut",
+    "contains": [
+      "milk"
+    ],
+    "checkLabelFor": [
+      "soy",
+      "tree_nuts"
+    ],
+    "isBlend": false,
+    "labelReview": "allergens",
+    "source": "USDA 19120: Candies, milk chocolate",
+    "isCloseMatch": true,
+    "per100Grams": {
+      "calories": 535,
+      "protein": 7.65,
+      "fat": 29.66,
+      "saturatedFat": 18.509,
+      "carbs": 59.4,
+      "sugar": 51.5,
+      "fiber": 3.4,
+      "sodium": 79
+    }
+  },
+  {
+    "productId": "u1147777",
+    "productName": "Milk chocolate wafers",
+    "contains": [
+      "milk"
+    ],
+    "checkLabelFor": [
+      "soy",
+      "tree_nuts",
+      "peanuts"
+    ],
+    "isBlend": false,
+    "labelReview": "allergens",
+    "source": "USDA 19120: Candies, milk chocolate",
+    "isCloseMatch": true,
+    "per100Grams": {
+      "calories": 535,
+      "protein": 7.65,
+      "fat": 29.66,
+      "saturatedFat": 18.509,
+      "carbs": 59.4,
+      "sugar": 51.5,
+      "fiber": 3.4,
+      "sodium": 79
+    }
+  },
+  {
+    "productId": "u4101324",
+    "productName": "Minced garlic, organic",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "ingredients",
+    "source": "USDA 11215: Garlic, raw",
+    "isCloseMatch": true,
+    "per100Grams": {
+      "calories": 149,
+      "protein": 6.36,
+      "fat": 0.5,
+      "saturatedFat": 0.089,
+      "carbs": 33.06,
+      "sugar": 1,
+      "fiber": 2.1,
+      "sodium": 17
+    }
+  },
+  {
+    "productId": "u1166888",
+    "productName": "Mini saltines",
+    "contains": [
+      "wheat"
+    ],
+    "checkLabelFor": [
+      "milk",
+      "soy"
+    ],
+    "isBlend": false,
+    "labelReview": "allergens",
+    "source": "USDA 18228: Crackers, saltines (includes oyster, soda, soup)",
+    "isCloseMatch": true,
+    "per100Grams": {
+      "calories": 418,
+      "protein": 9.46,
+      "fat": 8.64,
+      "saturatedFat": 1.653,
+      "carbs": 74.05,
+      "sugar": 1.29,
+      "fiber": 2.8,
+      "sodium": 941
+    }
+  },
+  {
+    "productId": "u4364063",
+    "productName": "Mustard, yellow",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "allergens",
+    "source": "USDA 02046: Mustard, prepared, yellow",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 60,
+      "protein": 3.74,
+      "fat": 3.34,
+      "saturatedFat": 0.214,
+      "carbs": 5.83,
+      "sugar": 0.92,
+      "fiber": 4,
+      "sodium": 1104
+    }
+  },
+  {
+    "productId": "n515499",
+    "productName": "Niedlov Bun",
+    "contains": [
+      "wheat"
+    ],
+    "checkLabelFor": [
+      "milk",
+      "eggs",
+      "soy",
+      "sesame"
+    ],
+    "isBlend": false,
+    "labelReview": "allergens",
+    "source": "USDA 18350: Rolls, hamburger or hotdog, plain",
+    "isCloseMatch": true,
+    "per100Grams": {
+      "calories": 279,
+      "protein": 9.77,
+      "fat": 3.91,
+      "saturatedFat": 0.842,
+      "carbs": 50.12,
+      "sugar": 7.28,
+      "fiber": 1.8,
+      "sodium": 494
+    }
+  },
+  {
+    "productId": "n515500",
+    "productName": "Niedlov sourdough bread",
+    "contains": [
+      "wheat"
+    ],
+    "checkLabelFor": [
+      "milk",
+      "eggs",
+      "soy",
+      "sesame"
+    ],
+    "isBlend": false,
+    "labelReview": "allergens",
+    "source": "USDA 18029: Bread, french or vienna (includes sourdough)",
+    "isCloseMatch": true,
+    "per100Grams": {
+      "calories": 272,
+      "protein": 10.75,
+      "fat": 2.42,
+      "saturatedFat": 0.529,
+      "carbs": 51.88,
+      "sugar": 4.62,
+      "fiber": 2.2,
+      "sodium": 602
+    }
+  },
+  {
+    "productId": "usf-oil",
+    "productName": "Olive and sunflower oil blend, Corto 51/49",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "ingredients",
+    "source": "USDA 04053: Oil, olive, salad or cooking",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 884,
+      "protein": 0,
+      "fat": 100,
+      "saturatedFat": 13.808,
+      "carbs": 0,
+      "sugar": 0,
+      "fiber": 0,
+      "sodium": 2
+    }
+  },
+  {
+    "productId": "usf-panko",
+    "productName": "Panko, coarse",
+    "contains": [
+      "wheat"
+    ],
+    "checkLabelFor": [
+      "milk",
+      "soy",
+      "eggs",
+      "sesame"
+    ],
+    "isBlend": false,
+    "labelReview": "allergens",
+    "source": "USDA 18079: Bread crumbs, dry, grated, plain",
+    "isCloseMatch": true,
+    "per100Grams": {
+      "calories": 395,
+      "protein": 13.35,
+      "fat": 5.3,
+      "saturatedFat": 1.203,
+      "carbs": 71.98,
+      "sugar": 6.2,
+      "fiber": 4.5,
+      "sodium": 732
+    }
+  },
+  {
+    "productId": "wcw-pecans",
+    "productName": "Pecan pieces, raw",
+    "contains": [
+      "tree_nuts"
+    ],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 12142: Nuts, pecans",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 691,
+      "protein": 9.17,
+      "fat": 71.97,
+      "saturatedFat": 6.18,
+      "carbs": 13.86,
+      "sugar": 3.97,
+      "fiber": 9.6,
+      "sodium": 0
+    }
+  },
+  {
+    "productId": "u9336033",
+    "productName": "Pepperoncini, whole",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "ingredients",
+    "source": null,
+    "isCloseMatch": false,
+    "per100Grams": null
+  },
+  {
+    "productId": "u8884553",
+    "productName": "Pine nuts",
+    "contains": [
+      "tree_nuts"
+    ],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 12147: Nuts, pine nuts, dried",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 673,
+      "protein": 13.69,
+      "fat": 68.37,
+      "saturatedFat": 4.899,
+      "carbs": 13.08,
+      "sugar": 3.59,
+      "fiber": 3.7,
+      "sodium": 2
+    }
+  },
+  {
+    "productId": "u3594975",
+    "productName": "Pistachios, raw",
+    "contains": [
+      "tree_nuts"
+    ],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 12151: Nuts, pistachio nuts, raw",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 560,
+      "protein": 20.16,
+      "fat": 45.32,
+      "saturatedFat": 5.907,
+      "carbs": 27.17,
+      "sugar": 7.66,
+      "fiber": 10.6,
+      "sodium": 1
+    }
+  },
+  {
+    "productId": "u9220906",
+    "productName": "Polenta, yellow cornmeal",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 20022: Cornmeal, degermed, enriched, yellow",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 370,
+      "protein": 7.11,
+      "fat": 1.75,
+      "saturatedFat": 0.22,
+      "carbs": 79.45,
+      "sugar": 1.61,
+      "fiber": 3.9,
+      "sodium": 7
+    }
+  },
+  {
+    "productId": "n502912",
+    "productName": "Pomegranate molasses",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "allergens",
+    "source": null,
+    "isCloseMatch": false,
+    "per100Grams": null
+  },
+  {
+    "productId": "u1627215",
+    "productName": "Powdered sugar",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 19336: Sugars, powdered",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 389,
+      "protein": 0,
+      "fat": 0,
+      "saturatedFat": 0,
+      "carbs": 99.77,
+      "sugar": 97.81,
+      "fiber": 0,
+      "sodium": 2
+    }
+  },
+  {
+    "productId": "u5629720",
+    "productName": "Pumpkin seeds",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 12014: Seeds, pumpkin and squash seed kernels, dried",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 559,
+      "protein": 30.23,
+      "fat": 49.05,
+      "saturatedFat": 8.659,
+      "carbs": 10.71,
+      "sugar": 1.4,
+      "fiber": 6,
+      "sodium": 7
+    }
+  },
+  {
+    "productId": "u5635602",
+    "productName": "Ranch dressing mix",
+    "contains": [],
+    "checkLabelFor": [
+      "milk",
+      "eggs",
+      "soy",
+      "wheat"
+    ],
+    "isBlend": true,
+    "labelReview": "allergens",
+    "source": null,
+    "isCloseMatch": false,
+    "per100Grams": null
+  },
+  {
+    "productId": "u7373905",
+    "productName": "Rock salt, ice cream",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "ingredients",
+    "source": "USDA 02047: Salt, table",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 0,
+      "protein": 0,
+      "fat": 0,
+      "saturatedFat": 0,
+      "carbs": 0,
+      "sugar": 0,
+      "fiber": 0,
+      "sodium": 38758
+    }
+  },
+  {
+    "productId": "u7945967",
+    "productName": "Saltine packets",
+    "contains": [
+      "wheat"
+    ],
+    "checkLabelFor": [
+      "milk",
+      "soy"
+    ],
+    "isBlend": false,
+    "labelReview": "allergens",
+    "source": "USDA 18228: Crackers, saltines (includes oyster, soda, soup)",
+    "isCloseMatch": true,
+    "per100Grams": {
+      "calories": 418,
+      "protein": 9.46,
+      "fat": 8.64,
+      "saturatedFat": 1.653,
+      "carbs": 74.05,
+      "sugar": 1.29,
+      "fiber": 2.8,
+      "sodium": 941
+    }
+  },
+  {
+    "productId": "u3051265",
+    "productName": "Semolina",
+    "contains": [
+      "wheat"
+    ],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 20066: Semolina, enriched",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 360,
+      "protein": 12.68,
+      "fat": 1.05,
+      "saturatedFat": 0.15,
+      "carbs": 72.83,
+      "sugar": 0,
+      "fiber": 3.9,
+      "sodium": 1
+    }
+  },
+  {
+    "productId": "u8002164",
+    "productName": "Soy sauce",
+    "contains": [
+      "soy",
+      "wheat"
+    ],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "allergens",
+    "source": "USDA 16123: Soy sauce made from soy and wheat (shoyu)",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 53,
+      "protein": 8.14,
+      "fat": 0.57,
+      "saturatedFat": 0.073,
+      "carbs": 4.93,
+      "sugar": 0.4,
+      "fiber": 0.8,
+      "sodium": 5493
+    }
+  },
+  {
+    "productId": "u6177792",
+    "productName": "Stevia packets",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "ingredients",
+    "source": null,
+    "isCloseMatch": false,
+    "per100Grams": null
+  },
+  {
+    "productId": "u5446984",
+    "productName": "Sugar in the Raw packets",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 19335: Sugars, granulated",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 387,
+      "protein": 0,
+      "fat": 0,
+      "saturatedFat": 0,
+      "carbs": 99.98,
+      "sugar": 99.8,
+      "fiber": 0,
+      "sodium": 1
+    }
+  },
+  {
+    "productId": "u9123951",
+    "productName": "Sugar, raw turbinado",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 19335: Sugars, granulated",
+    "isCloseMatch": true,
+    "per100Grams": {
+      "calories": 387,
+      "protein": 0,
+      "fat": 0,
+      "saturatedFat": 0,
+      "carbs": 99.98,
+      "sugar": 99.8,
+      "fiber": 0,
+      "sodium": 1
+    }
+  },
+  {
+    "productId": "u8383283",
+    "productName": "Sugar, white",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 19335: Sugars, granulated",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 387,
+      "protein": 0,
+      "fat": 0,
+      "saturatedFat": 0,
+      "carbs": 99.98,
+      "sugar": 99.8,
+      "fiber": 0,
+      "sodium": 1
+    }
+  },
+  {
+    "productId": "n515527",
+    "productName": "Suiji Mirin",
+    "contains": [],
+    "checkLabelFor": [
+      "wheat"
+    ],
+    "isBlend": false,
+    "labelReview": "allergens",
+    "source": null,
+    "isCloseMatch": false,
+    "per100Grams": null
+  },
+  {
+    "productId": "n502944",
+    "productName": "Tabasco",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "allergens",
+    "source": "USDA 06169: Sauce, ready-to-serve, pepper, TABASCO",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 12,
+      "protein": 1.29,
+      "fat": 0.76,
+      "saturatedFat": 0.106,
+      "carbs": 0.8,
+      "sugar": 0.13,
+      "fiber": 0.6,
+      "sodium": 633
+    }
+  },
+  {
+    "productId": "u4082368",
+    "productName": "Tomato filets, #10 can",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "ingredients",
+    "source": "USDA 11693: Tomatoes, crushed, canned",
+    "isCloseMatch": true,
+    "per100Grams": {
+      "calories": 32,
+      "protein": 1.64,
+      "fat": 0.28,
+      "saturatedFat": 0.04,
+      "carbs": 7.29,
+      "sugar": 4.4,
+      "fiber": 1.9,
+      "sodium": 186
+    }
+  },
+  {
+    "productId": "usf-paste",
+    "productName": "Tomato paste, #10 can",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "ingredients",
+    "source": "USDA 11546: Tomato products, canned, paste, without salt added",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 82,
+      "protein": 4.32,
+      "fat": 0.47,
+      "saturatedFat": 0.1,
+      "carbs": 18.91,
+      "sugar": 12.18,
+      "fiber": 4.1,
+      "sodium": 59
+    }
+  },
+  {
+    "productId": "u3637113",
+    "productName": "Turkey broth concentrate",
+    "contains": [],
+    "checkLabelFor": [
+      "milk",
+      "soy",
+      "wheat"
+    ],
+    "isBlend": true,
+    "labelReview": "allergens",
+    "source": null,
+    "isCloseMatch": false,
+    "per100Grams": null
+  },
+  {
+    "productId": "u1050667",
+    "productName": "White beans, canned",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "ingredients",
+    "source": "USDA 16051: Beans, white, mature seeds, canned",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 114,
+      "protein": 7.26,
+      "fat": 0.29,
+      "saturatedFat": 0.074,
+      "carbs": 21.2,
+      "sugar": 0.29,
+      "fiber": 4.8,
+      "sodium": 340
+    }
+  },
+  {
+    "productId": "u7330202",
+    "productName": "Whole grain Dijon mustard",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": true,
+    "labelReview": "allergens",
+    "source": "USDA 02046: Mustard, prepared, yellow",
+    "isCloseMatch": true,
+    "per100Grams": {
+      "calories": 60,
+      "protein": 3.74,
+      "fat": 3.34,
+      "saturatedFat": 0.214,
+      "carbs": 5.83,
+      "sugar": 0.92,
+      "fiber": 4,
+      "sodium": 1104
+    }
+  },
+  {
+    "productId": "u7058803",
+    "productName": "Whole plum tomatoes, #10 can",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "ingredients",
+    "source": "USDA 11531: Tomatoes, red, ripe, canned, packed in tomato juice",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 16,
+      "protein": 0.79,
+      "fat": 0.25,
+      "saturatedFat": 0.034,
+      "carbs": 3.47,
+      "sugar": 2.55,
+      "fiber": 1.9,
+      "sodium": 115
+    }
+  },
+  {
+    "productId": "u5638051",
+    "productName": "Wild rice blend",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 20088: Wild rice, raw",
+    "isCloseMatch": true,
+    "per100Grams": {
+      "calories": 357,
+      "protein": 14.73,
+      "fat": 1.08,
+      "saturatedFat": 0.156,
+      "carbs": 74.9,
+      "sugar": 2.5,
+      "fiber": 6.2,
+      "sodium": 7
+    }
+  },
+  {
+    "productId": "u7143795",
+    "productName": "Worcestershire sauce",
+    "contains": [],
+    "checkLabelFor": [
+      "fish",
+      "soy",
+      "wheat"
+    ],
+    "isBlend": false,
+    "labelReview": "allergens",
+    "source": "USDA 06971: Sauce, worcestershire",
+    "isCloseMatch": true,
+    "per100Grams": {
+      "calories": 78,
+      "protein": 0,
+      "fat": 0,
+      "saturatedFat": 0,
+      "carbs": 19.46,
+      "sugar": 10.03,
+      "fiber": 0,
+      "sodium": 980
+    }
+  },
+  {
+    "productId": "u8009656",
+    "productName": "Yeast, instant",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 18375: Leavening agents, yeast, baker's, active dry",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 325,
+      "protein": 40.44,
+      "fat": 7.61,
+      "saturatedFat": 1.001,
+      "carbs": 41.22,
+      "sugar": 0,
+      "fiber": 26.9,
+      "sodium": 51
+    }
+  },
+  {
+    "productId": "n502881",
+    "productName": "Yuzu kosho",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": true,
+    "labelReview": "allergens",
+    "source": null,
+    "isCloseMatch": false,
+    "per100Grams": null
+  },
+  {
+    "productId": "u4503294",
+    "productName": "Beer cheese sauce",
+    "contains": [
+      "milk"
+    ],
+    "checkLabelFor": [
+      "wheat",
+      "soy"
+    ],
+    "isBlend": false,
+    "labelReview": "allergens",
+    "source": "USDA 06930: Sauce, cheese, ready-to-serve",
+    "isCloseMatch": true,
+    "per100Grams": {
+      "calories": 174,
+      "protein": 6.71,
+      "fat": 13.29,
+      "saturatedFat": 6.01,
+      "carbs": 6.83,
+      "sugar": 0.42,
+      "fiber": 0.5,
+      "sodium": 828
+    }
+  },
+  {
+    "productId": "u8784985",
+    "productName": "Cheesecake, plain, sliced",
+    "contains": [
+      "milk",
+      "eggs"
+    ],
+    "checkLabelFor": [
+      "wheat",
+      "soy",
+      "tree_nuts"
+    ],
+    "isBlend": false,
+    "labelReview": "allergens",
+    "source": "USDA 18147: Cheesecake commercially prepared",
+    "isCloseMatch": true,
+    "per100Grams": {
+      "calories": 321,
+      "protein": 5.5,
+      "fat": 22.5,
+      "saturatedFat": 9.921,
+      "carbs": 25.5,
+      "sugar": 21.8,
+      "fiber": 0.4,
+      "sodium": 438
+    }
+  },
+  {
+    "productId": "n502884",
+    "productName": "Cranberries",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 09078: Cranberries, raw",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 46,
+      "protein": 0.46,
+      "fat": 0.13,
+      "saturatedFat": 0.008,
+      "carbs": 11.97,
+      "sugar": 4.27,
+      "fiber": 3.6,
+      "sodium": 2
+    }
+  },
+  {
+    "productId": "u747410",
+    "productName": "French fries, 3/8 straight cut",
+    "contains": [],
+    "checkLabelFor": [
+      "wheat"
+    ],
+    "isBlend": false,
+    "labelReview": "allergens",
+    "source": "USDA 11402: Potatoes, french fried, all types, salt added in processing, frozen, unprepared",
+    "isCloseMatch": true,
+    "per100Grams": {
+      "calories": 147,
+      "protein": 2.24,
+      "fat": 4.66,
+      "saturatedFat": 1.005,
+      "carbs": 24.81,
+      "sugar": 0.2,
+      "fiber": 1.9,
+      "sodium": 332
+    }
+  },
+  {
+    "productId": "u175879",
+    "productName": "Grilled artichokes, quartered",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": true,
+    "labelReview": "allergens",
+    "source": "USDA 11009: Artichokes, (globe or french), frozen, unprepared",
+    "isCloseMatch": true,
+    "per100Grams": {
+      "calories": 38,
+      "protein": 2.63,
+      "fat": 0.43,
+      "saturatedFat": 0.099,
+      "carbs": 7.75,
+      "sugar": 0,
+      "fiber": 3.9,
+      "sodium": 47
+    }
+  },
+  {
+    "productId": "u2972438",
+    "productName": "Hawaiian rolls",
+    "contains": [
+      "wheat"
+    ],
+    "checkLabelFor": [
+      "milk",
+      "eggs",
+      "soy"
+    ],
+    "isBlend": false,
+    "labelReview": "allergens",
+    "source": "USDA 28348: Rolls, dinner, sweet",
+    "isCloseMatch": true,
+    "per100Grams": {
+      "calories": 321,
+      "protein": 10.04,
+      "fat": 7.37,
+      "saturatedFat": 3.516,
+      "carbs": 53.58,
+      "sugar": 15.38,
+      "fiber": 3.1,
+      "sodium": 253
+    }
+  },
+  {
+    "productId": "u3043635",
+    "productName": "Hoagie rolls, 8 inch",
+    "contains": [
+      "wheat"
+    ],
+    "checkLabelFor": [
+      "milk",
+      "eggs",
+      "soy",
+      "sesame"
+    ],
+    "isBlend": false,
+    "labelReview": "allergens",
+    "source": "USDA 18353: Rolls, hard (includes kaiser)",
+    "isCloseMatch": true,
+    "per100Grams": {
+      "calories": 293,
+      "protein": 9.9,
+      "fat": 4.3,
+      "saturatedFat": 0.606,
+      "carbs": 52.7,
+      "sugar": 1.77,
+      "fiber": 2.3,
+      "sodium": 544
+    }
+  },
+  {
+    "productId": "n505239",
+    "productName": "Kaffir lime leaves",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": null,
+    "isCloseMatch": false,
+    "per100Grams": null
+  },
+  {
+    "productId": "u1467785",
+    "productName": "Lasagna sheets",
+    "contains": [
+      "wheat"
+    ],
+    "checkLabelFor": [
+      "eggs"
+    ],
+    "isBlend": false,
+    "labelReview": "allergens",
+    "source": "USDA 20093: Pasta, fresh-refrigerated, plain, as purchased",
+    "isCloseMatch": true,
+    "per100Grams": {
+      "calories": 288,
+      "protein": 11.31,
+      "fat": 2.3,
+      "saturatedFat": 0.328,
+      "carbs": 54.73,
+      "sugar": 0,
+      "fiber": 0,
+      "sodium": 26
+    }
+  },
+  {
+    "productId": "n502870",
+    "productName": "Passion fruit purée, Perfect Purée",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 09232: Passion-fruit juice, purple, raw",
+    "isCloseMatch": true,
+    "per100Grams": {
+      "calories": 51,
+      "protein": 0.39,
+      "fat": 0.05,
+      "saturatedFat": 0.004,
+      "carbs": 13.6,
+      "sugar": 13.4,
+      "fiber": 0.2,
+      "sodium": 6
+    }
+  },
+  {
+    "productId": "u2940963",
+    "productName": "Tortilla chips, raw",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": true,
+    "labelReview": "allergens",
+    "source": "USDA 18363: Tortillas, ready-to-bake or -fry, corn",
+    "isCloseMatch": true,
+    "per100Grams": {
+      "calories": 218,
+      "protein": 5.7,
+      "fat": 2.85,
+      "saturatedFat": 0.453,
+      "carbs": 44.64,
+      "sugar": 0.88,
+      "fiber": 6.3,
+      "sodium": 45
+    }
+  },
+  {
+    "productId": "u4917282",
+    "productName": "Bacon, 18-22 count",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "allergens",
+    "source": "USDA 10123: Pork, cured, bacon, unprepared",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 417,
+      "protein": 12.62,
+      "fat": 39.69,
+      "saturatedFat": 13.296,
+      "carbs": 1.28,
+      "sugar": 1,
+      "fiber": 0,
+      "sodium": 662
+    }
+  },
+  {
+    "productId": "u1176799",
+    "productName": "Beef chuck eye roll, Angus",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 23144: Beef, chuck eye steak, boneless, separable lean and fat, trimmed to 0\" fat, choice, raw",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 227,
+      "protein": 18.86,
+      "fat": 16.85,
+      "saturatedFat": 7.176,
+      "carbs": 0,
+      "sugar": 0,
+      "fiber": 0,
+      "sodium": 66
+    }
+  },
+  {
+    "productId": "u1169138",
+    "productName": "Beef eye of round, Angus",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 13879: Beef, round, eye of round, roast, separable lean and fat, trimmed to 1/8\" fat, choice, raw",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 173,
+      "protein": 21.68,
+      "fat": 8.91,
+      "saturatedFat": 3.509,
+      "carbs": 0,
+      "sugar": 0,
+      "fiber": 0,
+      "sodium": 55
+    }
+  },
+  {
+    "productId": "u1247778",
+    "productName": "Beef tenderloin, Black Angus, skinned, 190A",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 23624: Beef, tenderloin, steak, separable lean only, trimmed to 1/8\" fat, choice, raw",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 158,
+      "protein": 22.17,
+      "fat": 7.07,
+      "saturatedFat": 2.612,
+      "carbs": 0,
+      "sugar": 0,
+      "fiber": 0,
+      "sodium": 57
+    }
+  },
+  {
+    "productId": "u5749366",
+    "productName": "Beef tenderloin, skinned, 190A",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 23624: Beef, tenderloin, steak, separable lean only, trimmed to 1/8\" fat, choice, raw",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 158,
+      "protein": 22.17,
+      "fat": 7.07,
+      "saturatedFat": 2.612,
+      "carbs": 0,
+      "sugar": 0,
+      "fiber": 0,
+      "sodium": 57
+    }
+  },
+  {
+    "productId": "u1286584",
+    "productName": "Beef tri tip, American Wagyu",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 13956: Beef, bottom sirloin, tri-tip roast, separable lean and fat, trimmed to 0\" fat, choice, raw",
+    "isCloseMatch": true,
+    "per100Grams": {
+      "calories": 174,
+      "protein": 20.64,
+      "fat": 9.51,
+      "saturatedFat": 3.493,
+      "carbs": 0,
+      "sugar": 0,
+      "fiber": 0,
+      "sodium": 51
+    }
+  },
+  {
+    "productId": "n502930",
+    "productName": "Capocolla",
+    "contains": [],
+    "checkLabelFor": [
+      "milk",
+      "soy"
+    ],
+    "isBlend": false,
+    "labelReview": "allergens",
+    "source": "Boar's Head label, capocollo",
+    "isCloseMatch": true,
+    "per100Grams": {
+      "calories": 321.4,
+      "protein": 25,
+      "fat": 25,
+      "saturatedFat": 8.9,
+      "carbs": 0,
+      "sugar": 0,
+      "fiber": 0,
+      "sodium": 2107.1
+    }
+  },
+  {
+    "productId": "u6917314",
+    "productName": "Chicken breast, 5 oz flattened",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 05062: Chicken, broiler or fryers, breast, skinless, boneless, meat only, raw",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 120,
+      "protein": 22.5,
+      "fat": 2.62,
+      "saturatedFat": 0.563,
+      "carbs": 0,
+      "sugar": 0,
+      "fiber": 0,
+      "sodium": 45
+    }
+  },
+  {
+    "productId": "u8167692",
+    "productName": "Chicken breast, 6 oz antibiotic free",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 05062: Chicken, broiler or fryers, breast, skinless, boneless, meat only, raw",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 120,
+      "protein": 22.5,
+      "fat": 2.62,
+      "saturatedFat": 0.563,
+      "carbs": 0,
+      "sugar": 0,
+      "fiber": 0,
+      "sodium": 45
+    }
+  },
+  {
+    "productId": "u2725661",
+    "productName": "Chicken breast, 6 oz double lobe",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 05062: Chicken, broiler or fryers, breast, skinless, boneless, meat only, raw",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 120,
+      "protein": 22.5,
+      "fat": 2.62,
+      "saturatedFat": 0.563,
+      "carbs": 0,
+      "sugar": 0,
+      "fiber": 0,
+      "sodium": 45
+    }
+  },
+  {
+    "productId": "u1142175",
+    "productName": "Chicken breast, 6 oz single lobe, thin",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 05062: Chicken, broiler or fryers, breast, skinless, boneless, meat only, raw",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 120,
+      "protein": 22.5,
+      "fat": 2.62,
+      "saturatedFat": 0.563,
+      "carbs": 0,
+      "sugar": 0,
+      "fiber": 0,
+      "sodium": 45
+    }
+  },
+  {
+    "productId": "u2723237",
+    "productName": "Chicken tenderloin, jumbo",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 05062: Chicken, broiler or fryers, breast, skinless, boneless, meat only, raw",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 120,
+      "protein": 22.5,
+      "fat": 2.62,
+      "saturatedFat": 0.563,
+      "carbs": 0,
+      "sugar": 0,
+      "fiber": 0,
+      "sodium": 45
+    }
+  },
+  {
+    "productId": "u1462630",
+    "productName": "Chicken tenders, battered",
+    "contains": [
+      "wheat"
+    ],
+    "checkLabelFor": [
+      "milk",
+      "eggs",
+      "soy"
+    ],
+    "isBlend": false,
+    "labelReview": "allergens",
+    "source": "USDA 05327: Chicken breast tenders, breaded, uncooked",
+    "isCloseMatch": true,
+    "per100Grams": {
+      "calories": 263,
+      "protein": 14.73,
+      "fat": 15.75,
+      "saturatedFat": 3.26,
+      "carbs": 15.01,
+      "sugar": 0.37,
+      "fiber": 1.1,
+      "sodium": 536
+    }
+  },
+  {
+    "productId": "u2087421",
+    "productName": "Chicken tenders, panko breaded",
+    "contains": [
+      "wheat"
+    ],
+    "checkLabelFor": [
+      "milk",
+      "eggs",
+      "soy"
+    ],
+    "isBlend": false,
+    "labelReview": "allergens",
+    "source": "USDA 05327: Chicken breast tenders, breaded, uncooked",
+    "isCloseMatch": true,
+    "per100Grams": {
+      "calories": 263,
+      "protein": 14.73,
+      "fat": 15.75,
+      "saturatedFat": 3.26,
+      "carbs": 15.01,
+      "sugar": 0.37,
+      "fiber": 1.1,
+      "sodium": 536
+    }
+  },
+  {
+    "productId": "u1687795",
+    "productName": "Chicken thigh, boneless, skin on",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 05091: Chicken, broilers or fryers, thigh, meat and skin, raw",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 221,
+      "protein": 16.52,
+      "fat": 16.61,
+      "saturatedFat": 4.524,
+      "carbs": 0.25,
+      "sugar": 0,
+      "fiber": 0,
+      "sodium": 81
+    }
+  },
+  {
+    "productId": "u5736602",
+    "productName": "Ground beef 81/19",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 23572: Beef, ground, 80% lean meat / 20% fat, raw",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 254,
+      "protein": 17.17,
+      "fat": 20,
+      "saturatedFat": 7.581,
+      "carbs": 0,
+      "sugar": 0,
+      "fiber": 0,
+      "sodium": 66
+    }
+  },
+  {
+    "productId": "u5996541",
+    "productName": "Ground beef 81/19, chub",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 23572: Beef, ground, 80% lean meat / 20% fat, raw",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 254,
+      "protein": 17.17,
+      "fat": 20,
+      "saturatedFat": 7.581,
+      "carbs": 0,
+      "sugar": 0,
+      "fiber": 0,
+      "sodium": 66
+    }
+  },
+  {
+    "productId": "u9335787",
+    "productName": "Hot Italian sausage, ground",
+    "contains": [],
+    "checkLabelFor": [
+      "milk",
+      "soy",
+      "wheat"
+    ],
+    "isBlend": false,
+    "labelReview": "allergens",
+    "source": "USDA 07036: Sausage, Italian, pork, raw",
+    "isCloseMatch": true,
+    "per100Grams": {
+      "calories": 346,
+      "protein": 14.25,
+      "fat": 31.33,
+      "saturatedFat": 11.27,
+      "carbs": 0.65,
+      "sugar": 0,
+      "fiber": 0,
+      "sodium": 731
+    }
+  },
+  {
+    "productId": "usf-sausage",
+    "productName": "Hot Italian sausage, rope",
+    "contains": [],
+    "checkLabelFor": [
+      "milk",
+      "soy",
+      "wheat"
+    ],
+    "isBlend": false,
+    "labelReview": "allergens",
+    "source": "USDA 07036: Sausage, Italian, pork, raw",
+    "isCloseMatch": true,
+    "per100Grams": {
+      "calories": 346,
+      "protein": 14.25,
+      "fat": 31.33,
+      "saturatedFat": 11.27,
+      "carbs": 0.65,
+      "sugar": 0,
+      "fiber": 0,
+      "sodium": 731
+    }
+  },
+  {
+    "productId": "n502922",
+    "productName": "Meatball",
+    "contains": [],
+    "checkLabelFor": [
+      "milk",
+      "eggs",
+      "wheat",
+      "soy"
+    ],
+    "isBlend": false,
+    "labelReview": "allergens",
+    "source": "USDA 07972: Meatballs, frozen, Italian style",
+    "isCloseMatch": true,
+    "per100Grams": {
+      "calories": 286,
+      "protein": 14.4,
+      "fat": 22.21,
+      "saturatedFat": 7.627,
+      "carbs": 8.06,
+      "sugar": 3.47,
+      "fiber": 2.3,
+      "sodium": 666
+    }
+  },
+  {
+    "productId": "u7328099",
+    "productName": "Mild Italian sausage, ground",
+    "contains": [],
+    "checkLabelFor": [
+      "milk",
+      "soy",
+      "wheat"
+    ],
+    "isBlend": false,
+    "labelReview": "allergens",
+    "source": "USDA 07036: Sausage, Italian, pork, raw",
+    "isCloseMatch": true,
+    "per100Grams": {
+      "calories": 346,
+      "protein": 14.25,
+      "fat": 31.33,
+      "saturatedFat": 11.27,
+      "carbs": 0.65,
+      "sugar": 0,
+      "fiber": 0,
+      "sodium": 731
+    }
+  },
+  {
+    "productId": "u1328129",
+    "productName": "Mild Italian sausage, rope",
+    "contains": [],
+    "checkLabelFor": [
+      "milk",
+      "soy",
+      "wheat"
+    ],
+    "isBlend": false,
+    "labelReview": "allergens",
+    "source": "USDA 07036: Sausage, Italian, pork, raw",
+    "isCloseMatch": true,
+    "per100Grams": {
+      "calories": 346,
+      "protein": 14.25,
+      "fat": 31.33,
+      "saturatedFat": 11.27,
+      "carbs": 0.65,
+      "sugar": 0,
+      "fiber": 0,
+      "sodium": 731
+    }
+  },
+  {
+    "productId": "n502925",
+    "productName": "Mortadella",
+    "contains": [],
+    "checkLabelFor": [
+      "tree_nuts",
+      "milk"
+    ],
+    "isBlend": false,
+    "labelReview": "allergens",
+    "source": "USDA 07050: Mortadella, beef, pork",
+    "isCloseMatch": true,
+    "per100Grams": {
+      "calories": 311,
+      "protein": 16.37,
+      "fat": 25.39,
+      "saturatedFat": 9.51,
+      "carbs": 3.05,
+      "sugar": 0,
+      "fiber": 0,
+      "sodium": 1246
+    }
+  },
+  {
+    "productId": "n502929",
+    "productName": "Pancetta",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "allergens",
+    "source": "USDA 10123: Pork, cured, bacon, unprepared",
+    "isCloseMatch": true,
+    "per100Grams": {
+      "calories": 417,
+      "protein": 12.62,
+      "fat": 39.69,
+      "saturatedFat": 13.296,
+      "carbs": 1.28,
+      "sugar": 1,
+      "fiber": 0,
+      "sodium": 662
+    }
+  },
+  {
+    "productId": "u1155906",
+    "productName": "Pepperoni, 18-20 count",
+    "contains": [],
+    "checkLabelFor": [
+      "milk",
+      "soy"
+    ],
+    "isBlend": false,
+    "labelReview": "allergens",
+    "source": "USDA 07057: Pepperoni, beef and pork, sliced",
+    "isCloseMatch": true,
+    "per100Grams": {
+      "calories": 504,
+      "protein": 19.25,
+      "fat": 46.28,
+      "saturatedFat": 17.708,
+      "carbs": 1.18,
+      "sugar": 0,
+      "fiber": 0,
+      "sodium": 1582
+    }
+  },
+  {
+    "productId": "u9303322",
+    "productName": "Pepperoni, cup and char",
+    "contains": [],
+    "checkLabelFor": [
+      "milk",
+      "soy"
+    ],
+    "isBlend": false,
+    "labelReview": "allergens",
+    "source": "USDA 07057: Pepperoni, beef and pork, sliced",
+    "isCloseMatch": true,
+    "per100Grams": {
+      "calories": 504,
+      "protein": 19.25,
+      "fat": 46.28,
+      "saturatedFat": 17.708,
+      "carbs": 1.18,
+      "sugar": 0,
+      "fiber": 0,
+      "sodium": 1582
+    }
+  },
+  {
+    "productId": "u6726635",
+    "productName": "Pork loin, bone in",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 10020: Pork, fresh, loin, whole, separable lean and fat, raw",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 198,
+      "protein": 19.74,
+      "fat": 12.58,
+      "saturatedFat": 4.36,
+      "carbs": 0,
+      "sugar": 0,
+      "fiber": 0,
+      "sodium": 50
+    }
+  },
+  {
+    "productId": "u9305583",
+    "productName": "Pork spareribs, St. Louis",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 10088: Pork, fresh, spareribs, separable lean and fat, raw",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 277,
+      "protein": 15.47,
+      "fat": 23.4,
+      "saturatedFat": 7.529,
+      "carbs": 0,
+      "sugar": 0,
+      "fiber": 0,
+      "sodium": 81
+    }
+  },
+  {
+    "productId": "n502918",
+    "productName": "Prosciutto",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "allergens",
+    "source": "Boar's Head label, prosciutto",
+    "isCloseMatch": true,
+    "per100Grams": {
+      "calories": 214.3,
+      "protein": 25,
+      "fat": 12.5,
+      "saturatedFat": 5.4,
+      "carbs": 0,
+      "sugar": 0,
+      "fiber": 0,
+      "sodium": 2678.6
+    }
+  },
+  {
+    "productId": "n502920",
+    "productName": "Salami",
+    "contains": [],
+    "checkLabelFor": [
+      "milk",
+      "soy"
+    ],
+    "isBlend": false,
+    "labelReview": "allergens",
+    "source": "USDA 07072: Salami, dry or hard, pork, beef",
+    "isCloseMatch": true,
+    "per100Grams": {
+      "calories": 378,
+      "protein": 21.07,
+      "fat": 31.65,
+      "saturatedFat": 11.418,
+      "carbs": 0.72,
+      "sugar": 0.26,
+      "fiber": 0,
+      "sodium": 1756
+    }
+  },
+  {
+    "productId": "inl-strip-0x1",
+    "productName": "Striploin, Choice 0x1",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 13911: Beef, loin, top loin, separable lean and fat, trimmed to 1/8\" fat, choice, raw",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 237,
+      "protein": 19.32,
+      "fat": 17.1,
+      "saturatedFat": 6.91,
+      "carbs": 0,
+      "sugar": 0,
+      "fiber": 0,
+      "sodium": 54
+    }
+  },
+  {
+    "productId": "inl-strip",
+    "productName": "Striploin, Choice Angus 1x1",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 13911: Beef, loin, top loin, separable lean and fat, trimmed to 1/8\" fat, choice, raw",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 237,
+      "protein": 19.32,
+      "fat": 17.1,
+      "saturatedFat": 6.91,
+      "carbs": 0,
+      "sugar": 0,
+      "fiber": 0,
+      "sodium": 54
+    }
+  },
+  {
+    "productId": "u2728319",
+    "productName": "Whole chicken, 3.5-4 lb",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 05006: Chicken, broilers or fryers, meat and skin, raw",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 215,
+      "protein": 18.6,
+      "fat": 15.06,
+      "saturatedFat": 4.31,
+      "carbs": 0,
+      "sugar": 0,
+      "fiber": 0,
+      "sodium": 70
+    }
+  },
+  {
+    "productId": "u8328965",
+    "productName": "Apple cider vinegar",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 02048: Vinegar, cider",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 21,
+      "protein": 0,
+      "fat": 0,
+      "saturatedFat": 0,
+      "carbs": 0.93,
+      "sugar": 0.4,
+      "fiber": 0,
+      "sodium": 5
+    }
+  },
+  {
+    "productId": "u294827",
+    "productName": "Balsamic vinegar",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 02069: Vinegar, balsamic",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 88,
+      "protein": 0.49,
+      "fat": 0,
+      "saturatedFat": 0,
+      "carbs": 17.03,
+      "sugar": 14.95,
+      "fiber": 0,
+      "sodium": 23
+    }
+  },
+  {
+    "productId": "n502846",
+    "productName": "Balsamic vinegar 8 year",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 02069: Vinegar, balsamic",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 88,
+      "protein": 0.49,
+      "fat": 0,
+      "saturatedFat": 0,
+      "carbs": 17.03,
+      "sugar": 14.95,
+      "fiber": 0,
+      "sodium": 23
+    }
+  },
+  {
+    "productId": "u1333970",
+    "productName": "Canola and olive oil blend 90/10",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "ingredients",
+    "source": "USDA 04582: Oil, canola",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 884,
+      "protein": 0,
+      "fat": 100,
+      "saturatedFat": 7.365,
+      "carbs": 0,
+      "sugar": 0,
+      "fiber": 0,
+      "sodium": 0
+    }
+  },
+  {
+    "productId": "u3899309",
+    "productName": "Extra virgin olive oil, Corto",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 04053: Oil, olive, salad or cooking",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 884,
+      "protein": 0,
+      "fat": 100,
+      "saturatedFat": 13.808,
+      "carbs": 0,
+      "sugar": 0,
+      "fiber": 0,
+      "sodium": 2
+    }
+  },
+  {
+    "productId": "u1560879",
+    "productName": "Extra virgin olive oil, Greek",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 04053: Oil, olive, salad or cooking",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 884,
+      "protein": 0,
+      "fat": 100,
+      "saturatedFat": 13.808,
+      "carbs": 0,
+      "sugar": 0,
+      "fiber": 0,
+      "sodium": 2
+    }
+  },
+  {
+    "productId": "u1544642",
+    "productName": "Red wine vinegar, Colavita",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 02068: Vinegar, red wine",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 19,
+      "protein": 0.04,
+      "fat": 0,
+      "saturatedFat": 0,
+      "carbs": 0.27,
+      "sugar": 0,
+      "fiber": 0,
+      "sodium": 8
+    }
+  },
+  {
+    "productId": "u9328337",
+    "productName": "Red wine vinegar, Monarch",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 02068: Vinegar, red wine",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 19,
+      "protein": 0.04,
+      "fat": 0,
+      "saturatedFat": 0,
+      "carbs": 0.27,
+      "sugar": 0,
+      "fiber": 0,
+      "sodium": 8
+    }
+  },
+  {
+    "productId": "u8334021",
+    "productName": "Sherry vinegar",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 02068: Vinegar, red wine",
+    "isCloseMatch": true,
+    "per100Grams": {
+      "calories": 19,
+      "protein": 0.04,
+      "fat": 0,
+      "saturatedFat": 0,
+      "carbs": 0.27,
+      "sugar": 0,
+      "fiber": 0,
+      "sodium": 8
+    }
+  },
+  {
+    "productId": "u1578467",
+    "productName": "Soybean and olive oil blend 90/10",
+    "contains": [],
+    "checkLabelFor": [
+      "soy"
+    ],
+    "isBlend": false,
+    "labelReview": "allergens",
+    "source": "USDA 04044: Oil, soybean, salad or cooking",
+    "isCloseMatch": true,
+    "per100Grams": {
+      "calories": 884,
+      "protein": 0,
+      "fat": 100,
+      "saturatedFat": 15.65,
+      "carbs": 0,
+      "sugar": 0,
+      "fiber": 0,
+      "sodium": 0
+    }
+  },
+  {
+    "productId": "u8537664",
+    "productName": "White truffle oil",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": true,
+    "labelReview": "allergens",
+    "source": "USDA 04053: Oil, olive, salad or cooking",
+    "isCloseMatch": true,
+    "per100Grams": {
+      "calories": 884,
+      "protein": 0,
+      "fat": 100,
+      "saturatedFat": 13.808,
+      "carbs": 0,
+      "sugar": 0,
+      "fiber": 0,
+      "sodium": 2
+    }
+  },
+  {
+    "productId": "u1328335",
+    "productName": "White vinegar",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 02053: Vinegar, distilled",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 18,
+      "protein": 0,
+      "fat": 0,
+      "saturatedFat": 0,
+      "carbs": 0.04,
+      "sugar": 0.04,
+      "fiber": 0,
+      "sodium": 2
+    }
+  },
+  {
+    "productId": "n502923",
+    "productName": "Caesar dressing",
+    "contains": [],
+    "checkLabelFor": [
+      "milk",
+      "eggs",
+      "fish",
+      "soy",
+      "wheat"
+    ],
+    "isBlend": false,
+    "labelReview": "allergens",
+    "source": "USDA 43015: Salad dressing, caesar dressing, regular",
+    "isCloseMatch": true,
+    "per100Grams": {
+      "calories": 542,
+      "protein": 2.17,
+      "fat": 57.85,
+      "saturatedFat": 8.789,
+      "carbs": 3.3,
+      "sugar": 2.81,
+      "fiber": 0.5,
+      "sodium": 1209
+    }
+  },
+  {
+    "productId": "n502935",
+    "productName": "Chocolate pistachio Tart",
+    "contains": [
+      "tree_nuts"
+    ],
+    "checkLabelFor": [
+      "wheat",
+      "milk",
+      "eggs",
+      "soy"
+    ],
+    "isBlend": false,
+    "labelReview": "allergens",
+    "source": null,
+    "isCloseMatch": false,
+    "per100Grams": null
+  },
+  {
+    "productId": "n502933",
+    "productName": "Cocktail mignonette",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": true,
+    "labelReview": "allergens",
+    "source": null,
+    "isCloseMatch": false,
+    "per100Grams": null
+  },
+  {
+    "productId": "n502924",
+    "productName": "Crème brûlée",
+    "contains": [
+      "milk",
+      "eggs"
+    ],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "allergens",
+    "source": null,
+    "isCloseMatch": false,
+    "per100Grams": null
+  },
+  {
+    "productId": "n502921",
+    "productName": "Herb Ranch",
+    "contains": [],
+    "checkLabelFor": [
+      "milk",
+      "eggs",
+      "soy"
+    ],
+    "isBlend": false,
+    "labelReview": "allergens",
+    "source": "USDA 04639: Salad dressing, ranch dressing, regular",
+    "isCloseMatch": true,
+    "per100Grams": {
+      "calories": 430,
+      "protein": 1.32,
+      "fat": 44.54,
+      "saturatedFat": 6.964,
+      "carbs": 5.9,
+      "sugar": 4.69,
+      "fiber": 0,
+      "sodium": 901
+    }
+  },
+  {
+    "productId": "u3305117",
+    "productName": "Asparagus, jumbo",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 11011: Asparagus, raw",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 20,
+      "protein": 2.2,
+      "fat": 0.12,
+      "saturatedFat": 0.04,
+      "carbs": 3.88,
+      "sugar": 1.88,
+      "fiber": 2.1,
+      "sodium": 2
+    }
+  },
+  {
+    "productId": "wcw-arugula",
+    "productName": "Baby arugula",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 11959: Arugula, raw",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 25,
+      "protein": 2.58,
+      "fat": 0.66,
+      "saturatedFat": 0.086,
+      "carbs": 3.65,
+      "sugar": 2.05,
+      "fiber": 1.6,
+      "sodium": 27
+    }
+  },
+  {
+    "productId": "wcw-basil",
+    "productName": "Basil, fresh",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 02044: Basil, fresh",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 23,
+      "protein": 3.15,
+      "fat": 0.64,
+      "saturatedFat": 0.041,
+      "carbs": 2.65,
+      "sugar": 0.3,
+      "fiber": 1.6,
+      "sodium": 4
+    }
+  },
+  {
+    "productId": "n502856",
+    "productName": "Broccolini",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 11090: Broccoli, raw",
+    "isCloseMatch": true,
+    "per100Grams": {
+      "calories": 34,
+      "protein": 2.82,
+      "fat": 0.37,
+      "saturatedFat": 0.039,
+      "carbs": 6.64,
+      "sugar": 1.7,
+      "fiber": 2.6,
+      "sodium": 33
+    }
+  },
+  {
+    "productId": "wcw-sprouts",
+    "productName": "Brussels sprouts, halved and cleaned",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 11098: Brussels sprouts, raw",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 43,
+      "protein": 3.38,
+      "fat": 0.3,
+      "saturatedFat": 0.062,
+      "carbs": 8.95,
+      "sugar": 2.2,
+      "fiber": 3.8,
+      "sodium": 25
+    }
+  },
+  {
+    "productId": "n502850",
+    "productName": "Celery",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 11143: Celery, raw",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 16,
+      "protein": 0.69,
+      "fat": 0.17,
+      "saturatedFat": 0.042,
+      "carbs": 2.97,
+      "sugar": 1.34,
+      "fiber": 1.6,
+      "sodium": 80
+    }
+  },
+  {
+    "productId": "wcw-chives",
+    "productName": "Chives, fresh",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 11156: Chives, raw",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 30,
+      "protein": 3.27,
+      "fat": 0.73,
+      "saturatedFat": 0.146,
+      "carbs": 4.35,
+      "sugar": 1.85,
+      "fiber": 2.5,
+      "sodium": 3
+    }
+  },
+  {
+    "productId": "wcw-cucumber",
+    "productName": "Cucumbers",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 11205: Cucumber, with peel, raw",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 15,
+      "protein": 0.65,
+      "fat": 0.11,
+      "saturatedFat": 0.037,
+      "carbs": 3.63,
+      "sugar": 1.67,
+      "fiber": 0.5,
+      "sodium": 2
+    }
+  },
+  {
+    "productId": "u7326358",
+    "productName": "Dill",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 02045: Dill weed, fresh",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 43,
+      "protein": 3.46,
+      "fat": 1.12,
+      "saturatedFat": 0.06,
+      "carbs": 7.02,
+      "sugar": 0,
+      "fiber": 2.1,
+      "sodium": 61
+    }
+  },
+  {
+    "productId": "n502854",
+    "productName": "Fennel",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 11957: Fennel, bulb, raw",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 31,
+      "protein": 1.24,
+      "fat": 0.2,
+      "saturatedFat": 0.09,
+      "carbs": 7.3,
+      "sugar": 3.93,
+      "fiber": 3.1,
+      "sodium": 52
+    }
+  },
+  {
+    "productId": "u3618741",
+    "productName": "Garlic, peeled",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 11215: Garlic, raw",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 149,
+      "protein": 6.36,
+      "fat": 0.5,
+      "saturatedFat": 0.089,
+      "carbs": 33.06,
+      "sugar": 1,
+      "fiber": 2.1,
+      "sodium": 17
+    }
+  },
+  {
+    "productId": "u2376259",
+    "productName": "Grape tomatoes",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 11529: Tomatoes, red, ripe, raw, year round average",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 18,
+      "protein": 0.88,
+      "fat": 0.2,
+      "saturatedFat": 0.028,
+      "carbs": 3.89,
+      "sugar": 2.63,
+      "fiber": 1.2,
+      "sodium": 5
+    }
+  },
+  {
+    "productId": "u3040128",
+    "productName": "Grapefruit, red",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 09112: Grapefruit, raw, pink and red, all areas",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 42,
+      "protein": 0.77,
+      "fat": 0.14,
+      "saturatedFat": 0.021,
+      "carbs": 10.66,
+      "sugar": 6.89,
+      "fiber": 1.6,
+      "sodium": 0
+    }
+  },
+  {
+    "productId": "wcw-scallion",
+    "productName": "Green onions, iceless",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 11291: Onions, spring or scallions (includes tops and bulb), raw",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 32,
+      "protein": 1.83,
+      "fat": 0.19,
+      "saturatedFat": 0.032,
+      "carbs": 7.34,
+      "sugar": 2.33,
+      "fiber": 2.6,
+      "sodium": 16
+    }
+  },
+  {
+    "productId": "u1332113",
+    "productName": "Italian parsley, 1 lb bag",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 11297: Parsley, fresh",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 36,
+      "protein": 2.97,
+      "fat": 0.79,
+      "saturatedFat": 0.132,
+      "carbs": 6.33,
+      "sugar": 0.85,
+      "fiber": 3.3,
+      "sodium": 56
+    }
+  },
+  {
+    "productId": "wcw-parsley",
+    "productName": "Italian parsley, bunch",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 11297: Parsley, fresh",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 36,
+      "protein": 2.97,
+      "fat": 0.79,
+      "saturatedFat": 0.132,
+      "carbs": 6.33,
+      "sugar": 0.85,
+      "fiber": 3.3,
+      "sodium": 56
+    }
+  },
+  {
+    "productId": "u9929174",
+    "productName": "Jalapeños",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 11979: Peppers, jalapeno, raw",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 29,
+      "protein": 0.91,
+      "fat": 0.37,
+      "saturatedFat": 0.092,
+      "carbs": 6.5,
+      "sugar": 4.12,
+      "fiber": 2.8,
+      "sodium": 3
+    }
+  },
+  {
+    "productId": "u3987682",
+    "productName": "Lavender",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": null,
+    "isCloseMatch": false,
+    "per100Grams": null
+  },
+  {
+    "productId": "n502853",
+    "productName": "Leeks",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 11246: Leeks, (bulb and lower leaf-portion), raw",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 61,
+      "protein": 1.5,
+      "fat": 0.3,
+      "saturatedFat": 0.04,
+      "carbs": 14.15,
+      "sugar": 3.9,
+      "fiber": 1.8,
+      "sodium": 20
+    }
+  },
+  {
+    "productId": "u278277",
+    "productName": "Lemons, 200 count",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 09150: Lemons, raw, without peel",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 29,
+      "protein": 1.1,
+      "fat": 0.3,
+      "saturatedFat": 0.039,
+      "carbs": 9.32,
+      "sugar": 2.5,
+      "fiber": 2.8,
+      "sodium": 2
+    }
+  },
+  {
+    "productId": "u4667424",
+    "productName": "Limes, 200 count",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 09159: Limes, raw",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 30,
+      "protein": 0.7,
+      "fat": 0.2,
+      "saturatedFat": 0.022,
+      "carbs": 10.54,
+      "sugar": 1.69,
+      "fiber": 2.8,
+      "sodium": 2
+    }
+  },
+  {
+    "productId": "u3332194",
+    "productName": "Mint",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 02065: Spearmint, fresh",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 44,
+      "protein": 3.29,
+      "fat": 0.73,
+      "saturatedFat": 0.191,
+      "carbs": 8.41,
+      "sugar": 0,
+      "fiber": 6.8,
+      "sodium": 30
+    }
+  },
+  {
+    "productId": "u7863427",
+    "productName": "Oranges, navel",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 09202: Oranges, raw, navels",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 49,
+      "protein": 0.91,
+      "fat": 0.15,
+      "saturatedFat": 0.017,
+      "carbs": 12.54,
+      "sugar": 8.5,
+      "fiber": 2.2,
+      "sodium": 1
+    }
+  },
+  {
+    "productId": "u3332103",
+    "productName": "Oregano",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": null,
+    "isCloseMatch": false,
+    "per100Grams": null
+  },
+  {
+    "productId": "n514966",
+    "productName": "Parsley, curly",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 11297: Parsley, fresh",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 36,
+      "protein": 2.97,
+      "fat": 0.79,
+      "saturatedFat": 0.132,
+      "carbs": 6.33,
+      "sugar": 0.85,
+      "fiber": 3.3,
+      "sodium": 56
+    }
+  },
+  {
+    "productId": "u4284530",
+    "productName": "Red bell peppers",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 11821: Peppers, sweet, red, raw",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 31,
+      "protein": 0.99,
+      "fat": 0.3,
+      "saturatedFat": 0.027,
+      "carbs": 6.03,
+      "sugar": 4.2,
+      "fiber": 2.1,
+      "sodium": 4
+    }
+  },
+  {
+    "productId": "u9082843",
+    "productName": "Red grapes",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 09132: Grapes, red or green (European type, such as Thompson seedless), raw",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 69,
+      "protein": 0.72,
+      "fat": 0.16,
+      "saturatedFat": 0.054,
+      "carbs": 18.1,
+      "sugar": 15.48,
+      "fiber": 0.9,
+      "sodium": 2
+    }
+  },
+  {
+    "productId": "u4326690",
+    "productName": "Red onions",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 11282: Onions, raw",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 40,
+      "protein": 1.1,
+      "fat": 0.1,
+      "saturatedFat": 0.042,
+      "carbs": 9.34,
+      "sugar": 4.24,
+      "fiber": 1.7,
+      "sodium": 4
+    }
+  },
+  {
+    "productId": "wcw-radish",
+    "productName": "Red radishes",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 11429: Radishes, raw",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 16,
+      "protein": 0.68,
+      "fat": 0.1,
+      "saturatedFat": 0.032,
+      "carbs": 3.4,
+      "sugar": 1.86,
+      "fiber": 1.6,
+      "sodium": 39
+    }
+  },
+  {
+    "productId": "u2332245",
+    "productName": "Romaine hearts",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 11251: Lettuce, cos or romaine, raw",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 17,
+      "protein": 1.23,
+      "fat": 0.3,
+      "saturatedFat": 0.039,
+      "carbs": 3.29,
+      "sugar": 1.19,
+      "fiber": 2.1,
+      "sodium": 8
+    }
+  },
+  {
+    "productId": "u9326331",
+    "productName": "Rosemary",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 02063: Rosemary, fresh",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 131,
+      "protein": 3.31,
+      "fat": 5.86,
+      "saturatedFat": 2.838,
+      "carbs": 20.7,
+      "sugar": 0,
+      "fiber": 14.1,
+      "sodium": 26
+    }
+  },
+  {
+    "productId": "u9326695",
+    "productName": "Russet potatoes, 100 count",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 11353: Potatoes, russet, flesh and skin, raw",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 79,
+      "protein": 2.14,
+      "fat": 0.08,
+      "saturatedFat": 0.026,
+      "carbs": 18.07,
+      "sugar": 0.62,
+      "fiber": 1.3,
+      "sodium": 5
+    }
+  },
+  {
+    "productId": "u8326704",
+    "productName": "Russet potatoes, 90 count",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 11353: Potatoes, russet, flesh and skin, raw",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 79,
+      "protein": 2.14,
+      "fat": 0.08,
+      "saturatedFat": 0.026,
+      "carbs": 18.07,
+      "sugar": 0.62,
+      "fiber": 1.3,
+      "sodium": 5
+    }
+  },
+  {
+    "productId": "u5034236",
+    "productName": "Shallots, peeled",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 11677: Shallots, raw",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 72,
+      "protein": 2.5,
+      "fat": 0.1,
+      "saturatedFat": 0.017,
+      "carbs": 16.8,
+      "sugar": 7.87,
+      "fiber": 3.2,
+      "sodium": 12
+    }
+  },
+  {
+    "productId": "u1205582",
+    "productName": "Strawberries",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 09316: Strawberries, raw",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 32,
+      "protein": 0.67,
+      "fat": 0.3,
+      "saturatedFat": 0.015,
+      "carbs": 7.68,
+      "sugar": 4.89,
+      "fiber": 2,
+      "sodium": 1
+    }
+  },
+  {
+    "productId": "n502872",
+    "productName": "Tomatillo",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 11954: Tomatillos, raw",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 32,
+      "protein": 0.96,
+      "fat": 1.02,
+      "saturatedFat": 0.139,
+      "carbs": 5.84,
+      "sugar": 3.93,
+      "fiber": 1.9,
+      "sodium": 1
+    }
+  },
+  {
+    "productId": "u8326696",
+    "productName": "Yellow onions",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 11282: Onions, raw",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 40,
+      "protein": 1.1,
+      "fat": 0.1,
+      "saturatedFat": 0.042,
+      "carbs": 9.34,
+      "sugar": 4.24,
+      "fiber": 1.7,
+      "sodium": 4
+    }
+  },
+  {
+    "productId": "u6494736",
+    "productName": "Yukon Gold potatoes",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 11354: Potatoes, white, flesh and skin, raw",
+    "isCloseMatch": true,
+    "per100Grams": {
+      "calories": 69,
+      "protein": 1.68,
+      "fat": 0.1,
+      "saturatedFat": 0.026,
+      "carbs": 15.71,
+      "sugar": 1.15,
+      "fiber": 2.4,
+      "sodium": 16
+    }
+  },
+  {
+    "productId": "n502880",
+    "productName": "Yuzu Fruit",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": null,
+    "isCloseMatch": false,
+    "per100Grams": null
+  },
+  {
+    "productId": "inl-oysters",
+    "productName": "Blue Point oysters, New Jersey",
+    "contains": [
+      "shellfish"
+    ],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 15167: Mollusks, oyster, eastern, wild, raw",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 51,
+      "protein": 5.71,
+      "fat": 1.71,
+      "saturatedFat": 0.474,
+      "carbs": 2.72,
+      "sugar": 0.62,
+      "fiber": 0,
+      "sodium": 85
+    }
+  },
+  {
+    "productId": "u2333375",
+    "productName": "Catfish fillet, 3-5 oz",
+    "contains": [
+      "fish"
+    ],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 15234: Fish, catfish, channel, farmed, raw",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 119,
+      "protein": 15.23,
+      "fat": 5.94,
+      "saturatedFat": 1.31,
+      "carbs": 0,
+      "sugar": 0,
+      "fiber": 0,
+      "sodium": 98
+    }
+  },
+  {
+    "productId": "n502837",
+    "productName": "Hamachi",
+    "contains": [
+      "fish"
+    ],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 15135: Fish, yellowtail, mixed species, raw",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 146,
+      "protein": 23.14,
+      "fat": 5.24,
+      "saturatedFat": 1.28,
+      "carbs": 0,
+      "sugar": 0,
+      "fiber": 0,
+      "sodium": 39
+    }
+  },
+  {
+    "productId": "inl-mussels",
+    "productName": "Icy Blue mussels",
+    "contains": [
+      "shellfish"
+    ],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 15164: Mollusks, mussel, blue, raw",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 86,
+      "protein": 11.9,
+      "fat": 2.24,
+      "saturatedFat": 0.425,
+      "carbs": 3.69,
+      "sugar": 0,
+      "fiber": 0,
+      "sodium": 286
+    }
+  },
+  {
+    "productId": "inl-octopus",
+    "productName": "Octopus, whole 6/8, frozen",
+    "contains": [
+      "shellfish"
+    ],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 15166: Mollusks, octopus, common, raw",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 82,
+      "protein": 14.91,
+      "fat": 1.04,
+      "saturatedFat": 0.227,
+      "carbs": 2.2,
+      "sugar": 0,
+      "fiber": 0,
+      "sodium": 230
+    }
+  },
+  {
+    "productId": "u6485451",
+    "productName": "Rainbow trout, butterflied",
+    "contains": [
+      "fish"
+    ],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 15240: Fish, trout, rainbow, farmed, raw",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 141,
+      "protein": 19.94,
+      "fat": 6.18,
+      "saturatedFat": 1.383,
+      "carbs": 0,
+      "sugar": 0,
+      "fiber": 0,
+      "sodium": 51
+    }
+  },
+  {
+    "productId": "u6060865",
+    "productName": "Shrimp 16-20, tail off",
+    "contains": [
+      "shellfish"
+    ],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 15270: Crustaceans, shrimp, raw (not previously frozen)",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 85,
+      "protein": 20.1,
+      "fat": 0.51,
+      "saturatedFat": 0.101,
+      "carbs": 0,
+      "sugar": 0,
+      "fiber": 0,
+      "sodium": 119
+    }
+  },
+  {
+    "productId": "u4661918",
+    "productName": "Shrimp 16-20, tail on",
+    "contains": [
+      "shellfish"
+    ],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 15270: Crustaceans, shrimp, raw (not previously frozen)",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 85,
+      "protein": 20.1,
+      "fat": 0.51,
+      "saturatedFat": 0.101,
+      "carbs": 0,
+      "sugar": 0,
+      "fiber": 0,
+      "sodium": 119
+    }
+  },
+  {
+    "productId": "u6723209",
+    "productName": "Shrimp 26-30, cooked",
+    "contains": [
+      "shellfish"
+    ],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 15271: Crustaceans, shrimp, cooked (not previously frozen)",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 99,
+      "protein": 23.98,
+      "fat": 0.28,
+      "saturatedFat": 0.056,
+      "carbs": 0.2,
+      "sugar": 0,
+      "fiber": 0,
+      "sodium": 111
+    }
+  },
+  {
+    "productId": "n502843",
+    "productName": "Siberian Caviar",
+    "contains": [
+      "fish"
+    ],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "ingredients",
+    "source": "USDA 15012: Fish, caviar, black and red, granular",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 264,
+      "protein": 24.6,
+      "fat": 17.9,
+      "saturatedFat": 4.06,
+      "carbs": 4,
+      "sugar": 0,
+      "fiber": 0,
+      "sodium": 1500
+    }
+  },
+  {
+    "productId": "inl-roe",
+    "productName": "Smoked trout roe, 80 g",
+    "contains": [
+      "fish"
+    ],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "ingredients",
+    "source": "USDA 15012: Fish, caviar, black and red, granular",
+    "isCloseMatch": true,
+    "per100Grams": {
+      "calories": 264,
+      "protein": 24.6,
+      "fat": 17.9,
+      "saturatedFat": 4.06,
+      "carbs": 4,
+      "sugar": 0,
+      "fiber": 0,
+      "sodium": 1500
+    }
+  },
+  {
+    "productId": "inl-swordfish",
+    "productName": "Swordfish loin, skin off",
+    "contains": [
+      "fish"
+    ],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 15110: Fish, swordfish, raw",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 144,
+      "protein": 19.66,
+      "fat": 6.65,
+      "saturatedFat": 1.602,
+      "carbs": 0,
+      "sugar": 0,
+      "fiber": 0,
+      "sodium": 81
+    }
+  },
+  {
+    "productId": "inl-salmon",
+    "productName": "Verlasso salmon fillet, skin on",
+    "contains": [
+      "fish"
+    ],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 15236: Fish, salmon, Atlantic, farmed, raw",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 208,
+      "protein": 20.42,
+      "fat": 13.42,
+      "saturatedFat": 3.05,
+      "carbs": 0,
+      "sugar": 0,
+      "fiber": 0,
+      "sodium": 59
+    }
+  },
+  {
+    "productId": "inl-tuna",
+    "productName": "Yellowfin tuna loin, #2+",
+    "contains": [
+      "fish"
+    ],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 15127: Fish, tuna, fresh, yellowfin, raw",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 109,
+      "protein": 24.4,
+      "fat": 0.49,
+      "saturatedFat": 0.172,
+      "carbs": 0,
+      "sugar": 0,
+      "fiber": 0,
+      "sodium": 45
+    }
+  },
+  {
+    "productId": "u3003563",
+    "productName": "Accent (MSG)",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": null,
+    "isCloseMatch": false,
+    "per100Grams": null
+  },
+  {
+    "productId": "n502917",
+    "productName": "Aleppo pepper",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 02031: Spices, pepper, red or cayenne",
+    "isCloseMatch": true,
+    "per100Grams": {
+      "calories": 318,
+      "protein": 12.01,
+      "fat": 17.27,
+      "saturatedFat": 3.26,
+      "carbs": 56.63,
+      "sugar": 10.34,
+      "fiber": 27.2,
+      "sodium": 30
+    }
+  },
+  {
+    "productId": "u760793",
+    "productName": "Bay leaves",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 02004: Spices, bay leaf",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 313,
+      "protein": 7.61,
+      "fat": 8.36,
+      "saturatedFat": 2.28,
+      "carbs": 74.97,
+      "sugar": 0,
+      "fiber": 26.3,
+      "sodium": 23
+    }
+  },
+  {
+    "productId": "u760785",
+    "productName": "Black pepper, ground",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 02030: Spices, pepper, black",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 251,
+      "protein": 10.39,
+      "fat": 3.26,
+      "saturatedFat": 1.392,
+      "carbs": 63.95,
+      "sugar": 0.64,
+      "fiber": 25.3,
+      "sodium": 20
+    }
+  },
+  {
+    "productId": "u5431498",
+    "productName": "Black peppercorns",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 02030: Spices, pepper, black",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 251,
+      "protein": 10.39,
+      "fat": 3.26,
+      "saturatedFat": 1.392,
+      "carbs": 63.95,
+      "sugar": 0.64,
+      "fiber": 25.3,
+      "sodium": 20
+    }
+  },
+  {
+    "productId": "u4905045",
+    "productName": "Black peppercorns, organic",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 02030: Spices, pepper, black",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 251,
+      "protein": 10.39,
+      "fat": 3.26,
+      "saturatedFat": 1.392,
+      "carbs": 63.95,
+      "sugar": 0.64,
+      "fiber": 25.3,
+      "sodium": 20
+    }
+  },
+  {
+    "productId": "u6494421",
+    "productName": "Black sesame seeds",
+    "contains": [
+      "sesame"
+    ],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 12023: Seeds, sesame seeds, whole, dried",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 573,
+      "protein": 17.73,
+      "fat": 49.67,
+      "saturatedFat": 6.957,
+      "carbs": 23.45,
+      "sugar": 0.3,
+      "fiber": 11.8,
+      "sodium": 11
+    }
+  },
+  {
+    "productId": "u3360997",
+    "productName": "Blackened seasoning",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": true,
+    "labelReview": "allergens",
+    "source": null,
+    "isCloseMatch": false,
+    "per100Grams": null
+  },
+  {
+    "productId": "u9217614",
+    "productName": "Cardamom whole green",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 02006: Spices, cardamom",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 311,
+      "protein": 10.76,
+      "fat": 6.7,
+      "saturatedFat": 0.68,
+      "carbs": 68.47,
+      "sugar": 0,
+      "fiber": 28,
+      "sodium": 18
+    }
+  },
+  {
+    "productId": "u761106",
+    "productName": "Cayenne",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 02031: Spices, pepper, red or cayenne",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 318,
+      "protein": 12.01,
+      "fat": 17.27,
+      "saturatedFat": 3.26,
+      "carbs": 56.63,
+      "sugar": 10.34,
+      "fiber": 27.2,
+      "sodium": 30
+    }
+  },
+  {
+    "productId": "u6353429",
+    "productName": "Celery salt",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "ingredients",
+    "source": null,
+    "isCloseMatch": false,
+    "per100Grams": null
+  },
+  {
+    "productId": "u760819",
+    "productName": "Chili powder, mild",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": true,
+    "labelReview": "allergens",
+    "source": "USDA 02009: Spices, chili powder",
+    "isCloseMatch": true,
+    "per100Grams": {
+      "calories": 282,
+      "protein": 13.46,
+      "fat": 14.28,
+      "saturatedFat": 2.462,
+      "carbs": 49.7,
+      "sugar": 7.19,
+      "fiber": 34.8,
+      "sodium": 2867
+    }
+  },
+  {
+    "productId": "u5353115",
+    "productName": "Cinnamon ground",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 02010: Spices, cinnamon, ground",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 247,
+      "protein": 3.99,
+      "fat": 1.24,
+      "saturatedFat": 0.345,
+      "carbs": 80.59,
+      "sugar": 2.17,
+      "fiber": 53.1,
+      "sodium": 10
+    }
+  },
+  {
+    "productId": "n505253",
+    "productName": "Citric acid",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": null,
+    "isCloseMatch": false,
+    "per100Grams": null
+  },
+  {
+    "productId": "u1707837",
+    "productName": "Cloves, ground",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 02011: Spices, cloves, ground",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 274,
+      "protein": 5.97,
+      "fat": 13,
+      "saturatedFat": 3.952,
+      "carbs": 65.53,
+      "sugar": 2.38,
+      "fiber": 33.9,
+      "sodium": 277
+    }
+  },
+  {
+    "productId": "u760181",
+    "productName": "Coriander ground",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 02013: Spices, coriander seed",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 298,
+      "protein": 12.37,
+      "fat": 17.77,
+      "saturatedFat": 0.99,
+      "carbs": 54.99,
+      "sugar": 0,
+      "fiber": 41.9,
+      "sodium": 35
+    }
+  },
+  {
+    "productId": "n505247",
+    "productName": "Cream of tartar",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 18373: Leavening agents, cream of tartar",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 258,
+      "protein": 0,
+      "fat": 0,
+      "saturatedFat": 0,
+      "carbs": 61.5,
+      "sugar": 0,
+      "fiber": 0.2,
+      "sodium": 52
+    }
+  },
+  {
+    "productId": "u760629",
+    "productName": "Cumin, ground",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 02014: Spices, cumin seed",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 375,
+      "protein": 17.81,
+      "fat": 22.27,
+      "saturatedFat": 1.535,
+      "carbs": 44.24,
+      "sugar": 2.25,
+      "fiber": 10.5,
+      "sodium": 168
+    }
+  },
+  {
+    "productId": "n505248",
+    "productName": "Curing salt",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "ingredients",
+    "source": null,
+    "isCloseMatch": false,
+    "per100Grams": null
+  },
+  {
+    "productId": "n505246",
+    "productName": "Fennel seed",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 02018: Spices, fennel seed",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 345,
+      "protein": 15.8,
+      "fat": 14.87,
+      "saturatedFat": 0.48,
+      "carbs": 52.29,
+      "sugar": 0,
+      "fiber": 39.8,
+      "sodium": 88
+    }
+  },
+  {
+    "productId": "n502879",
+    "productName": "Flake Salt",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 02047: Salt, table",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 0,
+      "protein": 0,
+      "fat": 0,
+      "saturatedFat": 0,
+      "carbs": 0,
+      "sugar": 0,
+      "fiber": 0,
+      "sodium": 38758
+    }
+  },
+  {
+    "productId": "u6657078",
+    "productName": "Flake sea salt",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 02047: Salt, table",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 0,
+      "protein": 0,
+      "fat": 0,
+      "saturatedFat": 0,
+      "carbs": 0,
+      "sugar": 0,
+      "fiber": 0,
+      "sodium": 38758
+    }
+  },
+  {
+    "productId": "u760884",
+    "productName": "Garlic powder",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 02020: Spices, garlic powder",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 331,
+      "protein": 16.55,
+      "fat": 0.73,
+      "saturatedFat": 0.249,
+      "carbs": 72.73,
+      "sugar": 2.43,
+      "fiber": 9,
+      "sodium": 60
+    }
+  },
+  {
+    "productId": "u760991",
+    "productName": "Italian seasoning",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": true,
+    "labelReview": "allergens",
+    "source": "USDA 02027: Spices, oregano, dried",
+    "isCloseMatch": true,
+    "per100Grams": {
+      "calories": 265,
+      "protein": 9,
+      "fat": 4.28,
+      "saturatedFat": 1.551,
+      "carbs": 68.92,
+      "sugar": 4.09,
+      "fiber": 42.5,
+      "sodium": 25
+    }
+  },
+  {
+    "productId": "n505238",
+    "productName": "Juniper berries, other supplier",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": null,
+    "isCloseMatch": false,
+    "per100Grams": null
+  },
+  {
+    "productId": "u2138944",
+    "productName": "Juniper berries, whole",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": null,
+    "isCloseMatch": false,
+    "per100Grams": null
+  },
+  {
+    "productId": "u424722",
+    "productName": "Kosher salt, Diamond Crystal",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 02047: Salt, table",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 0,
+      "protein": 0,
+      "fat": 0,
+      "saturatedFat": 0,
+      "carbs": 0,
+      "sugar": 0,
+      "fiber": 0,
+      "sodium": 38758
+    }
+  },
+  {
+    "productId": "u33858",
+    "productName": "Kosher sea salt",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 02047: Salt, table",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 0,
+      "protein": 0,
+      "fat": 0,
+      "saturatedFat": 0,
+      "carbs": 0,
+      "sugar": 0,
+      "fiber": 0,
+      "sodium": 38758
+    }
+  },
+  {
+    "productId": "u1544220",
+    "productName": "Mustard powder, Colman's",
+    "contains": [],
+    "checkLabelFor": [
+      "wheat"
+    ],
+    "isBlend": false,
+    "labelReview": "allergens",
+    "source": "USDA 02024: Spices, mustard seed, ground",
+    "isCloseMatch": true,
+    "per100Grams": {
+      "calories": 508,
+      "protein": 26.08,
+      "fat": 36.24,
+      "saturatedFat": 1.989,
+      "carbs": 28.09,
+      "sugar": 6.79,
+      "fiber": 12.2,
+      "sodium": 13
+    }
+  },
+  {
+    "productId": "u760348",
+    "productName": "Mustard powder, Monarch",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 02024: Spices, mustard seed, ground",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 508,
+      "protein": 26.08,
+      "fat": 36.24,
+      "saturatedFat": 1.989,
+      "carbs": 28.09,
+      "sugar": 6.79,
+      "fiber": 12.2,
+      "sodium": 13
+    }
+  },
+  {
+    "productId": "u760355",
+    "productName": "Nutmeg, ground",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 02025: Spices, nutmeg, ground",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 525,
+      "protein": 5.84,
+      "fat": 36.31,
+      "saturatedFat": 25.94,
+      "carbs": 49.29,
+      "sugar": 2.99,
+      "fiber": 20.8,
+      "sodium": 16
+    }
+  },
+  {
+    "productId": "u7552532",
+    "productName": "Onion powder",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 02026: Spices, onion powder",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 341,
+      "protein": 10.41,
+      "fat": 1.04,
+      "saturatedFat": 0.219,
+      "carbs": 79.12,
+      "sugar": 6.63,
+      "fiber": 15.2,
+      "sodium": 73
+    }
+  },
+  {
+    "productId": "u760645",
+    "productName": "Pickling spice",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": true,
+    "labelReview": "allergens",
+    "source": null,
+    "isCloseMatch": false,
+    "per100Grams": null
+  },
+  {
+    "productId": "u760488",
+    "productName": "Poppy seeds",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 02033: Spices, poppy seed",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 525,
+      "protein": 17.99,
+      "fat": 41.56,
+      "saturatedFat": 4.517,
+      "carbs": 28.13,
+      "sugar": 2.99,
+      "fiber": 19.5,
+      "sodium": 26
+    }
+  },
+  {
+    "productId": "n515552",
+    "productName": "Ras El Hanout",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": true,
+    "labelReview": "allergens",
+    "source": null,
+    "isCloseMatch": false,
+    "per100Grams": null
+  },
+  {
+    "productId": "u761072",
+    "productName": "Red pepper flakes",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 02031: Spices, pepper, red or cayenne",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 318,
+      "protein": 12.01,
+      "fat": 17.27,
+      "saturatedFat": 3.26,
+      "carbs": 56.63,
+      "sugar": 10.34,
+      "fiber": 27.2,
+      "sodium": 30
+    }
+  },
+  {
+    "productId": "u995381",
+    "productName": "Smoked paprika",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 02028: Spices, paprika",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 282,
+      "protein": 14.14,
+      "fat": 12.89,
+      "saturatedFat": 2.14,
+      "carbs": 53.99,
+      "sugar": 10.34,
+      "fiber": 34.9,
+      "sodium": 68
+    }
+  },
+  {
+    "productId": "n505236",
+    "productName": "Star Anise",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 02002: Spices, anise seed",
+    "isCloseMatch": true,
+    "per100Grams": {
+      "calories": 337,
+      "protein": 17.6,
+      "fat": 15.9,
+      "saturatedFat": 0.586,
+      "carbs": 50.02,
+      "sugar": 0,
+      "fiber": 14.6,
+      "sodium": 16
+    }
+  },
+  {
+    "productId": "u3329885",
+    "productName": "Table salt",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 02047: Salt, table",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 0,
+      "protein": 0,
+      "fat": 0,
+      "saturatedFat": 0,
+      "carbs": 0,
+      "sugar": 0,
+      "fiber": 0,
+      "sodium": 38758
+    }
+  },
+  {
+    "productId": "u6322224",
+    "productName": "Tomato powder, organic",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 11548: Tomato powder",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 302,
+      "protein": 12.91,
+      "fat": 0.44,
+      "saturatedFat": 0.062,
+      "carbs": 74.68,
+      "sugar": 43.9,
+      "fiber": 16.5,
+      "sodium": 134
+    }
+  },
+  {
+    "productId": "n502938",
+    "productName": "Vanilla bean paste",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "allergens",
+    "source": null,
+    "isCloseMatch": false,
+    "per100Grams": null
+  },
+  {
+    "productId": "u761379",
+    "productName": "Vanilla extract",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 02050: Vanilla extract",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 288,
+      "protein": 0.06,
+      "fat": 0.06,
+      "saturatedFat": 0.01,
+      "carbs": 12.65,
+      "sugar": 12.65,
+      "fiber": 0,
+      "sodium": 9
+    }
+  },
+  {
+    "productId": "u6353403",
+    "productName": "White pepper, ground",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 02032: Spices, pepper, white",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 296,
+      "protein": 10.4,
+      "fat": 2.12,
+      "saturatedFat": 0.626,
+      "carbs": 68.61,
+      "sugar": 0,
+      "fiber": 26.2,
+      "sodium": 5
+    }
+  },
+  {
+    "productId": "n503519",
+    "productName": "Whole Nutmeg",
+    "contains": [],
+    "checkLabelFor": [],
+    "isBlend": false,
+    "labelReview": "none",
+    "source": "USDA 02025: Spices, nutmeg, ground",
+    "isCloseMatch": false,
+    "per100Grams": {
+      "calories": 525,
+      "protein": 5.84,
+      "fat": 36.31,
+      "saturatedFat": 25.94,
+      "carbs": 49.29,
+      "sugar": 2.99,
+      "fiber": 20.8,
+      "sodium": 16
+    }
+  }
+]

@@ -1,0 +1,93 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+/* The app has one light theme. shadcn's dark styles only apply under a .dark class. */
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  color-scheme: light;
+  --radius: 0.75rem;
+
+  /* Warm paper, ink and a touch of yellow. Surfaces let the background show through. */
+  --background: #fffdf8;
+  --foreground: #1f1a14;
+  --card: rgb(255 255 255 / 0.94);
+  --card-foreground: #1f1a14;
+  --popover: #fffdf8;
+  --popover-foreground: #1f1a14;
+  --primary: #f5c93b;
+  --primary-foreground: #2a1a08;
+  --secondary: rgb(31 26 20 / 0.08);
+  --secondary-foreground: #1f1a14;
+  --muted: rgb(31 26 20 / 0.05);
+  --muted-foreground: #5c5346;
+  --accent: rgb(31 26 20 / 0.08);
+  --accent-foreground: #1f1a14;
+  --destructive: #a8321c;
+  --border: rgb(31 26 20 / 0.12);
+  --input: rgb(31 26 20 / 0.16);
+  --ring: #7d5200;
+
+  /* Colors shadcn doesn't have a name for. */
+  --link: #7d5200;
+  --success: #2c6a40;
+  --alert: #c8371f;
+  --track: rgb(230 223 208 / 0.9);
+}
+
+@theme inline {
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-link: var(--link);
+  --color-success: var(--success);
+  --color-alert: var(--alert);
+  --color-track: var(--track);
+
+  --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", Inter, system-ui, sans-serif;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  body {
+    @apply bg-[#f1ede2] font-sans text-sm text-foreground;
+  }
+
+  h1,
+  h2,
+  h3 {
+    @apply tracking-tight;
+  }
+
+  /* Phones zoom in on inputs with text under 16px, which throws the layout around. */
+  @media (pointer: coarse) {
+    input,
+    select,
+    textarea {
+      font-size: 16px !important;
+    }
+  }
+}
