@@ -191,7 +191,7 @@ const API = {
     });
   },
   // open to anyone on purpose: the key only locks things, and the status is two counts
-  'GET pricekey': async () => ({ key: (await prices.key(q)).pub }),
+  'GET pricekey': async () => prices.show((await prices.key(q)).pub),
   async 'GET pricestatus'(req, u, b, res, p) { const [r] = await q('select applied,skipped,ok from pricebatch where id=$1', [String(p.get('id'))]); return r ? { done: true, ...r } : { done: false } },
   async 'GET log'(req, u) { need(u, 'owner'); await q('delete from log where at<now()-interval \'180 days\''); return { log: await q('select at,who,op,path,label from log order by n desc limit 200') } },
 };

@@ -1,16 +1,15 @@
-// Locks a list of price changes and adds it to prices/updates.json.
-// Use: node prices/seal.js /path/outside/the/repo/changes.json
-// changes.json: {"items":[{"id","offer","vendor","sku","packQty","packUnit","price","src","updated"}]}
+// Locks a list of invoice lines and adds it to prices/updates.json. Prints the batch id.
+// Use: node prices/seal.js /path/outside/the/repo/lines.json
+// lines.json: {"lines":[{"vendor","sku","name","pack","packQty","packUnit","price","src","updated"}]}
+//   price is for the whole pack; packUnit is g kg oz lb ml l tsp tbsp floz cup pt qt gal ea; updated is ms.
 // Never save the unlocked list inside this repository. It is public.
-const fs = require('fs'), path = require('path'), crypto = require('crypto');
+const fs = require('fs'), path = require('path'), crypto = require('crypto'), { lock, line } = require('../api/_prices.js');
 const src = path.resolve(process.argv[2] || ''), repo = path.resolve(__dirname, '..'), out = path.join(__dirname, 'updates.json');
 if (!process.argv[2] || src.startsWith(repo + path.sep)) { console.error('Give a file outside the repository.'); process.exit(1) }
-const { items } = JSON.parse(fs.readFileSync(src, 'utf8')), need = ['id', 'offer', 'vendor', 'sku', 'packQty', 'packUnit', 'price', 'src', 'updated'];
-if (!Array.isArray(items) || !items.length) { console.error('No items.'); process.exit(1) }
-for (const i of items) for (const k of need) if (i[k] === undefined || i[k] === '' || i[k] === null) { console.error('Missing ' + k + ' on ' + (i.id || 'an item')); process.exit(1) }
-const pub = fs.readFileSync(path.join(__dirname, 'site-key.pem'), 'utf8'), id = 'p-' + new Date().toISOString().slice(0, 10) + '-' + crypto.randomBytes(4).toString('hex'), k = crypto.randomBytes(32), iv = crypto.randomBytes(12), c = crypto.createCipheriv('aes-256-gcm', k, iv);
-c.setAAD(Buffer.from(id));
-const data = Buffer.concat([c.update(JSON.stringify({ items: items.map(i => Object.fromEntries(need.map(n => [n, i[n]]))) }), 'utf8'), c.final()]);
-const file = JSON.parse(fs.readFileSync(out, 'utf8')), B = b => b.toString('base64');
-file.batches = [...file.batches, { id, key: B(crypto.publicEncrypt({ key: pub, oaepHash: 'sha256' }, k)), iv: B(iv), tag: B(c.getAuthTag()), data: B(data) }].slice(-20);
+const { lines } = JSON.parse(fs.readFileSync(src, 'utf8')); if (!Array.isArray(lines) || !lines.length) { console.error('No lines.'); process.exit(1) }
+lines.forEach((l, i) => { if (!line(l)) { console.error(`Line ${i + 1} is missing something or has a bad number: ${l?.name || ''}`); process.exit(1) } });
+const { code, check } = JSON.parse(fs.readFileSync(path.join(__dirname, 'site-key.json'), 'utf8')), hex = code.replace(/\s/g, '');
+if (!/^[0-9a-f]{64}$/.test(hex) || crypto.createHash('sha256').update(hex).digest('hex').slice(0, 8) !== check) { console.error('site-key.json is wrong.'); process.exit(1) }
+const id = 'p-' + new Date().toISOString().slice(0, 10) + '-' + crypto.randomBytes(4).toString('hex'), file = JSON.parse(fs.readFileSync(out, 'utf8'));
+file.batches = [...file.batches, lock({ lines: lines.map(line) }, hex, id)].slice(-20);
 fs.writeFileSync(out, JSON.stringify(file, null, 1) + '\n'); console.log(id);
