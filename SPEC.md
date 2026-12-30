@@ -18,12 +18,12 @@ A restaurant kitchen, mostly on phones. Managers cost recipes, count inventory a
 - **Recipes**: search, scale and edit recipes. Shows cost, food cost % and a recommended menu price based on a target food cost.
 - **Nutrition**: nutrition and the 9 common allergens for every recipe, plus a guest allergy check for dishes on the menu.
 - **Inventory**: count by typing or by voice, and look back at past inventories.
-- **Order**: an order sheet, split by supplier, with price alerts.
+- **Order**: an order guide, split by supplier, with price alerts.
 
 ## Rules that must not break
 
 1. **Never guess a match.** An ingredient links by itself only when the name is exact and matches one item. Anything close is asked about. Basil is not basil oil.
-2. **Costs use the cheapest approved supplier.** If none is approved, the cheapest price is used and the order sheet marks it "Not approved". The order total and the copied order include approved suppliers only.
+2. **Costs use the cheapest approved supplier.** If none is approved, the cheapest price is used and the order guide marks it "Not approved". The order total includes approved suppliers only.
 3. **Recipe amounts are after trimming.** The yield % works out how much to buy: 1 lb needed at a 50% yield means buying 2 lb.
 4. **Missing prices are never hidden.** A cost with a missing price shows a "+", because the real cost is higher. Recipes shows a **Needs prices** button that lists every ingredient not matched to inventory. Each answer fixes every recipe that uses that name.
 5. **Closed inventories are locked.** They keep the counts and prices from the day they closed. New prices never change them. Only the owner should unlock one, or give permission to. On the website the server enforces this. In the Claude version the app doesn't check who is asking, so whoever makes a change has to respect it.
