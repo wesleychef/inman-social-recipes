@@ -26,6 +26,6 @@ The server checks these limits on every request.
 
 - `public/` the app. `web.js` handles sign-in and live data
 - `api/index.js` the server
-- `prices/` price updates from the morning invoice check. They are locked, and only the website can open them. `seal.js` makes one
+- `prices/` price updates from the morning invoice check, and ingredient picks the owner gave in chat. They are locked, and only the website can open them. `seal.js` makes one
 - `dev.js` runs it on your own computer: `DATABASE_URL=... SETUP_CODE=... npm run dev`
 - `SPEC.md` how the app works, in plain English. Read it before changing anything

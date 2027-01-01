@@ -38,7 +38,9 @@ By default, the app flags a price change of 5% or more, or 2% on expensive items
 
 ## Invoice prices
 
-Each morning, new supplier invoices are read and price changes are locked into `prices/updates.json`. The website opens them and changes a price only when the item, supplier, item number and pack size all match, the invoice is newer, and the price moved 40% or less. Anything else is skipped and listed under **Logins, Who changed what**. It can never change recipes, inventories or logins.
+Each morning, new supplier invoices are read and price changes are locked into `prices/updates.json`. The website opens them and changes a price only when the item, supplier, item number and pack size all match, the invoice is newer, and the price moved 40% or less. Anything else is skipped and listed under **Logins, Who changed what**. It can never change inventories or logins.
+
+The owner can also say in chat which item an ingredient is. That pick is locked the same way, and the website links that ingredient to that item in that recipe. It can only link to an item already in the inventory. It can't change amounts, units, notes or steps, delete anything, or touch inventories or logins. Each one is listed under **Logins, Who changed what**.
 
 ## Look and feel
 
