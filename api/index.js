@@ -128,7 +128,8 @@ async function apply(user, ops, quiet) {
       if (o.op !== 'delete' && (!obj(o.data) || JSON.stringify(o.data).length > 9e5)) throw new Err(400, 'That change isn’t valid.');
       const [row] = await sql('select data from docs where coll=$1 and id=$2 and not deleted', [coll, id]), old = row?.data;
       if (o.op === 'update' && !old) throw new Err(404, 'That was deleted by someone else.');
-      const data = o.op === 'delete' ? null : o.op === 'update' ? { ...old, ...o.data } : o.data;
+      let data = o.op === 'delete' ? null : o.op === 'update' ? { ...old, ...o.data } : o.data;
+      if (coll === 'products') data = prices.keepOld(old, data);
       await allowed(user.role, o.op, coll, id, data, old, sql, user.name);
       if (o.op === 'delete' && !old) continue;
       const [r] = await sql(`insert into docs values($1,$2,$3,nextval('doc_seq'),$4,now()) on conflict(coll,id) do update set data=excluded.data,seq=excluded.seq,deleted=excluded.deleted,updated=now() returning seq`, [coll, id, data && JSON.stringify(data), o.op === 'delete']);

@@ -40,6 +40,19 @@ function line(x) {
   return { vendor: T(x.vendor, 60), sku: T(x.sku, 40), name: T(x.name, 120), pack: T(x.pack, 60), packQty: x.packQty, packUnit: x.packUnit, price: x.price, src: T(x.src || 'Invoice', 60), updated: x.updated };
 }
 const same = (o, l) => o && o.vendor === l.vendor && [o.sku, ...(Array.isArray(o.skus) ? o.skus : [])].some(s => bare(s) && bare(s) === bare(l.sku));
+// The prices a supplier entry had before, newest last, so an inventory can use what was paid as of its date.
+const past = o => [...(Array.isArray(o.old) ? o.old : []), { price: o.price, packQty: o.packQty, packUnit: o.packUnit, ...(o.updated ? { updated: o.updated } : {}), ...(o.src ? { src: o.src } : {}), ...(o.hand ? { hand: true } : {}) }].slice(-12);
+// An item saved in the app: an invoice price keeps the one it replaces; a price typed by hand counts right away.
+function keepOld(old, data) {
+  if (!old?.offers || !data?.offers) return data;
+  const offers = { ...data.offers };
+  for (const [k, n] of Object.entries(offers)) {
+    const o = old.offers[k]; if (!o || !n || typeof n !== 'object' || (n.updated || 0) <= (o.updated || 0)) continue;
+    if (n.src !== o.src && /^(Invoice|Order) /.test(n.src || '')) { const { hand, ...r } = n; offers[k] = { ...r, old: past(o) } }
+    else if (n.price !== o.price || n.packQty !== o.packQty || n.packUnit !== o.packUnit) offers[k] = { ...n, hand: true };
+  }
+  return { ...data, offers };
+}
 // what to do with a line that matched supplier entry o: 'old', 'pack', 'jump', or the new price for that entry's own pack
 function judge(l, o) {
   if ((o.updated || 0) > l.updated) return 'old';
@@ -100,7 +113,7 @@ async function run(q, tx) {
           const o = hit[0][2]; [id, k] = hit[0]; const r = judge(l, o);
           if (r === 'old') continue;
           if (typeof r === 'number') {
-            const p = P[id], nw = { ...o, price: r, updated: l.updated, src: l.src, ...(r !== o.price ? { prev: o.price } : {}) };
+            const p = P[id], { hand, ...o1 } = o, nw = { ...o1, ...(l.updated > (o.updated || 0) ? { old: past(o) } : {}), price: r, updated: l.updated, src: l.src, ...(r !== o.price ? { prev: o.price } : {}) };
             P[id] = { ...p, offers: { ...p.offers, [k]: nw } }; touched.add(id); n++; if (r !== o.price) await log('changed', 'products/' + id, `${p.name}: $${o.price} to $${r}`);
             const a = inc.list.length; inc.list = inc.list.filter(x => tag(x) !== tag(l)); if (a !== inc.list.length) changed = true; continue;
           }
@@ -119,4 +132,4 @@ async function run(q, tx) {
 const SQL = `
       create table if not exists pricekey2(one boolean primary key default true check(one), priv text not null, pub text not null);
       create table if not exists pricebatch(id text primary key, applied int not null, skipped int not null, ok boolean not null, at timestamptz not null default now());`;
-module.exports = { SQL, run, key, show, lock, unlock, line, pick, judge, same };
+module.exports = { SQL, run, key, show, lock, unlock, line, pick, judge, same, keepOld };
